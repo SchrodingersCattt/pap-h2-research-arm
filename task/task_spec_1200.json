@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "title": "Independent 1200 K PAP-H2 first-exit and local-support check",
+  "problem_background": "The separate 1200 K PAP-H2 trajectories provide a conditional first-exit branch census, a right-censor-aware site-paired local support comparison and an N-H at-risk rate to compare with a fit to five higher-temperature points. The site-level observations, not a published summary percentage, are the source of each count.",
+  "environment": {
+    "stack_hint": "Python standard library for the bundled compact CSV inputs",
+    "internet": false,
+    "outputs_dir": "/app/outputs"
+  },
+  "approach": "Join 576 first-exit records to eight fixed K neighbors per A site using atom-ID sets. Read each K shell's 500 fs persistent-loss onset from the bundled source-derived k_sites.csv; the exporter computes these onsets from six consecutive incomplete 100 fs samples. A site's support time is the median of eight K onsets with missing onsets right-censored after the last eligible 100 fs sample. Compare this support interval with observed chemical exits or their right-censor bound; do not invent an onset for unresolved sites. Classify exact single N-H, C-H and C-N operations separately from compound exits. Divide each seed's exact N-H event count by that seed's summed at-risk first-exit time, then average seed rates. Independently fit ln of the five high-temperature mean rates against 1000/T and extrapolate that point fit to 1200 K.",
+  "reproduction_target": {
+    "summary": "Reproduce the 312 observed first exits, the exact 208 N-H / 65 C-H / 8 C-N / 31 other branch counts, and the conditional chemistry-before-local-support order while preserving censoring; independently estimate the N-H 1200 K rate and point-fit extrapolation.",
+    "scope": "PAP-H2 at 1200 K only; three 200 ps trajectories, 192 A sites per seed. The fit input contains only the five measured persistent N-H mean rates from 1666–2500 K. This is analysis-level reproduction from source-derived event and geometry ledgers, not a rerun of the MD trajectories, not a mechanism proof at experimental temperatures and not a DSC activation energy."
+  },
+  "assets": [
+    {
+      "name": "1200 K atom-identified observations",
+      "type": "dataset",
+      "description": "task/data/1200/exits.csv, neighborhoods.csv, and k_sites.csv retain censored and observed per-site or per-shell inputs. nh_fit.csv contains five higher-temperature N-H rates; task/INPUTS.md records the input hashes and upstream provenance. No prejoined event-order labels or 1200 K summary figures are provided as inputs."
+    }
+  ],
+  "workflow": [
+    {
+      "id": "s1",
+      "title": "Validate input identity and coverage",
+      "role": "process",
+      "action": "Check 576 distinct A sites, 576 distinct K sites, eight distinct K neighbors per A site sharing Cl anchors, 500 fs loss-onset frames and chemistry censor flags.",
+      "evidence": "Input consistency checks"
+    },
+    {
+      "id": "s2",
+      "title": "Reconstruct right-censored event order",
+      "role": "scored",
+      "output_file": "/app/outputs/site_events_1200.csv",
+      "action": "Calculate per-site chemistry and support onsets with lower bounds for censored support, label strict ordering or unresolved sites, and leave all unobserved times blank. Keep exact first-exit operations and branch assignments."
+    },
+    {
+      "id": "s3",
+      "title": "Recompute branch, timing and rate results",
+      "role": "scored",
+      "output_file": "/app/outputs/summary_1200.json",
+      "action": "From the joined rows calculate observed-exit and all-resolved-order denominators separately, exact N-H and carbon-centered counts, finite-lag count, seed-resolved N-H at-risk rates and the five-point ln-rate regression extrapolation at 1200 K. State which data remain censored."
+    }
+  ],
+  "outputs": [
+    {
+      "file": "site_events_1200.csv",
+      "format": "csv",
+      "purpose": "scored",
+      "target_policy": "structural_audit",
+      "description": "576 A-site rows retaining the original operation, censoring flags, finite onset times where observed, support lower bound, order and finite lag only when both onsets occur."
+    },
+    {
+      "file": "summary_1200.json",
+      "format": "json",
+      "purpose": "scored",
+      "target_policy": "reference_match",
+      "description": "Per-seed and pooled 1200 K branch, ordering and rate statistics plus the distinct five-temperature point-fit extrapolation and explicit scope limit."
+    }
+  ],
+  "constraints": "Preserve all 576 sites and both censor flags. The 312 observed chemical exits are not the same denominator as the 326 sites with resolved ordering; 250 sites have unresolved order. Calculate a finite lag only when both onsets are observed. Count exact single C-H and C-N operations only; compound H-plus-skeleton changes belong to other. No bulk-framework-collapse or experimental-temperature mechanistic inference."
+}

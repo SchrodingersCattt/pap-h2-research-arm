@@ -41,3 +41,24 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 The generated `outputs/site_events.csv` and `outputs/summary.json` are ignored
 by Git. The input tables define an event-level reanalysis; they are not
 instructions to regenerate the underlying molecular-dynamics trajectories.
+
+## Separate 1200 K PAP-H2 check
+
+[`task/task_spec_1200.json`](task/task_spec_1200.json) defines a separate
+analysis-level reproduction of the PAP-H2 1200 K check behind SI Figure S22.
+Its compact inputs, upstream source hashes and right-censoring contract are
+in [`task/1200-INPUTS.md`](task/1200-INPUTS.md). This extension leaves the
+original nine-seed 1666 K benchmark unchanged. To reproduce from the bundled
+CSV observations (no NumPy required):
+
+```sh
+python3 scripts/reproduce_1200.py --inputs task/data/1200 --output outputs
+python3 -m unittest discover -s tests -p 'test_*.py'
+```
+
+The output contains 576 per-site records with observed onsets or censoring
+bounds and independently recomputed branch, timing and at-risk-rate summaries.
+The five high-temperature N–H mean rates are bundled to fit a point-estimate
+Arrhenius line; neither the 1200 K results nor the fitted coefficients are
+inputs. This is not a raw-trajectory rerun or evidence of a reaction mechanism
+at experimental decomposition temperatures.
