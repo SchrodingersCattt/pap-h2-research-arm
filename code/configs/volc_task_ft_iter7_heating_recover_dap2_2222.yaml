@@ -1,0 +1,47 @@
+TaskName: paph2-ft7-dap2-t2222-recover-seed1
+Entrypoint: |
+  python /aisi-nas/researcher/personal/pap-h2/workflow/recover_ft_iter7_heating_seed.py \
+    --root /aisi-nas/researcher/personal/pap-h2 \
+    --material DAP-2 \
+    --temperature 2222 \
+    --seed 26083101 \
+    --model-id ft_iter7 \
+    --source-deployment-dir /aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2/T2222/seed-26083102 \
+    --structures-manifest /aisi-nas/researcher/personal/pap-h2/runtime/structures/structures_manifest.json \
+    --data /aisi-nas/researcher/personal/pap-h2/runtime/structures/DAP-2/conf.lmp \
+    --output-dir /aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2/T2222/seed-26083101 \
+    --env-root /aisi-nas/researcher/conda_env/deepmd-dpa4-t211 \
+    --lammps /aisi-nas/researcher/conda_env/deepmd-dpa4-t211/kokkos/a800/bin/lmp \
+    --renderer /aisi-nas/researcher/personal/pap-h2/scripts/render_lammps_input_model_devi.py \
+    --validator /aisi-nas/researcher/personal/pap-h2/scripts/validate_lammps_log.py \
+    --out-freq 1000 \
+    --relative 1.0 \
+    --expected-final-step 1000000 \
+    --campaign-seeds 26083101 26083102 26083103
+Framework: "PyTorchDDP"
+TaskRoleSpecs:
+  - RoleName: "worker"
+    RoleReplicas: 1
+    Flavor: "ml.pni2l.3xlarge"
+ActiveDeadlineSeconds: 86400
+Storages:
+  - Type: "Nas"
+    MountPath: "/aisi-nas"
+    NasId: "NAS_ID"
+  - Type: "Nas"
+    MountPath: "/aisi-vepfs"
+    NasId: "NAS_ID"
+ImageUrl: "vemlp-cn-beijing.cr.volces.com/preset-images/python:3.12-ubuntu22.04"
+CacheType: "Cloudfs"
+Priority: 4
+RetryOptions:
+  EnableRetry: false
+DiagOptions:
+  - Name: EnvironmentalDiagnosis
+    Enable: false
+  - Name: PythonDetection
+    Enable: false
+  - Name: LogDetection
+    Enable: false
+  - Name: PySpyDump
+    Enable: false

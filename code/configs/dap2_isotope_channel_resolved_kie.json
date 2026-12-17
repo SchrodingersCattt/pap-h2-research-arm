@@ -1,0 +1,50 @@
+{
+  "schema": "pap-h2.dap2-channel-resolved-isotope-comparison/v1",
+  "model": "ft_iter7",
+  "material": "DAP-2",
+  "temperatures_K": [1666, 1818, 2000, 2222, 2500],
+  "persistent_window_frames": 50,
+  "window_frames": 50,
+  "method": "persistent_first_exit",
+  "frame_fs": 10.0,
+  "minimum_fit_temperatures": 4,
+  "extrapolation_temperatures_K": [],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 26110804,
+  "bootstrap_method": "independent H and D seed clusters; each seed resampled as a block across temperatures for Arrhenius fits; independent seed resampling within each temperature for branch fractions",
+  "channels": [
+    {"channel_id": "PX-NH", "label": "N-H/D parent-site loss"},
+    {"channel_id": "PX-CH", "label": "C-H parent-site loss"},
+    {"channel_id": "PX-CN", "label": "C-N parent-site loss"},
+    {"channel_id": "PX-TOTAL", "label": "All A-site first exits"}
+  ],
+  "other_channel_id": "PX-OTHER",
+  "inputs": {
+    "h_rates": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-h-control/audit/channel_rates_by_seed.csv",
+    "h_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-h-control/analysis_manifest.json",
+    "d_rates": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/audit/channel_rates_by_seed.csv",
+    "d_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/analysis_manifest.json",
+    "h_direct_rates": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-h-control/direct_transfer_all/audit/asite_perchlorate_rates.csv",
+    "h_direct_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-h-control/direct_transfer_all/analysis_manifest.json",
+    "d_direct_rates": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/direct_transfer_all/audit/asite_perchlorate_rates.csv",
+    "d_direct_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/direct_transfer_all/analysis_manifest.json",
+    "h_direct_coverage_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-h-control/direct_coverage/analysis_manifest.json",
+    "d_direct_coverage_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/direct_coverage/analysis_manifest.json"
+  },
+  "direct_transfer": {
+    "operation": "H-:N",
+    "pathway": "n_h_to_perchlorate",
+    "perchlorate_smiles": "[O][Cl]([O])([O])[O]",
+    "protonated_perchlorate_smiles": "[H][O][Cl]([O])([O])[O]"
+  },
+  "reactant_vibration_scenario": {
+    "n_h_wavenumbers_cm-1": [2290, 2800, 3446],
+    "temperatures_K": [630, 650, 680],
+    "nitrogen_mass_u": 14.003074,
+    "hydrogen_mass_u": 1.007825,
+    "deuterium_mass_u": 2.014102,
+    "source_doi": "10.1080/00387017608067439",
+    "source_scope": "2290–3446 cm-1 is a reported range across 42 N–H···O crystal bonds, not a DAP-2 measurement; 2800 is an illustrative intermediate value."
+  },
+  "claim_boundary": "These are classical, sample-level, apparent channel rate ratios. First-exit channel rates are cause-specific hazards and are not elementary rate constants. The exact N-H-to-perchlorate reaction-graph rate is a separate full-trajectory statistic and is not atom-resolved per event. Neither result is a DSC prediction or an elementary KIE."
+}

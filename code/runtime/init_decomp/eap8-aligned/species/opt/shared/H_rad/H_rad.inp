@@ -1,0 +1,13 @@
+# H_rad: charge=0 mult=2
+# Isolated H atom; no vibrational modes.
+! UKS PBE0 def2-TZVP D3BJ TightSCF
+
+%maxcore 2000
+
+%scf
+  MaxIter 500
+end
+
+* xyz 0 2
+  H        0.00000000       0.00000000       0.00000000
+*

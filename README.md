@@ -1,4 +1,8 @@
-# PAP-H2 research ARM
+# PAP-H2 research code and event tables
+
+[All project source code](code/README.md) ¡¤ [File checksums](code/SHA256SUMS) ¡¤ [1666 K inputs](task/data) ¡¤ [1200 K inputs](task/data/1200)
+
+## Event-table reproduction
 
 This repository defines an analysis-level agent task for the 1666 K
 DAP-2, PAP-2, and PAP-H2 event records. The small, atom-identified inputs,

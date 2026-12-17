@@ -1,0 +1,33 @@
+TaskName: paph2-dap2-isotope-batch-b
+Entrypoint: |
+  /aisi-nas/researcher/conda_env/deepmd-dpa4-t211/bin/python /aisi-nas/researcher/personal/pap-h2/scripts/run_isotope_heating.py \
+    --input-manifest /aisi-nas/researcher/personal/pap-h2/manifests/dap2_isotope_heating.json \
+    --config /aisi-nas/researcher/personal/pap-h2/configs/dap2_isotope_heating.json \
+    --batch B
+Framework: "PyTorchDDP"
+TaskRoleSpecs:
+  - RoleName: "worker"
+    RoleReplicas: 1
+    Flavor: "ml.pni2l.3xlarge"
+ActiveDeadlineSeconds: 86400
+Storages:
+  - Type: "Nas"
+    MountPath: "/aisi-nas"
+    NasId: "NAS_ID"
+  - Type: "Nas"
+    MountPath: "/aisi-vepfs"
+    NasId: "NAS_ID"
+ImageUrl: "vemlp-cn-beijing.cr.volces.com/preset-images/python:3.12-ubuntu22.04"
+CacheType: "Cloudfs"
+Priority: 4
+RetryOptions:
+  EnableRetry: false
+DiagOptions:
+  - Name: EnvironmentalDiagnosis
+    Enable: false
+  - Name: PythonDetection
+    Enable: false
+  - Name: LogDetection
+    Enable: false
+  - Name: PySpyDump
+    Enable: false

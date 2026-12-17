@@ -1,0 +1,71 @@
+schema_version: 1
+reference:
+  repository: https://github.com/SchrodingersCattt/DeepEMs-25-Research
+  commit: ca81b4ac3859f794509bee2ca6b2e26916d34cf6
+  scripts: 03.md_scripts
+reacnet:
+  nohmm: true
+  use_ase: true
+  ase_cutoff_mult: 1.20
+  ase_pair_cutoffs: "K-H:0,K-C:0,K-N:0,K-O:0,K-Cl:0,K-K:0"
+  connectivity_model: K is retained as an isolated spectator in covalent species graphs
+  items: species
+  implementation: 1.6.16.dev62+g10bb19b69
+  items_pr: https://github.com/deepmodeling/reacnetgenerator/pull/2475
+  memory_fix_branch: https://github.com/SchrodingersCattt/reacnetgenerator/tree/feat/memory-scalable-reactions
+  memory_fix_commit: e3cfe3d4
+  memory_fix_deployed: true
+  memory_fix_runtime: /aisi-nas/researcher/algorithm/reacnetgenerator-runtime/e3cfe3d4
+  stepinterval: 2
+  maxspecies: 50
+  nproc: 8
+species:
+  frame_stride: 10
+  thresholds_A:
+    O_H: 1.26
+    Cl_H: 1.56
+    N_H: 1.27
+    Cl_O: 1.70
+    N_N_min: 0.01
+    N_N_max: 1.15
+    C_O_CO2: 1.30
+    C_O_CO: 1.20
+    C_C_min: 1.20
+    C_H_min: 1.00
+collisions:
+  sampling_stride: 2
+  threshold_multiplier: 1.20
+  frame_intervals:
+    - [1, 2]
+    - [2, 4]
+    - [4, 12]
+    - [12, 28]
+    - [28, 60]
+    - [60, 124]
+    - [124, 252]
+    - [252, 508]
+    - [508, 999]
+materials:
+  DAP-2:
+    parent_formula: {C: 6, H: 14, N: 2}
+    topology: dabco
+    b_site: K
+  PAP-H2:
+    parent_formula: {C: 5, H: 14, N: 2}
+    topology: seven_ring
+    b_site: K
+  PAP-2:
+    parent_formula: {C: 4, H: 12, N: 2}
+    topology: six_ring
+    b_site: K
+  PAP-H4:
+    parent_formula: {C: 5, H: 14, N: 2}
+    topology: seven_ring
+    b_site: ammonium
+rates:
+  timestep_fs: 0.1
+  minimum_path_occurrence: 11
+arrhenius:
+  minimum_valid_temperatures: 4
+  bootstrap_samples: 2000
+  random_seed: 260831

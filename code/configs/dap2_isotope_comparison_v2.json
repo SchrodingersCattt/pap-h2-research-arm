@@ -1,0 +1,39 @@
+{
+  "schema": "pap-h2.isotope-comparison-config/v1",
+  "model": "ft_iter7",
+  "material": "DAP-2",
+  "channel_id": "PX-NH",
+  "method": "persistent_first_exit",
+  "window_frames": 50,
+  "frame_fs": 10.0,
+  "temperatures_K": [1666, 1818, 2000, 2222, 2500],
+  "minimum_fit_temperatures": 4,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 26110804,
+  "bootstrap_method": "independent isotope seed clusters; each seed is resampled as a block across temperatures",
+  "extrapolation_temperatures_K": [630, 650, 680],
+  "direct_transfer": {
+    "operation": "H-:N",
+    "pathway": "n_h_to_perchlorate",
+    "perchlorate_smiles": "[O][Cl]([O])([O])[O]",
+    "protonated_perchlorate_smiles": "[H][O][Cl]([O])([O])[O]",
+    "minimum_observed_occurrence": 1,
+    "missing_seed_policy": "Unobserved or unreported seed-channel rows remain missing; they are not silently replaced by zero."
+  },
+  "mixed_isotope_model": {
+    "temperature_K": 1666,
+    "trajectory_duration_fs": 100010,
+    "donors_per_a_site": 2,
+    "assumptions": "Independent constant first-exit hazards; HD channel and total hazards are arithmetic means of H2 and D2 endpoints; no isotope exchange. Actual initial H2/HD/D2 counts are used."
+  },
+  "reactant_vibration_scenario": {
+    "n_h_wavenumbers_cm-1": [2290, 2800, 3446],
+    "temperatures_K": [630, 650, 680],
+    "nitrogen_mass_u": 14.003074,
+    "hydrogen_mass_u": 1.007825,
+    "deuterium_mass_u": 2.014102,
+    "source_doi": "10.1080/00387017608067439",
+    "source_scope": "2290–3446 cm-1 is a reported range across 42 N–H···O crystal bonds, not a DAP-2 measurement; 2800 is an illustrative intermediate value."
+  },
+  "claim_boundary": "Formal extrapolation of classical apparent first-exit rates is not an experimental KIE; the reactant-only harmonic factor is a scenario, not a prediction or bound."
+}

@@ -1,0 +1,73 @@
+schema_version: 1
+project: pap-h2-dpa4c-zero-shot
+workspace: /aisi-nas/researcher/personal/pap-h2
+runtime_root: /aisi-nas/researcher/personal/pap-h2/runtime
+
+model:
+  path: /aisi-nas/researcher/personal/deepems-lam/30.stability/jobs/archive_tnt_msst/dpa4c_compress_kokkos_tnt_demo/a800/dpa4c_scratch_1m_compressed.pt2
+  sha256: 35403134e6a336e749058b284e1437a0c34fd234b64e4e57f73f9e076c60dd0a
+
+temperatures_K: [1666, 1818, 2000, 2222, 2500]
+seeds: [26083101, 26083102, 26083103]
+
+md:
+  timestep_fs: 0.1
+  npt:
+    temperature_K: 300
+    pressure_bar: 1
+    duration_ps: 10
+    steps: 100000
+  nvt:
+    duration_ps: 100
+    steps: 1000000
+  thermostat_damping_ps: 0.01
+  barostat_damping_ps: 0.1
+  nvt_dump_every_steps: 100
+  npt_dump_every_steps: 1000
+  thermo_every_steps: 1000
+  restart_every_steps: 100000
+
+materials:
+  DAP-2:
+    source: /aisi-nas/researcher/personal/prop_pred_abx/data/pems/confs/DAP-2.cif
+    disorder: none
+    z: 8
+    formula_units: 192
+    atoms_per_formula: 38
+    expected_atoms: 7296
+    formula: {C: 6, H: 14, N: 2, K: 1, Cl: 3, O: 12}
+    supercell_matrix: [[3, 0, 0], [0, 2, 2], [0, -2, 2]]
+  PAP-H2:
+    source: /aisi-nas/researcher/personal/pap-h2/runtime/raw/PAP-H2_RT.cif
+    disorder: none
+    z: 8
+    formula_units: 192
+    atoms_per_formula: 37
+    expected_atoms: 7104
+    formula: {C: 5, H: 14, N: 2, K: 1, Cl: 3, O: 12}
+    supercell_matrix: [[3, 2, 0], [-3, 2, 0], [0, 0, 2]]
+  PAP-2:
+    source: /aisi-nas/researcher/personal/pap-h2/runtime/raw/PAP-2_CCDC_2354496.cif
+    disorder: none
+    z: 8
+    formula_units: 192
+    atoms_per_formula: 34
+    expected_atoms: 6528
+    formula: {C: 4, H: 12, N: 2, K: 1, Cl: 3, O: 12}
+    supercell_matrix: [[3, 1, 0], [-3, 1, 0], [0, 0, 4]]
+  PAP-H4:
+    source: /aisi-nas/researcher/personal/prop_pred_abx/data/pems/confs/PAP-H4.cif
+    disorder: optimal
+    disorder_coupled: false
+    z: 16
+    formula_units: 192
+    atoms_per_formula: 41
+    expected_atoms: 7872
+    formula: {C: 5, H: 18, N: 3, Cl: 3, O: 12}
+    supercell_matrix: [[2, 0, 0], [0, 3, 0], [0, 0, 2]]
+
+volcengine:
+  queue_id: QUEUE_ID
+  flavor: ml.pni2l.3xlarge
+  active_deadline_seconds: 86400
+  retry: false

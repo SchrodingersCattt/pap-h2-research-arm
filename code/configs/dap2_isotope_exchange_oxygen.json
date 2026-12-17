@@ -1,0 +1,14 @@
+{
+  "schema": "pap-h2.isotope-exchange-oxygen-config/v1",
+  "model": "ft_iter7",
+  "window_success": "/aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2_nh-d50-random/_exchange_preflight/attempt-01/_window/attempt-01/SUCCESS.json",
+  "window_success_sha256": "0ecb1d9dcec8b45676ae8eff33616bdbd7f95bfc3af81af0fe9353d1c4734ea3",
+  "reacnet_success": "/aisi-nas/researcher/personal/pap-h2/runtime/reacnet/ft_iter7/reacnet-si01-10fs-dap2-nh-d50-random/inputs/T1666/seed-26083101/SUCCESS.json",
+  "reacnet_success_sha256": "a74ca979b9c417dc69a356360d1e0b9374740c0f1a92b273c8d02da76b969f65",
+  "route_sha256": "8e16c60dcd84a53573f2c4d0c0368b2cf0575e208cbacf934d333b552f60517e",
+  "oxygen_hydrogen_cutoff_A": 1.164,
+  "water_like_smiles": "[H][O][H]",
+  "minimum_contiguous_snapshots": 51,
+  "trajectory_frame_fs": 10.0,
+  "claim_boundary": "Joint unique O–H/D distance contacts and ReacNet water-like species for one candidate; shared oxygen does not by itself prove a direct, concerted, or causal exchange mechanism."
+}

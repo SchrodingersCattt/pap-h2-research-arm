@@ -1,0 +1,30 @@
+TaskName: paph2-ft7-si01-recovery
+Entrypoint: |
+  bash /aisi-nas/researcher/personal/pap-h2/scripts/finalize_si01_analysis_only.sh
+Framework: "Custom"
+TaskRoleSpecs:
+  - RoleName: "worker"
+    RoleReplicas: 1
+    Flavor: "ml.r3i.8xlarge"
+ActiveDeadlineSeconds: 14400
+Storages:
+  - Type: "Nas"
+    MountPath: "/aisi-nas"
+    NasId: "NAS_ID"
+  - Type: "Nas"
+    MountPath: "/aisi-vepfs"
+    NasId: "NAS_ID"
+ImageUrl: "vemlp-cn-beijing.cr.volces.com/preset-images/python:3.12-ubuntu22.04"
+CacheType: "Cloudfs"
+Priority: 4
+RetryOptions:
+  EnableRetry: false
+DiagOptions:
+  - Name: EnvironmentalDiagnosis
+    Enable: false
+  - Name: PythonDetection
+    Enable: false
+  - Name: LogDetection
+    Enable: false
+  - Name: PySpyDump
+    Enable: false

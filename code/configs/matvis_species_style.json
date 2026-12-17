@@ -1,0 +1,11 @@
+{
+  "render": {
+    "element_colors": {
+      "C":  "#5E5E5E",
+      "H":  "#EEEEEE",
+      "N":  "#2C61AF",
+      "O":  "#CC3333",
+      "Cl": "#218E6A"
+    }
+  }
+}

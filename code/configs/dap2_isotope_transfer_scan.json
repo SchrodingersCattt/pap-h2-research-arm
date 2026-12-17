@@ -1,0 +1,15 @@
+{
+  "schema": "pap-h2.isotope-transfer-scan-config/v1",
+  "model": "ft_iter7",
+  "local_hessian_manifest": "/aisi-nas/researcher/personal/pap-h2/manifests/dap2_isotope_local_hessian.json",
+  "local_hessian_manifest_sha256": "0e6c844408c79fd241d3610d3c16e6102d89c74c033b6792f88630cb3dfe6cb9",
+  "site_id": "shorter_h_o",
+  "model_index": 0,
+  "image_fractions": [0.0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1.0],
+  "target_initial_h_o_distance_A": 1.0,
+  "minimization": {"style": "fire", "energy_tolerance": 0.0, "force_tolerance_eV_A": 0.0001, "max_iterations": 1500, "max_evaluations": 15000},
+  "n_h_contact_cutoff_A": 1.224,
+  "cl_o_contact_cutoff_A": 1.9,
+  "timeout_seconds_per_image": 900,
+  "claim_boundary": "A fixed-cell, fixed-H straight-line scan on one classical potential; constrained image energies are not an activation barrier, validated transition state, or experimental KIE."
+}

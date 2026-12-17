@@ -1,0 +1,40 @@
+schema_version: 2
+campaign: npt300
+directory_contract: data/npt300/{model}/standard
+temperature_K: 300
+materials: [DAP-2, PAP-2, PAP-H2, PAP-H4]
+seeds: [26090101, 26090102, 26090103]
+
+md:
+  ensemble: npt
+  cell_coupling: iso
+  pressure_bar: 1.0
+  timestep_fs: 0.5
+  equilibration_ps: 20.0
+  production_ps: 200.0
+  dump_every_steps: 20
+  thermo_every_steps: 200
+
+analysis:
+  production_start_step: 40000
+  production_end_step: 440000
+  sampling_intervals_fs: [10, 20, 50, 100]
+  max_lag_ps: 50.0
+  blocks: 4
+  block_c2_lag_ps: 10.0
+  equilibration_block_ps: 5.0
+  analysis_interval_fs: 100.0
+  orientation_interval_fs: 10.0
+  shape_interval_fs: 50000.0
+  contact_interval_fs: 1000.0
+  a_x_cutoff_A: 8.0
+  contact_cutoff_A: 2.6
+  cshm_random_inits: 2
+  cshm_max_iter: 20
+
+provenance:
+  model_id: explicit input-manifest field
+  molcryskit_source: /aisi-nas/researcher/personal/MolCrysKit-main-1961b17
+  molcryskit_commit: b6a8e90920e8e3df199e71181f5cce5bb2dbefca
+  cshm_initialization_seed: record at analysis time
+  claim_limit: pure 300 K NPT structure/dynamics; no heating or experimental inputs

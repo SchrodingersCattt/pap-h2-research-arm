@@ -1,0 +1,119 @@
+{
+  "api_version": "1.0",
+  "deepmd_version": "3.2.0",
+  "train": {
+    "command": "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/bin/dp",
+    "machine": {
+      "batch_type": "Shell",
+      "context_type": "ssh",
+      "local_root": "./",
+      "remote_profile": {
+        "hostname": "compute.example.invalid",
+        "port": 22,
+        "username": "root",
+        "timeout": 120
+      },
+      "remote_root": "/aisi-nas/researcher/personal/_dpgen_workplace/pap-h2/train"
+    },
+    "resources": {
+      "batch_type": "Shell",
+      "number_node": 1,
+      "cpu_per_node": 16,
+      "gpu_per_node": 2,
+      "group_size": 4,
+      "para_deg": 1,
+      "strategy": {
+        "if_cuda_multi_devices": true,
+        "ratio_unfinished": 0.0
+      },
+      "envs": {
+        "OMP_NUM_THREADS": 1,
+        "MKL_NUM_THREADS": 1,
+        "OPENBLAS_NUM_THREADS": 1,
+        "DP_INTRA_OP_PARALLELISM_THREADS": 1,
+        "DP_INTER_OP_PARALLELISM_THREADS": 1,
+        "DP_INTERFACE_PREC": "high",
+        "DP_CUDA_INFER": 2,
+        "CPATH": "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/lib/python3.12/site-packages/nvidia/cuda_runtime/include:/aisi-nas/researcher/personal/_dpgen_workplace/pap-h2/tools/cccl-12.6.77/nvidia/cuda_cccl/include",
+        "LD_LIBRARY_PATH": "/root/miniconda3/lib:/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/lib",
+        "CUDA_HOME": "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211"
+      }
+    }
+  },
+  "model_devi": {
+    "command": "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/bin/lmp",
+    "machine": {
+      "batch_type": "Shell",
+      "context_type": "ssh",
+      "local_root": "./",
+      "remote_profile": {
+        "hostname": "compute.example.invalid",
+        "port": 22,
+        "username": "root",
+        "timeout": 120
+      },
+      "remote_root": "/aisi-nas/researcher/personal/_dpgen_workplace/pap-h2/model_devi"
+    },
+    "resources": {
+      "batch_type": "Shell",
+      "number_node": 1,
+      "cpu_per_node": 16,
+      "gpu_per_node": 2,
+      "group_size": 0,
+      "para_deg": 1,
+      "strategy": {
+        "if_cuda_multi_devices": true,
+        "ratio_unfinished": 0.2
+      },
+      "envs": {
+        "OMP_NUM_THREADS": 1,
+        "MKL_NUM_THREADS": 1,
+        "OPENBLAS_NUM_THREADS": 1,
+        "DP_INTRA_OP_PARALLELISM_THREADS": 1,
+        "DP_INTER_OP_PARALLELISM_THREADS": 1,
+        "DP_INTERFACE_PREC": "high",
+        "DP_CUDA_INFER": 2,
+        "CPATH": "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/lib/python3.12/site-packages/nvidia/cuda_runtime/include:/aisi-nas/researcher/personal/_dpgen_workplace/pap-h2/tools/cccl-12.6.77/nvidia/cuda_cccl/include",
+        "LD_LIBRARY_PATH": "/root/miniconda3/lib:/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/lib",
+        "CUDA_HOME": "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211"
+      }
+    }
+  },
+  "fp": {
+    "command": "source /etc/profile >/dev/null 2>&1 || true; module purge; module load deepmdkit/3.0.2 cp2k/2025.1-gcc-9.5.0-mpich-3.4.3-ch4; ulimit -s unlimited; ulimit -c 0; export UCX_TLS=self,sm; yhrun -n 64 /APP/u22/x86/cp2k/cp2k-2025.1/exe/local/cp2k.psmp -i input.inp -o output",
+    "machine": {
+      "batch_type": "slurm",
+      "context_type": "ssh",
+      "local_root": "./",
+      "remote_profile": {
+        "hostname": "127.0.0.1",
+        "port": 16666,
+        "username": "sysu_wxzhang_3",
+        "key_filename": "/123/researcher/HPC_key/sysu_wxzhang_3.id",
+        "timeout": 30
+      },
+      "remote_root": "/GLOBALFS/sysu_wxzhang_3/researcher/dpgen_workspace/pap-h2/fp"
+    },
+    "resources": {
+      "batch_type": "slurm",
+      "number_node": 1,
+      "cpu_per_node": 64,
+      "gpu_per_node": 0,
+      "queue_name": "deimos",
+      "group_size": 1,
+      "para_deg": 1,
+      "custom_flags": [
+        "#SBATCH --job-name=pap-h2-fp",
+        "#SBATCH --exclude=cnode5407"
+      ],
+      "strategy": {
+        "ratio_unfinished": 0.0
+      },
+      "envs": {
+        "OMP_NUM_THREADS": 1,
+        "OPENBLAS_NUM_THREADS": 1,
+        "MKL_NUM_THREADS": 1
+      }
+    }
+  }
+}

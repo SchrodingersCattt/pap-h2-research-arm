@@ -1,0 +1,69 @@
+schema_version: 2
+campaign: heating
+directory_contract: data/heating/{model}/{variant}
+
+variants:
+  reacnet-si01-10fs-paph2-1200k-200ps:
+    model: ft_iter7
+    effective_frame_fs: 10
+    runtime_root: runtime/heating/ft_iter7/reacnet-si01-10fs-paph2-1200k-200ps
+    reacnet:
+      stepinterval: 1
+      items: [species, reactions]
+      use_ase: true
+      ase_cutoff_mult: 1.2
+      ase_pair_cutoffs: {K-H: 0, K-C: 0, K-N: 0, K-O: 0, K-Cl: 0, K-K: 0}
+      nohmm: true
+    persistent:
+      frame_count: 20001
+      frame_fs: 10
+      persistence_frames: 50
+      persistence_fs: 500
+      sensitivity_frames: [1, 2, 4, 6, 10, 20, 50, 100]
+    channel_rates:
+      primary_window_frames: 50
+      windows_frames: [1, 2, 4, 5, 6, 10, 20, 50, 100]
+      h_destination_delay_frames: 50
+      survival_fraction_window: [0.15, 0.90]
+      survival_minimum_points: 5
+      minimum_temperatures: 3
+      workers: 3
+    expected:
+      selected_trajectories: 3
+      sites_per_trajectory: 192
+      required_sidecars: [species, reactions, route, moname]
+    event_ordering:
+      geometry_root: data/heating/ft_iter7/reacnet-si01-10fs-paph2-1200k-200ps/kcl6_geometry
+      materials: [PAP-H2]
+      temperatures_K: [1200]
+      sample_interval_fs: 100
+      chemistry_persistence_fs: 500
+      framework_loss_fs: 500
+      neighborhood_endpoint: median
+      chemistry_windows_fs: [100, 200, 500, 1000]
+      framework_windows_fs: [100, 500, 1000]
+      # The existing null routine requires every chemistry time to be observed;
+      # this low-temperature analysis must preserve right-censored sites instead.
+      nulls: {replicates: 0, random_seed: 20261021}
+    data_root: data/heating/ft_iter7/reacnet-si01-10fs-paph2-1200k-200ps
+    figure_root: figures/heating/ft_iter7/reacnet-si01-10fs-paph2-1200k-200ps
+
+materials:
+  PAP-H2:
+    parent_formula: {C: 5, H: 14, N: 2}
+    topology: seven_ring
+    b_site: K
+
+rates:
+  timestep_fs: 0.1
+  minimum_path_occurrence: 11
+
+arrhenius:
+  minimum_valid_temperatures: 4
+  bootstrap_samples: 2000
+  random_seed: 260831
+
+claim_limits:
+  apparent_first_exit_arrhenius: "not an elementary barrier and not a DSC activation energy"
+  descendant_identity: resolution_limited
+  c2_c3_eligibility: "only frames with intact A center and associated ClO4 topology"

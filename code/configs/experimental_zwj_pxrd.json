@@ -1,0 +1,43 @@
+{
+  "structures": {
+    "DAP-2": "knowledge/crystallography/experimental_zwj_pxrd/DAP-2.cif",
+    "PAP-2": "knowledge/crystallography/experimental_zwj_pxrd/PAP-2_ccdc-2354496.cif",
+    "PAP-H2": "knowledge/crystallography/experimental_zwj_pxrd/PAP-H2_ccdc-1564731_378K.cif"
+  },
+  "csd_identifiers": {
+    "DAP-2": {"ccdc_deposition": 1528106, "refcode": "RORWON"},
+    "PAP-2": {"ccdc_deposition": 2354496, "refcode": "QAFLOD"},
+    "PAP-H2": {"ccdc_deposition": 1564731, "refcode": "XENFEE02"}
+  },
+  "csd_query_provenance": {
+    "method": "CCDC Python API TextNumericSearch.add_ccdc_number",
+    "api_version": "3.7.2",
+    "database_updates_through": "September 2026"
+  },
+  "radiation": {
+    "Kalpha1": {"wavelength_A": 1.540593, "relative_weight": 1.0},
+    "Kalpha2": {"wavelength_A": 1.544414, "relative_weight": 0.5},
+    "Kbeta": {
+      "wavelength_A": 1.392246,
+      "relative_weight": 0.0,
+      "included": false,
+      "reason": "The Rigaku export records wavelength but no residual Kbeta fraction; filtered Cu Kalpha radiation is assumed."
+    }
+  },
+  "two_theta": {"min_deg": 5.0, "max_deg": 50.0, "step_deg": 0.01},
+  "broadening": {
+    "profile": "gaussian",
+    "fwhm_deg_2theta": 0.10,
+    "status": "display-only; not fitted and not instrument-calibrated"
+  },
+  "bragg_ticks": {
+    "radiation_component": "Kalpha1",
+    "minimum_relative_intensity_percent": 1.0,
+    "display_merge_tolerance_deg": 0.02
+  },
+  "experimental_scans": {
+    "DAP-2": "DAP-2_2026-09-07_scan-1",
+    "PAP-2": "PAP-2_2026-09-13_scan-1",
+    "PAP-H2": "PAP-H2_2026-09-15_scan-1"
+  }
+}

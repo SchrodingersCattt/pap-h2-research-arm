@@ -1,0 +1,15 @@
+{
+  "schema": "pap-h2.cp2k-structures-spec/v1",
+  "material": "PAP-H2",
+  "temperature_K": 1666,
+  "seed": 26083101,
+  "trajectory": "runtime/heating/ft_iter7/PAP-H2/T1666/seed-26083101/dump_nvt_freq-100.lammpstrj",
+  "frame_index": 38,
+  "frame_note": "Same reactant frame as the reaction paths: last frame with an intact N-H bond (N-H 1.154 A, H...O 2.148 A) before the observed transfer.",
+  "donor_atom": 1016,
+  "cell_source": "runtime/structures/PAP-H2/ordered.cif",
+  "cell_charge": 0,
+  "cell_multiplicity": 1,
+  "supercell_relation": "The DPMD box (41.2970677 x 41.2886585 x 41.9214 A, 7104 atoms) is the experimental Pbca cell replicated (30/7) x (14/5) x 2, i.e. 24 unit cells or 192 formula units. A plane-wave calculation must use the 296-atom unit cell, not the DPMD supercell.",
+  "clusters": []
+}

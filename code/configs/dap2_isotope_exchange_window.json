@@ -1,0 +1,19 @@
+{
+  "schema": "pap-h2.isotope-exchange-window-config/v1",
+  "model": "ft_iter7",
+  "sample_id": "DAP-2_nh-d50-random",
+  "seed": 26083101,
+  "n_atom_id": 6235,
+  "phase": "confirmed_before_first_exit",
+  "exchange_preflight_success": "/aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2_nh-d50-random/_exchange_preflight/attempt-01/SUCCESS.json",
+  "exchange_preflight_success_sha256": "4d72de0e838923705f5ebc0919449a2bbe8bc6441f42c621a3e3fee5e22e1519",
+  "candidate_table": "/aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2_nh-d50-random/_exchange_preflight/attempt-01/sampled_switch_candidates.csv",
+  "candidate_table_sha256": "b23a1128d6784e570a85ff56cf2b42a099f8494c7c5735adc922047cc68d1181",
+  "first_raw_frame": 1800,
+  "last_raw_frame": 2150,
+  "trajectory_frame_fs": 10.0,
+  "raw_dump_interval_steps": 100,
+  "n_h_contact_cutoff_A": 1.224,
+  "minimum_contiguous_snapshots": 51,
+  "claim_boundary": "A distance-based N–H/N–D occupancy candidate at 10 fs resolution, not proof of a direct exchange mechanism or a rate constant."
+}

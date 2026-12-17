@@ -1,0 +1,13 @@
+{
+  "schema": "pap-h2.isotope-transfer-axis-scan-config/v1",
+  "model": "ft_iter7",
+  "prior_scan_success": "/aisi-nas/researcher/personal/pap-h2/runtime/structures/DAP-2_nh-d/_transfer_scan_feasibility/attempt-01/SUCCESS.json",
+  "prior_scan_success_sha256": "a04725b06a9c425bbdf6b86ffac05c016eeb83c5ae4922a269efa43b8a577e06",
+  "prior_scan_config": "/aisi-nas/researcher/personal/pap-h2/configs/dap2_isotope_transfer_scan.json",
+  "prior_scan_config_sha256": "72bd74850f2441fd42e0c656bbd74616f727fbc36fe8e8b187d5a6de4342cb00",
+  "fixed_axis": "z",
+  "image_fractions": [0.0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1.0],
+  "minimization": {"style": "fire", "energy_tolerance": 0.0, "force_tolerance_eV_A": 0.0001, "max_iterations": 1500, "max_evaluations": 15000},
+  "timeout_seconds_per_image": 900,
+  "claim_boundary": "Fixed-cell single-Cartesian-coordinate H scan on one classical potential; constrained image energies or force sign changes are not validated transition states, activation barriers, or experimental KIEs."
+}

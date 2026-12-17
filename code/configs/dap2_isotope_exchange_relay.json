@@ -1,0 +1,12 @@
+{
+  "schema": "pap-h2.isotope-exchange-relay-config/v1",
+  "model": "ft_iter7",
+  "oxygen_analysis_manifest": "/aisi-nas/researcher/personal/pap-h2/data/heating/ft_iter7/dap2-isotope-exchange-oxygen-audit/analysis_manifest.json",
+  "oxygen_analysis_manifest_sha256": "0c84e9d8acfa1ed6c82464e28fb910f38053e07730347544feb8651255d0c521",
+  "window_success": "/aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2_nh-d50-random/_exchange_preflight/attempt-01/_window/attempt-01/SUCCESS.json",
+  "window_success_sha256": "0ecb1d9dcec8b45676ae8eff33616bdbd7f95bfc3af81af0fe9353d1c4734ea3",
+  "three_h_oxygen_smiles": "[H][O]([H])[H]",
+  "minimum_shared_snapshots": 2,
+  "trajectory_frame_fs": 10.0,
+  "claim_boundary": "A single trajectory's short same-O contact and graph-species observations; charge, causality, elementary mechanism, exchange rate, and KIE are not established."
+}

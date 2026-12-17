@@ -1,0 +1,30 @@
+{
+  "schema": "pap-h2.dap2-initial-isotope-first-exit-destinations/v1",
+  "model": "ft_iter7",
+  "material": "DAP-2",
+  "channel_id": "PX-NH",
+  "pathway": "n_h",
+  "mixed_temperature_K": 1666,
+  "bootstrap": {
+    "method": "exact paired seed-cluster bootstrap enumeration with replacement",
+    "confidence_percent": 95,
+    "seed_count": 3
+  },
+  "sources": {
+    "full_d": {
+      "sample_id": "DAP-2_nh-d",
+      "labels": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/isotope_labels/audit/isotope_initial_first_exits.csv",
+      "labels_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/isotope_labels/analysis_manifest.json",
+      "destinations": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/audit/h_destination_events.csv",
+      "events_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d/analysis_manifest.json"
+    },
+    "random_50": {
+      "sample_id": "DAP-2_nh-d50-random",
+      "labels": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d50-random/isotope_labels/audit/isotope_initial_first_exits.csv",
+      "labels_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d50-random/isotope_labels/analysis_manifest.json",
+      "destinations": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d50-random/audit/h_destination_events.csv",
+      "events_manifest": "data/heating/ft_iter7/reacnet-si01-10fs-dap2-nh-d50-random/analysis_manifest.json"
+    }
+  },
+  "claim_boundary": "Destination species of a single initial-site H/D candidate at the first-exit onset and 500 fs later; not proof of the current N-H/D donor bond, the atom in an exact reaction graph, or an elementary KIE."
+}

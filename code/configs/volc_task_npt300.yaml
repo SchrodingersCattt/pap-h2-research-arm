@@ -1,0 +1,30 @@
+TaskName: pap-h2-npt300-placeholder
+Entrypoint: |
+  bash /aisi-vepfs/researcher/personal/pap-h2/scripts/run_npt300_material.sh DAP-2
+Framework: "PyTorchDDP"
+TaskRoleSpecs:
+  - RoleName: "worker"
+    RoleReplicas: 1
+    Flavor: "ml.pni2l.3xlarge"
+ActiveDeadlineSeconds: 86400
+Storages:
+  - Type: "Nas"
+    MountPath: "/aisi-nas"
+    NasId: "NAS_ID"
+  - Type: "Nas"
+    MountPath: "/aisi-vepfs"
+    NasId: "NAS_ID"
+ImageUrl: "vemlp-cn-beijing.cr.volces.com/preset-images/python:3.12-ubuntu22.04"
+CacheType: "Cloudfs"
+Priority: 4
+RetryOptions:
+  EnableRetry: false
+DiagOptions:
+  - Name: EnvironmentalDiagnosis
+    Enable: false
+  - Name: PythonDetection
+    Enable: false
+  - Name: LogDetection
+    Enable: false
+  - Name: PySpyDump
+    Enable: false

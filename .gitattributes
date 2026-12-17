@@ -1,2 +1,3 @@
 # Published input hashes must be stable across Windows and Linux checkouts.
 *.csv -text
+code/** -text

@@ -1,0 +1,9 @@
+[
+  {"pattern": "^The challenge of A-site cation replacement", "color": "0070C0"},
+  {"pattern": "^Across the simulated K–perchlorate series", "color": "0070C0"},
+  {"pattern": "^Atom-resolved MD trajectories capture direct hydrogen transfer", "color": "C0504D"},
+  {"pattern": "^Electronic-structure comparison|^Figure S20\\.|^Figure S21\\.", "color": "C0504D"},
+  {"pattern": "^(?:\\d+[.] )?Published energetic-property context|^For context, the table includes|^Table S13\\.|^Values are reproduced from the review", "color": "548235"},
+  {"pattern": "^Friction sensitivity of PAP-H2|^Table S3\\.", "color": "548235"},
+  {"pattern": "^Figure S16\\.|^Figure S17\\.|^Figure S19\\.|^Figure S20\\.|^Figure S21\\.", "color": "C0504D"}
+]

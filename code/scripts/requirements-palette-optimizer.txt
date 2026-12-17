@@ -1,0 +1,4 @@
+# Optional: only needed for heating_colors.py --seed/--iterations and palette CVD QA.
+numpy>=1.24,<2.5
+colorspacious==1.1.2
+Pillow>=10

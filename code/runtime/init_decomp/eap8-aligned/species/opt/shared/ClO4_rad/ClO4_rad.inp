@@ -1,0 +1,17 @@
+# ClO4_rad: charge=0 mult=2
+# Perchlorate radical for electron transfer.
+! UKS PBE0 def2-TZVP D3BJ TightSCF Opt
+
+%maxcore 2000
+
+%scf
+  MaxIter 500
+end
+
+* xyz 0 2
+  Cl      -0.07775582       0.00002844      -0.00009626
+  O       -0.84157253       1.17781869       0.00121021
+  O       -0.84288020      -1.17687912      -0.00023930
+  O        0.92548387      -0.00121916       1.07995342
+  O        0.92428167       0.00026215      -1.08074607
+*

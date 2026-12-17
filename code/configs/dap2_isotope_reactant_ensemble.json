@@ -1,0 +1,11 @@
+{
+  "schema": "pap-h2.isotope-reactant-ensemble-config/v1",
+  "model": "ft_iter7",
+  "local_hessian_manifest": "/aisi-nas/researcher/personal/pap-h2/manifests/dap2_isotope_local_hessian.json",
+  "local_hessian_manifest_sha256": "0e6c844408c79fd241d3610d3c16e6102d89c74c033b6792f88630cb3dfe6cb9",
+  "model_indices": [1, 2, 3],
+  "minimization": {"style": "fire", "energy_tolerance": 0.0, "force_tolerance_eV_A": 1e-6, "max_iterations": 5000, "max_evaluations": 50000},
+  "maximum_residual_force_eV_A_for_diagnostic": 0.0001,
+  "timeout_seconds_per_command": 1800,
+  "claim_boundary": "Each model's fixed-cell reactant minimum and frozen N,H,O Hessian are a sensitivity diagnostic, not reference accuracy, a transition state, an experimental KIE, or a KIE bound."
+}

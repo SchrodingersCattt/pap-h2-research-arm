@@ -1,0 +1,22 @@
+{
+  "schema": "pap-h2.isotope-exchange-preflight-config/v1",
+  "model": "ft_iter7",
+  "sample_id": "DAP-2_nh-d50-random",
+  "temperature_K": 1666,
+  "seeds": [26083101, 26083102, 26083103],
+  "simulation_manifest": "/aisi-nas/researcher/personal/pap-h2/manifests/dap2_isotope_heating.json",
+  "simulation_manifest_sha256": "254805fe4ded3f342f4e0765646b9302c21e16a992c6e351115c7ed0d2f46c96",
+  "persistent_analysis_manifest": "/aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2_nh-d/_1666_preflight/attempt-01/DAP-2_nh-d50-random/analysis_manifest.json",
+  "persistent_analysis_manifest_sha256": "4c9ce4159a3aef41ed5a0ff3b6b8c409deef065a194b872e13923a35c906876e",
+  "persistent_exits": "/aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2_nh-d/_1666_preflight/attempt-01/DAP-2_nh-d50-random/audit/persistent_exits.csv",
+  "persistent_exits_sha256": "e980d6481eb9c330d8039b5331db72a181174c4ee2aca3e15aaa34c1b72c3a95",
+  "fixture_success": "/aisi-nas/researcher/personal/pap-h2/runtime/heating/ft_iter7/DAP-2_nh-d50-random/_exchange_preflight/_startup/fixture-01/SUCCESS.json",
+  "fixture_success_sha256": "d506e765a8f3e727d35ef26b175dd91a7a55db8bf34c68d1bea6c2af7bbc7d95",
+  "sample_stride_frames": 10,
+  "trajectory_frame_fs": 10.0,
+  "raw_dump_interval_steps": 100,
+  "expected_sampled_frames": 1001,
+  "minimum_consecutive_samples": 6,
+  "n_h_contact_cutoff_A": 1.224,
+  "claim_boundary": "Sampled distance-based N occupancy-switch candidates, not direct H/D exchange reactions, 10 fs-resolved persistence, or bond-resolved KIEs."
+}
