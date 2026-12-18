@@ -1,6 +1,10 @@
-# PAP-H2 research code and event tables
+# PAP-H2 | JPCL reproduction package
 
-[All project source code](code/README.md) ¡¤ [File checksums](code/SHA256SUMS) ¡¤ [1666 K inputs](task/data) ¡¤ [1200 K inputs](task/data/1200)
+[Figure and table index](code/INDEX.md) | [Rebuild instructions](code/README.md) | [Checksums](code/SHA256SUMS)
+
+The release covers Figures 1-4, S1-S22, Tables S1-S14 and the TOC graphic.
+Start with the two event analyses below or use the index to find the inputs and code for a specific result.
+Four Table S12 entries differ by 0.1 kJ/mol when rounded directly from the fitted values. See the [comparison](code/README.md#table-s12).
 
 ## Event-table reproduction
 
