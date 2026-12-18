@@ -184,7 +184,7 @@ def ensure_timeline(
     if output.exists():
         shutil.rmtree(output)
     command = [
-        "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/bin/python",
+        "python",
         str(launcher),
         "--type", "dump", "-i", str(sparse), "-a", *elements,
         "-n", "4", "--nohmm", "--stepinterval", "1", "--maxspecies", "50",

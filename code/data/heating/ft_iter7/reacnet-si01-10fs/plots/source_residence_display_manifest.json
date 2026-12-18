@@ -1,0 +1,63 @@
+{
+  "schema": "pap-h2.source-residence-display/v2",
+  "builder": {
+    "path": "scripts/products/build_source_residence_display.py",
+    "sha256": "eabfd7249e90edbc6b6a57d4f0cc3b6a1794e897567c211c7bd5ec1ac43cd4f6"
+  },
+  "persistent_exits": {
+    "path": "data/heating/ft_iter7/reacnet-si01-10fs/audit/persistent_exits.csv",
+    "sha256": "d35697e602cef838b9bb6d383ab794bdc2cb96277a958b2eb1b08b9229baf21a"
+  },
+  "gating_audit": {
+    "path": "source_residence_display_gating_audit.csv",
+    "sha256": "2eab46ecf43b614c0848048162eb0151b92a2c8b5bb942f60946735944450a37"
+  },
+  "gate": "A atoms matched by initial membership; t < accepted onset remains original parent; t >= onset uses named snapshot; returned parent named recovered parent",
+  "limitations": [
+    "Accepted 500 fs persistence is not recomputed; onset is not shifted by 500 fs",
+    "X remains raw/current; labels are source-conditioned, not necessarily whole-component states",
+    "No post-exit species lifetime filter; recovered parent is a named parent graph, not renewed survival",
+    "Raw atom-stage provenance and exact opening product roles are preserved"
+  ],
+  "status": "reviewed_candidate",
+  "raw_input": {
+    "path": "source_residence_atom_stages.csv.gz",
+    "sha256": "39351355b0c47c4598bc28207b0182c4c355a6eadb2875c6f5eb4b5977f42977"
+  },
+  "selected_stage_labels": [
+    "0 ps",
+    "1 ps",
+    "5 ps",
+    "20 ps",
+    "40 ps",
+    "60 ps",
+    "100 ps"
+  ],
+  "selected_stage_count": 7,
+  "raw_molecular_stage_count": 14,
+  "source_denominators": {
+    "A": 192.0,
+    "X": 576.0
+  },
+  "normalization": "A/X provenance weights 192/576; renderer unifies named states into 768-equivalent checkpoint columns",
+  "outputs": [
+    {
+      "path": "source_residence_display_nodes.csv",
+      "sha256": "9805f73f611307adbf5de107a33d8c556485cf4ca2dd5f501548e078a61c9f99"
+    },
+    {
+      "path": "source_residence_display_links.csv",
+      "sha256": "e043ee2a3e28585e19b921fa95350fdd0bad3d3a6964108ad073b3e5e6bd9558"
+    }
+  ],
+  "checks": {
+    "all_materials": true,
+    "all_seeds": true,
+    "all_selected_stages_covered": true,
+    "node_conservation": true,
+    "link_conservation": true,
+    "nonadjacent_links_rebuilt_from_atom_stages": true,
+    "accepted_500fs_onsets_reused": true,
+    "unexited_A_matches_accepted_sites": true
+  }
+}

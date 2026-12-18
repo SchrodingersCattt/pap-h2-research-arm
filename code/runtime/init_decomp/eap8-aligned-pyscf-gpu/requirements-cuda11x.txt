@@ -1,4 +1,0 @@
-gpu4pyscf-cuda11x==1.5.0
-cutensor-cu11==2.2.0
-pyscf==2.12.1
-cupy-cuda11x==13.6.0

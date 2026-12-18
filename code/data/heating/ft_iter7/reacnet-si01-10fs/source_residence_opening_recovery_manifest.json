@@ -1,0 +1,175 @@
+{
+  "schema": "pap-h2.source-residence-pure-products/v2",
+  "scope": "1666 K pure C\u2013H-loss and C\u2013N/C\u2013C-opening descendants; identical raw checkpoint connectivity only",
+  "limitations": "explicit-atom connectivity only; no bond order, charge, spin, event ordering or mixed H+skeleton attribution; no C2 C-C recovery without a pure graph",
+  "inputs": {
+    "raw_checkpoints": {
+      "path": "_tmp/odyssey_test/atom_checkpoint_states.csv",
+      "sha256": "9b5e147ddc41f2e0f5f7b801bcdcef5e43ff8cf5c8ee9826fd23c6580b885ed6"
+    },
+    "persistent_exits": {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/audit/persistent_exits.csv",
+      "sha256": "d35697e602cef838b9bb6d383ab794bdc2cb96277a958b2eb1b08b9229baf21a"
+    },
+    "geometry:DAP-2:break:C-N_bridge": {
+      "path": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_cn_triplet/H2DABCO2p_cn_triplet.xyz",
+      "sha256": "24867ef7b498870c2bc8fc89558bd257e1f9a2550dc863a390670dab70b412e3"
+    },
+    "geometry:DAP-2:break:C-C_bridge": {
+      "path": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_cc_triplet/H2DABCO2p_cc_triplet.xyz",
+      "sha256": "76b0d83373554008c0948f18927e9b372aace2d18de60cfaf14caa5fbdb246b7"
+    },
+    "geometry:PAP-2:break:C-N_equivalent": {
+      "path": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_cn_triplet/H2pz2p_cn_triplet.xyz",
+      "sha256": "504536384cd67b3f0a112c7843f13e6b8df0497d0b346f786c81310e4d5fe42a"
+    },
+    "geometry:PAP-2:break:C-C_equivalent": {
+      "path": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_cc_triplet/H2pz2p_cc_triplet.xyz",
+      "sha256": "c0482e91efd772ced881f3e0f7c43f76064af7df21d0bc5fa090c2adf2987c44"
+    },
+    "geometry:PAP-H2:break:C-N_short_arc": {
+      "path": "runtime/init_decomp/corrections/2026-09-14-cn-short-triplet/H2hpz2p_cn_short_triplet_retry.xyz",
+      "sha256": "7f4e773c9cd508ad1bfdeed576078c6db810e8d6b83e7540c8d03fdf4c9465f6"
+    },
+    "geometry:PAP-H2:break:C-N_long_arc": {
+      "path": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_cn_long_triplet/H2hpz2p_cn_long_triplet.xyz",
+      "sha256": "a3f8f79d56f2fc2eac28fcb2d80b1e8461f64d5510d18917752f36cf83d637e9"
+    },
+    "geometry:PAP-H2:break:C-C_long_arc": {
+      "path": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_cc_long_triplet/H2hpz2p_cc_long_triplet.xyz",
+      "sha256": "920ab58cbbf72d4852f239b4bc62afe93cdb193934e71a8843113b04497ccac2"
+    },
+    "geometry:PAP-H2:H-:C_short_alpha": {
+      "path": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_short_alpha_rad/H2hpz2p_ch_short_alpha_rad.xyz",
+      "sha256": "ed89723f4899555e9d75a1b0a70098592dbd650856fcad3cb5c7bff62083c618"
+    },
+    "geometry:PAP-H2:H-:C_long_alpha": {
+      "path": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_long_beta_rad/H2hpz2p_ch_long_beta_rad.xyz",
+      "sha256": "d8ca76314a376453aaf173015e110a77d22c229065b95043cddc009a403868f6"
+    },
+    "geometry:PAP-H2:H-:C_long_beta": {
+      "path": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_long_alpha_rad/H2hpz2p_ch_long_alpha_rad.xyz",
+      "sha256": "955dd62319ef3a73bef6b681cce1fa8ea0d91f54aaaba88430827a5e50ec5928"
+    }
+  },
+  "prior_atom_stage_sha256": "c3d6ed51f6db8c0e3a92313ed2e4510bcaef44e9d4740b60aa763ccd01931b43",
+  "checks": {
+    "unique_pure_graph_per_operation": true,
+    "init_decomp_topology_matches": true,
+    "only_exact_checkpoint_atom_time": true,
+    "source_totals_conserved": true
+  },
+  "matched_rows": 9955,
+  "newly_recovered_rows_this_run": 2160,
+  "named_opening_rows": 9955,
+  "graphs": [
+    {
+      "material": "DAP-2",
+      "operation": "break:C-N_bridge",
+      "raw_graph": "[H][C]([H])[C]([H])([H])[N]1([H])[C]([H])([H])[C]([H])([H])[N]([H])[C]([H])([H])[C]1([H])[H]",
+      "display_name": "2-(piperazin-1-ium-1-yl)ethanide",
+      "role": "C-N",
+      "representative": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_cn_triplet/H2DABCO2p_cn_triplet.xyz",
+      "representative_sha256": "24867ef7b498870c2bc8fc89558bd257e1f9a2550dc863a390670dab70b412e3",
+      "formula": "C6H14N2"
+    },
+    {
+      "material": "DAP-2",
+      "operation": "break:C-C_bridge",
+      "raw_graph": "[H][C]([H])[N]1([H])[C]([H])([H])[C]([H])([H])[N]([H])([C]([H])[H])[C]([H])([H])[C]1([H])[H]",
+      "display_name": "DAP-2 C-C bridge-open connectivity",
+      "role": "C-C",
+      "representative": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_cc_triplet/H2DABCO2p_cc_triplet.xyz",
+      "representative_sha256": "76b0d83373554008c0948f18927e9b372aace2d18de60cfaf14caa5fbdb246b7",
+      "formula": "C6H14N2"
+    },
+    {
+      "material": "PAP-2",
+      "operation": "break:C-N_equivalent",
+      "raw_graph": "[H][C]([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])[H]",
+      "display_name": "4-azaniumylbutan-1-ide",
+      "role": "C-N",
+      "representative": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_cn_triplet/H2pz2p_cn_triplet.xyz",
+      "representative_sha256": "504536384cd67b3f0a112c7843f13e6b8df0497d0b346f786c81310e4d5fe42a",
+      "formula": "C4H12N2"
+    },
+    {
+      "material": "PAP-2",
+      "operation": "break:C-C_equivalent",
+      "raw_graph": "[H][C]([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])[H]",
+      "display_name": "PAP-2 C-C ring-open connectivity",
+      "role": "C-C",
+      "representative": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_cc_triplet/H2pz2p_cc_triplet.xyz",
+      "representative_sha256": "c0482e91efd772ced881f3e0f7c43f76064af7df21d0bc5fa090c2adf2987c44",
+      "formula": "C4H12N2"
+    },
+    {
+      "material": "PAP-H2",
+      "operation": "break:C-N_short_arc",
+      "raw_graph": "[H][C]([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])[H]",
+      "display_name": "PAP-H2 C2 C-N-open connectivity",
+      "role": "C-N",
+      "representative": "runtime/init_decomp/corrections/2026-09-14-cn-short-triplet/H2hpz2p_cn_short_triplet_retry.xyz",
+      "representative_sha256": "7f4e773c9cd508ad1bfdeed576078c6db810e8d6b83e7540c8d03fdf4c9465f6",
+      "formula": "C5H14N2"
+    },
+    {
+      "material": "PAP-H2",
+      "operation": "break:C-N_long_arc",
+      "raw_graph": "[H][C]([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])[H]",
+      "display_name": "PAP-H2 C3 C-N-open connectivity",
+      "role": "C-N",
+      "representative": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_cn_long_triplet/H2hpz2p_cn_long_triplet.xyz",
+      "representative_sha256": "a3f8f79d56f2fc2eac28fcb2d80b1e8461f64d5510d18917752f36cf83d637e9",
+      "formula": "C5H14N2"
+    },
+    {
+      "material": "PAP-H2",
+      "operation": "break:C-C_long_arc",
+      "raw_graph": "[H][C]([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])[H]",
+      "display_name": "PAP-H2 C3 C-C-open connectivity",
+      "role": "C-C",
+      "representative": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_cc_long_triplet/H2hpz2p_cc_long_triplet.xyz",
+      "representative_sha256": "920ab58cbbf72d4852f239b4bc62afe93cdb193934e71a8843113b04497ccac2",
+      "formula": "C5H14N2"
+    },
+    {
+      "material": "PAP-H2",
+      "operation": "H-:C_short_alpha",
+      "raw_graph": "[H][C]1[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[C]([H])([H])[N]1([H])[H]",
+      "display_name": "1,4-diazepane-1,4-diium-2-yl",
+      "role": "C-H",
+      "representative": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_short_alpha_rad/H2hpz2p_ch_short_alpha_rad.xyz",
+      "representative_sha256": "ed89723f4899555e9d75a1b0a70098592dbd650856fcad3cb5c7bff62083c618",
+      "formula": "C5H13N2"
+    },
+    {
+      "material": "PAP-H2",
+      "operation": "H-:C_long_alpha",
+      "raw_graph": "[H][C]1[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]1([H])[H]",
+      "display_name": "PAP-H2 C3-alpha C-H-loss connectivity",
+      "role": "C-H",
+      "representative": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_long_beta_rad/H2hpz2p_ch_long_beta_rad.xyz",
+      "representative_sha256": "d8ca76314a376453aaf173015e110a77d22c229065b95043cddc009a403868f6",
+      "formula": "C5H13N2"
+    },
+    {
+      "material": "PAP-H2",
+      "operation": "H-:C_long_beta",
+      "raw_graph": "[H][C]1[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]1([H])[H]",
+      "display_name": "PAP-H2 C3-beta C-H-loss connectivity",
+      "role": "C-H",
+      "representative": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_long_alpha_rad/H2hpz2p_ch_long_alpha_rad.xyz",
+      "representative_sha256": "955dd62319ef3a73bef6b681cce1fa8ea0d91f54aaaba88430827a5e50ec5928",
+      "formula": "C5H13N2"
+    }
+  ],
+  "outputs": {
+    "atom_stages.csv.gz": "39351355b0c47c4598bc28207b0182c4c355a6eadb2875c6f5eb4b5977f42977",
+    "species_catalog.csv": "406530f76e595f0d9422ace2c136759da669c4efa7ec0cdbabe0d6af06f57989",
+    "species_mapping.csv": "428fc7b0bff0315b64e114683c1b220a9fa3addf355a7de389df546e3d104df7",
+    "display_species_key.csv": "a4579525ffedc2dc0ff142fe74c672cdf119bb4086f6cd649eaa8c2604ec802b",
+    "species_index.csv": "3f00b031c41fa46dbe89e0021aff5344555b3fd90039f20ee8438cff7ecfe039",
+    "opening_graph_audit.csv": "2ff6088f78d076fe49da8fcf9a5cd68db8bc21bb6578a64aa2899ae235cbfdc6"
+  }
+}

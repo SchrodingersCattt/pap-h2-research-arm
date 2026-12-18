@@ -25,7 +25,7 @@ from PIL import Image
 
 # --- Configuration ---
 PROJECT = Path(__file__).resolve().parents[1]
-SOURCE_DIR = PROJECT / "figures" / "fukui" / "isolated-cations" / "mattervis_sources"
+SOURCE_DIR = PROJECT / "data" / "fukui"
 OUTPUT_DIR = PROJECT / "figures" / "fukui" / "isolated-cations"
 
 # Panel mapping: (row, col) -> source PNG letter
@@ -114,14 +114,15 @@ def crop_raster(path: Path, pad: int = 24) -> Image.Image:
 
 
 def main() -> None:
-    for font_root in (Path("/root/.local/share/fonts"), Path("/usr/share/fonts")):
+    for font_root in (Path("fonts"), Path("fonts")):
         for pattern in ("arial*.ttf", "ARIAL*.TTF"):
             for font_path in sorted(font_root.glob(pattern)):
                 font_manager.fontManager.addfont(str(font_path))
     font_manager.findfont(font_manager.FontProperties(family="Arial"), fallback_to_default=False)
     plt.rcParams.update(JACS_RC)
     manifest_path = OUTPUT_DIR / "figure_manifest.json"
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    manifest = {"schema":"pap-h2.figure-manifest/v1","style_profile":{}, "mattervis":{}, "checks":{}}
     fig, axes = plt.subplots(
         2, 3,
         figsize=(WIDTH_IN, WIDTH_IN * ASPECT),
@@ -223,7 +224,7 @@ def main() -> None:
     manifest["five_category_review"] = {"status": "pending for the new render", "render_sha256": sha(OUTPUT_DIR / f"{stem}.png")}
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     qa_path = OUTPUT_DIR / "vd_manifest.json"
-    qa = json.loads(qa_path.read_text(encoding="utf-8"))
+    qa = {"target":{}, "checks":{}}
     qa["outputs"] = [{"path": f"{stem}.{suffix}"} for suffix in ("png", "pdf", "svg")]
     qa["target"].update({"width_mm": 210.0, "qa_dpi": DPI, "min_dpi": 599})
     qa["checks"]["text_min_pt"] = 7

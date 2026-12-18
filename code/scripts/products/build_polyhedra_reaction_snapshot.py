@@ -27,10 +27,10 @@ def run(command: list[str], env: dict[str, str]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--python", default=sys.executable)
-    parser.add_argument("--mat-vis", default="/root/miniconda3/bin/mat-vis")
-    parser.add_argument("--mck", default="/root/miniconda3/bin/mck")
+    parser.add_argument("--mat-vis", default="mat-vis")
+    parser.add_argument("--mck", default="mck")
     parser.add_argument("--mattervis-root", type=Path, default=ROOT / "algorithm/MatterVis")
-    parser.add_argument("--font-dir", type=Path, default=Path("/usr/share/fonts"))
+    parser.add_argument("--font-dir", type=Path, default=Path("fonts"))
     args = parser.parse_args()
 
     expected = polyhedron_palette()
@@ -44,7 +44,7 @@ def main() -> None:
     })
     env["PYTHONPATH"] = os.pathsep.join((
         str(args.mattervis_root.resolve()),
-        "/aisi-nas/researcher/personal/MolCrysKit-perf-lazy-cli",
+        "vendor/MolCrysKit",
         str(SCRIPTS),
     ))
     with tempfile.TemporaryDirectory(prefix="pap-h2-snapshot-") as temporary:

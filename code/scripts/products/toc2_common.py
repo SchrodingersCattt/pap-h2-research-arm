@@ -11,8 +11,8 @@ from pathlib import Path
 # Arial is registered from the first directory that has it: $TOC_FONTS_DIR,
 # the Windows font folder, or common Linux locations. Otherwise matplotlib's
 # own font lookup is used.
-_FONT_DIRS = [os.environ.get("TOC_FONTS_DIR", ""), "C:/Windows/Fonts", "/usr/share/fonts/truetype/msttcorefonts",
-              "/usr/share/fonts/truetype/arial"]
+_FONT_DIRS = [os.environ.get("TOC_FONTS_DIR", ""), "fonts", "fonts/truetype/msttcorefonts",
+              "fonts/truetype/arial"]
 for _d in _FONT_DIRS:
     if _d and (Path(_d) / "arial.ttf").is_file():
         for f in ["arial.ttf", "ariali.ttf", "arialbd.ttf", "arialbi.ttf"]:

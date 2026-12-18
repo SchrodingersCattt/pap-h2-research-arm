@@ -1,0 +1,886 @@
+{
+  "schema": "pap-h2.snapshot-assets/v1",
+  "generated_utc": "2026-09-30T16:16:00.380946+00:00",
+  "asset_root": ".",
+  "pane_size_px": [
+    2400,
+    1530
+  ],
+  "rows": [
+    {
+      "material": "DAP-2",
+      "case_id": "DAP-2_NH",
+      "site": 6,
+      "event_frame": 124,
+      "event_time_ps": 1.24,
+      "support_frame": 1920,
+      "support_time_ps": 22.5,
+      "target_screen_fraction": [
+        0.3926894153670563,
+        0.6478549000352427
+      ],
+      "unit_cell_axes": [
+        [
+          "a",
+          -0.17364817766693033,
+          -0.17101007166283438
+        ],
+        [
+          "b",
+          0.9848077530122081,
+          -0.030153689607045807
+        ],
+        [
+          "c",
+          0.0,
+          0.9848077530122081
+        ]
+      ],
+      "assets": {
+        "unit-cell": "DAP-2/unit-cell",
+        "initial": "DAP-2/initial",
+        "event": "DAP-2/event",
+        "closeup": "DAP-2/closeup",
+        "support": "DAP-2/support"
+      },
+      "scientific_metadata": {
+        "event": {
+          "canonical_bond_count": 6720,
+          "display_bond_count": 6317,
+          "target_shell_coordination": 12,
+          "target_shell_max_distance_A": 6.277158590556001,
+          "target_shell_cshm": 2.2021429538726807,
+          "polyhedron_counts": {
+            "A-X12": 181,
+            "B-X6": 153,
+            "A-X12_warning": 0,
+            "B-X6_warning": 15
+          },
+          "full_panel_render_style": {
+            "atom_scale": 0.88,
+            "bond_radius_A": 0.075,
+            "atom_colors_source": "scripts/_lib/heating_colors.py:ATOM_COLORS",
+            "polyhedron_colors_source": "scripts/_lib/heating_colors.py:POLYHEDRON_COLORS",
+            "polyhedron_mode": "globally projected solid faces plus edges"
+          },
+          "camera_fit_frames": [
+            0,
+            597,
+            10000
+          ]
+        },
+        "closeup": {
+          "atom_count": 27,
+          "product_bond_count": 26,
+          "donor_n_atom_id_zero_based": 134,
+          "lost_h_atom_id_zero_based": 135,
+          "acceptor_o_atom_id_zero_based": 884,
+          "acceptor_atom_ids_zero_based": [
+            804,
+            836,
+            860,
+            884,
+            908
+          ],
+          "previous_nh_distance_A": 0.8999757863536896,
+          "current_nh_distance_A": 1.5853978903571275,
+          "previous_ho_distance_A": 1.805357537475568,
+          "current_ho_distance_A": 1.001348763373143,
+          "nh_reacnet_cutoff_A": 1.224,
+          "ho_reacnet_cutoff_A": 1.164,
+          "assignment_status": "confirmed_direct_perchlorate",
+          "reactionevent_reconciled": true,
+          "closeup_render_style": {
+            "atom_scale": 1.84,
+            "bond_radius_A": 0.16,
+            "atom_colors_source": "scripts/_lib/heating_colors.py:ATOM_COLORS",
+            "reaction_colors_source": "scripts/_lib/heating_colors.py:REACTION_COLORS"
+          }
+        },
+        "support": {
+          "selection_rule": "first 100 fs ledger frame at or below 20% global tracked AX12+BX6 survival",
+          "support_display_frame": 2250,
+          "support_display_time_ps": 22.5,
+          "target_survival_fraction": 0.2,
+          "initial_polyhedron_count": 384,
+          "visible_polyhedron_count": 76,
+          "actual_survival_fraction": 0.19791666666666666,
+          "display_bond_count": 6282,
+          "polyhedron_counts": {
+            "A-X12": 60,
+            "B-X6": 16
+          },
+          "render_style": {
+            "bonds": "instantaneous ASE covalent graph at ReacNet 1.20 cutoff; alkali contacts excluded",
+            "polyhedra": "all ledger-defined AX12 and BX6 hulls; canonical colors only",
+            "claim_limit": "visual matched-retention guide; not a kinetic observable"
+          },
+          "camera_fit_frames": [
+            0,
+            597,
+            10000
+          ]
+        }
+      }
+    },
+    {
+      "material": "PAP-2",
+      "case_id": "PAP-2_NH",
+      "site": 11,
+      "event_frame": 43,
+      "event_time_ps": 0.43,
+      "support_frame": 660,
+      "support_time_ps": 11.4,
+      "target_screen_fraction": [
+        0.3974192429471318,
+        0.26629755641384467
+      ],
+      "unit_cell_axes": [
+        [
+          "a",
+          -0.1736481776669304,
+          -0.1710100716628344
+        ],
+        [
+          "b",
+          0.9848077530122081,
+          -0.03015368960704582
+        ],
+        [
+          "c",
+          0.0,
+          0.9848077530122081
+        ]
+      ],
+      "assets": {
+        "unit-cell": "PAP-2/unit-cell",
+        "initial": "PAP-2/initial",
+        "event": "PAP-2/event",
+        "closeup": "PAP-2/closeup",
+        "support": "PAP-2/support"
+      },
+      "scientific_metadata": {
+        "event": {
+          "canonical_bond_count": 5760,
+          "display_bond_count": 5471,
+          "target_shell_coordination": 12,
+          "target_shell_max_distance_A": 6.58690519995973,
+          "target_shell_cshm": 3.0490400791168213,
+          "polyhedron_counts": {
+            "A-X12": 176,
+            "B-X6": 161,
+            "A-X12_warning": 24,
+            "B-X6_warning": 53
+          },
+          "full_panel_render_style": {
+            "atom_scale": 0.88,
+            "bond_radius_A": 0.075,
+            "atom_colors_source": "scripts/_lib/heating_colors.py:ATOM_COLORS",
+            "polyhedron_colors_source": "scripts/_lib/heating_colors.py:POLYHEDRON_COLORS",
+            "polyhedron_mode": "globally projected solid faces plus edges"
+          },
+          "camera_fit_frames": [
+            0,
+            597,
+            10000
+          ]
+        },
+        "closeup": {
+          "atom_count": 23,
+          "product_bond_count": 21,
+          "donor_n_atom_id_zero_based": 454,
+          "lost_h_atom_id_zero_based": 456,
+          "acceptor_o_atom_id_zero_based": 4730,
+          "acceptor_atom_ids_zero_based": [
+            4638,
+            4730,
+            4742,
+            4744,
+            4750
+          ],
+          "previous_nh_distance_A": 1.1968467863096905,
+          "current_nh_distance_A": 1.6699141663177606,
+          "previous_ho_distance_A": 2.043800149529604,
+          "current_ho_distance_A": 1.0625809672915738,
+          "nh_reacnet_cutoff_A": 1.224,
+          "ho_reacnet_cutoff_A": 1.164,
+          "assignment_status": "confirmed_direct_perchlorate",
+          "reactionevent_reconciled": true,
+          "closeup_render_style": {
+            "atom_scale": 1.84,
+            "bond_radius_A": 0.16,
+            "atom_colors_source": "scripts/_lib/heating_colors.py:ATOM_COLORS",
+            "reaction_colors_source": "scripts/_lib/heating_colors.py:REACTION_COLORS"
+          }
+        },
+        "support": {
+          "selection_rule": "first 100 fs ledger frame at or below 20% global tracked AX12+BX6 survival",
+          "support_display_frame": 1140,
+          "support_display_time_ps": 11.4,
+          "target_survival_fraction": 0.2,
+          "initial_polyhedron_count": 384,
+          "visible_polyhedron_count": 75,
+          "actual_survival_fraction": 0.1953125,
+          "display_bond_count": 5540,
+          "polyhedron_counts": {
+            "A-X12": 57,
+            "B-X6": 18
+          },
+          "render_style": {
+            "bonds": "instantaneous ASE covalent graph at ReacNet 1.20 cutoff; alkali contacts excluded",
+            "polyhedra": "all ledger-defined AX12 and BX6 hulls; canonical colors only",
+            "claim_limit": "visual matched-retention guide; not a kinetic observable"
+          },
+          "camera_fit_frames": [
+            0,
+            597,
+            10000
+          ]
+        }
+      }
+    },
+    {
+      "material": "PAP-H2",
+      "case_id": "PAP-H2_NH",
+      "site": 24,
+      "event_frame": 40,
+      "event_time_ps": 0.4,
+      "support_frame": 1010,
+      "support_time_ps": 13.9,
+      "target_screen_fraction": [
+        0.4335466461270292,
+        0.5496702871428796
+      ],
+      "unit_cell_axes": [
+        [
+          "a",
+          -0.17364817766693036,
+          -0.1710100716628344
+        ],
+        [
+          "b",
+          0.9848077530122081,
+          -0.030153689607045817
+        ],
+        [
+          "c",
+          0.0,
+          0.9848077530122081
+        ]
+      ],
+      "assets": {
+        "unit-cell": "PAP-H2/unit-cell",
+        "initial": "PAP-H2/initial",
+        "event": "PAP-H2/event",
+        "closeup": "PAP-H2/closeup",
+        "support": "PAP-H2/support"
+      },
+      "scientific_metadata": {
+        "event": {
+          "canonical_bond_count": 6336,
+          "display_bond_count": 6038,
+          "target_shell_coordination": 12,
+          "target_shell_max_distance_A": 6.1858722154272225,
+          "target_shell_cshm": NaN,
+          "polyhedron_counts": {
+            "A-X12": 186,
+            "B-X6": 170,
+            "A-X12_warning": 15,
+            "B-X6_warning": 62
+          },
+          "full_panel_render_style": {
+            "atom_scale": 0.88,
+            "bond_radius_A": 0.075,
+            "atom_colors_source": "scripts/_lib/heating_colors.py:ATOM_COLORS",
+            "polyhedron_colors_source": "scripts/_lib/heating_colors.py:POLYHEDRON_COLORS",
+            "polyhedron_mode": "globally projected solid faces plus edges"
+          },
+          "camera_fit_frames": [
+            0,
+            597,
+            10000
+          ]
+        },
+        "closeup": {
+          "atom_count": 26,
+          "product_bond_count": 24,
+          "donor_n_atom_id_zero_based": 1016,
+          "lost_h_atom_id_zero_based": 1017,
+          "acceptor_o_atom_id_zero_based": 2169,
+          "acceptor_atom_ids_zero_based": [
+            2089,
+            2113,
+            2129,
+            2169,
+            2177
+          ],
+          "previous_nh_distance_A": 1.1469326411356278,
+          "current_nh_distance_A": 1.2381749547204772,
+          "previous_ho_distance_A": 1.6890508963603574,
+          "current_ho_distance_A": 1.1388255953148219,
+          "nh_reacnet_cutoff_A": 1.224,
+          "ho_reacnet_cutoff_A": 1.164,
+          "assignment_status": "confirmed_direct_perchlorate",
+          "reactionevent_reconciled": true,
+          "closeup_render_style": {
+            "atom_scale": 1.84,
+            "bond_radius_A": 0.16,
+            "atom_colors_source": "scripts/_lib/heating_colors.py:ATOM_COLORS",
+            "reaction_colors_source": "scripts/_lib/heating_colors.py:REACTION_COLORS"
+          }
+        },
+        "support": {
+          "selection_rule": "first 100 fs ledger frame at or below 20% global tracked AX12+BX6 survival",
+          "support_display_frame": 1390,
+          "support_display_time_ps": 13.9,
+          "target_survival_fraction": 0.2,
+          "initial_polyhedron_count": 384,
+          "visible_polyhedron_count": 74,
+          "actual_survival_fraction": 0.19270833333333334,
+          "display_bond_count": 6030,
+          "polyhedron_counts": {
+            "A-X12": 66,
+            "B-X6": 8
+          },
+          "render_style": {
+            "bonds": "instantaneous ASE covalent graph at ReacNet 1.20 cutoff; alkali contacts excluded",
+            "polyhedra": "all ledger-defined AX12 and BX6 hulls; canonical colors only",
+            "claim_limit": "visual matched-retention guide; not a kinetic observable"
+          },
+          "camera_fit_frames": [
+            0,
+            597,
+            10000
+          ]
+        }
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "DAP-2/unit-cell",
+      "material": "DAP-2",
+      "role": "unit-cell",
+      "path": "DAP_2.unit-cell.png",
+      "bytes": 752187,
+      "sha256": "4ab3dbb79bf8e35bd80cf79acf785f4703a2a0aef9e70bb665a2cefa395dfec0",
+      "width_px": 1500,
+      "height_px": 1516,
+      "mode": "RGB"
+    },
+    {
+      "id": "DAP-2/initial",
+      "material": "DAP-2",
+      "role": "initial",
+      "path": "DAP_2.initial-frame-00000.png",
+      "bytes": 1045803,
+      "sha256": "4da04f52ee0490be419b67a9d31801cd76b4aa03bae3b1cc9fd3649ad7b854d9",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 0,
+      "time_ps": 0.0,
+      "camera": {
+        "position": [
+          21.39152522166072,
+          20.20021641254425,
+          86.12953227265564
+        ],
+        "target": [
+          21.391525221660725,
+          20.20021641254425,
+          20.231358289718628
+        ],
+        "up": [
+          1.570092458683795e-16,
+          1.0,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 10.983028997156168,
+        "far": 120.81331896871785,
+        "ortho_scale": 34.22328423857689
+      }
+    },
+    {
+      "id": "DAP-2/event",
+      "material": "DAP-2",
+      "role": "event",
+      "path": "DAP_2.event-frame-00124.png",
+      "bytes": 1282906,
+      "sha256": "2fa1308049aef0609f9ff1745c43e9f08b2e234e603872eb69eb8e135191ab22",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 124,
+      "time_ps": 1.24,
+      "camera": {
+        "position": [
+          21.39152522166072,
+          20.20021641254425,
+          86.12953227265564
+        ],
+        "target": [
+          21.391525221660725,
+          20.20021641254425,
+          20.231358289718628
+        ],
+        "up": [
+          1.570092458683795e-16,
+          1.0,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 10.983028997156168,
+        "far": 120.81331896871785,
+        "ortho_scale": 34.22328423857689
+      }
+    },
+    {
+      "id": "DAP-2/closeup",
+      "material": "DAP-2",
+      "role": "closeup",
+      "path": "DAP_2.reaction-closeup-00124.png",
+      "bytes": 150973,
+      "sha256": "60ac2127b3529b7ea2d9a6fe34466ccd2b5c8adc0eadb48a9b8cc74a817e5d2a",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 124,
+      "time_ps": 1.24,
+      "camera": {
+        "position": [
+          -7.788072076342081,
+          -2.0570639345752286,
+          0.08203423023223837
+        ],
+        "target": [
+          -0.020949363708496094,
+          -0.8759609460830688,
+          0.08203423023223877
+        ],
+        "up": [
+          0.017407911293622236,
+          -0.1144772170637022,
+          0.9932733417331523
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 1.9641028407159205,
+        "far": 13.748719885011447,
+        "ortho_scale": 5.170310322342857
+      }
+    },
+    {
+      "id": "DAP-2/support",
+      "material": "DAP-2",
+      "role": "support",
+      "path": "DAP_2.support-frame-01920.png",
+      "bytes": 1342279,
+      "sha256": "e8372a57395c1a282f6a187522c195041c8c474fe33f11030cb95a87bdc15273",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 1920,
+      "time_ps": 22.5,
+      "camera": {
+        "position": [
+          21.39152522166072,
+          20.20021641254425,
+          86.12953227265564
+        ],
+        "target": [
+          21.391525221660725,
+          20.20021641254425,
+          20.231358289718628
+        ],
+        "up": [
+          1.570092458683795e-16,
+          1.0,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 10.983028997156168,
+        "far": 120.81331896871785,
+        "ortho_scale": 34.22328423857689
+      }
+    },
+    {
+      "id": "PAP-2/unit-cell",
+      "material": "PAP-2",
+      "role": "unit-cell",
+      "path": "PAP_2.unit-cell.png",
+      "bytes": 506497,
+      "sha256": "173ca215dc9bc1afed7d1e720d3d1a127eb3f5be039ded4e3bd907322fa77c82",
+      "width_px": 1579,
+      "height_px": 827,
+      "mode": "RGB"
+    },
+    {
+      "id": "PAP-2/initial",
+      "material": "PAP-2",
+      "role": "initial",
+      "path": "PAP_2.initial-frame-00000.png",
+      "bytes": 991980,
+      "sha256": "5a3dd1035351d9ef1998339d1540a6d9aeaf672dffaf1adb50b285985cfd71dd",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 0,
+      "time_ps": 0.0,
+      "camera": {
+        "position": [
+          18.83716490413565,
+          19.776048868894577,
+          86.11203775757673
+        ],
+        "target": [
+          18.837164904135644,
+          19.776048868894577,
+          20.455149799585342
+        ],
+        "up": [
+          -0.04585176560566708,
+          0.9989482547113454,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 10.942814659665238,
+        "far": 120.37096125631754,
+        "ortho_scale": 35.42562964655465
+      }
+    },
+    {
+      "id": "PAP-2/event",
+      "material": "PAP-2",
+      "role": "event",
+      "path": "PAP_2.event-frame-00043.png",
+      "bytes": 1203213,
+      "sha256": "cab310122cc045b9c61ff0d24008214fb2efc0cb5ed3f36db772773b3917deb1",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 43,
+      "time_ps": 0.43,
+      "camera": {
+        "position": [
+          18.83716490413565,
+          19.776048868894577,
+          86.11203775757673
+        ],
+        "target": [
+          18.837164904135644,
+          19.776048868894577,
+          20.455149799585342
+        ],
+        "up": [
+          -0.04585176560566708,
+          0.9989482547113454,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 10.942814659665238,
+        "far": 120.37096125631754,
+        "ortho_scale": 35.42562964655465
+      }
+    },
+    {
+      "id": "PAP-2/closeup",
+      "material": "PAP-2",
+      "role": "closeup",
+      "path": "PAP_2.reaction-closeup-00043.png",
+      "bytes": 130274,
+      "sha256": "ed58ee26c80bd14b5afeb90fbec538944bb6acf2de1e7832bde1403440bc9999",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 43,
+      "time_ps": 0.43,
+      "camera": {
+        "position": [
+          4.693667340798655,
+          -7.349325004108403,
+          -0.27973079681396507
+        ],
+        "target": [
+          0.7605199813842773,
+          -0.23325198888778687,
+          -0.27973079681396484
+        ],
+        "up": [
+          0.38802279634720954,
+          0.21446531444819572,
+          0.8963497857496975
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 2.032672860251056,
+        "far": 14.228710021757388,
+        "ortho_scale": 5.3818819602297445
+      }
+    },
+    {
+      "id": "PAP-2/support",
+      "material": "PAP-2",
+      "role": "support",
+      "path": "PAP_2.support-frame-00660.png",
+      "bytes": 1162166,
+      "sha256": "920e4ae30d4955ab7786eb19bed06e3fe2c4be525fd7c9877bcc446bb98f8027",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 660,
+      "time_ps": 11.4,
+      "camera": {
+        "position": [
+          18.83716490413565,
+          19.776048868894577,
+          86.11203775757673
+        ],
+        "target": [
+          18.837164904135644,
+          19.776048868894577,
+          20.455149799585342
+        ],
+        "up": [
+          -0.04585176560566708,
+          0.9989482547113454,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 10.942814659665238,
+        "far": 120.37096125631754,
+        "ortho_scale": 35.42562964655465
+      }
+    },
+    {
+      "id": "PAP-H2/unit-cell",
+      "material": "PAP-H2",
+      "role": "unit-cell",
+      "path": "PAP_H2.unit-cell.png",
+      "bytes": 544064,
+      "sha256": "6d03bfd20c0515420ab96bbf86f6a1084de0cfde1862bf85013233f9f6a64306",
+      "width_px": 1035,
+      "height_px": 1399,
+      "mode": "RGB"
+    },
+    {
+      "id": "PAP-H2/initial",
+      "material": "PAP-H2",
+      "role": "initial",
+      "path": "PAP_H2.initial-frame-00000.png",
+      "bytes": 1046407,
+      "sha256": "188b6ce3ee6d0fd1268891185f2a1262b1c7b9aa2415d47596da03f0ce9d2444",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 0,
+      "time_ps": 0.0,
+      "camera": {
+        "position": [
+          21.07376079584705,
+          20.580605566501617,
+          87.17683700339938
+        ],
+        "target": [
+          21.073760795847043,
+          20.580605566501617,
+          21.076888218522072
+        ],
+        "up": [
+          0.02017948665769408,
+          0.9997963734272254,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 11.016658130812885,
+        "far": 121.18323943894174,
+        "ortho_scale": 35.28187361130205
+      }
+    },
+    {
+      "id": "PAP-H2/event",
+      "material": "PAP-H2",
+      "role": "event",
+      "path": "PAP_H2.event-frame-00040.png",
+      "bytes": 1283138,
+      "sha256": "95c0d4fbb7b702cbb6865a0f8f62d5c8177ebf4b87a9102cee3e9812a5dd2e71",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 40,
+      "time_ps": 0.4,
+      "camera": {
+        "position": [
+          21.07376079584705,
+          20.580605566501617,
+          87.17683700339938
+        ],
+        "target": [
+          21.073760795847043,
+          20.580605566501617,
+          21.076888218522072
+        ],
+        "up": [
+          0.02017948665769408,
+          0.9997963734272254,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 11.016658130812885,
+        "far": 121.18323943894174,
+        "ortho_scale": 35.28187361130205
+      }
+    },
+    {
+      "id": "PAP-H2/closeup",
+      "material": "PAP-H2",
+      "role": "closeup",
+      "path": "PAP_H2.reaction-closeup-00040.png",
+      "bytes": 126290,
+      "sha256": "b9b53482c0913ebe62eb563557b3ee8f1ca468f6213c1f5fe15e62b0b5d4b1f0",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 40,
+      "time_ps": 0.4,
+      "camera": {
+        "position": [
+          7.081079985831538,
+          -4.323844982265386,
+          -0.03795838356018109
+        ],
+        "target": [
+          0.6137926578521729,
+          -0.1692039966583252,
+          -0.037958383560180664
+        ],
+        "up": [
+          -0.34370767645577727,
+          -0.5350296952666501,
+          0.7717566056265709
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 1.9216992334573408,
+        "far": 13.451894634201382,
+        "ortho_scale": 5.5890383900997955
+      }
+    },
+    {
+      "id": "PAP-H2/support",
+      "material": "PAP-H2",
+      "role": "support",
+      "path": "PAP_H2.support-frame-01010.png",
+      "bytes": 1241033,
+      "sha256": "94eaaf7f167a62817012b1bed9af40ec32ac89939196ef5a3ba6d218893f606c",
+      "width_px": 2400,
+      "height_px": 1530,
+      "mode": "RGB",
+      "frame": 1010,
+      "time_ps": 13.9,
+      "camera": {
+        "position": [
+          21.07376079584705,
+          20.580605566501617,
+          87.17683700339938
+        ],
+        "target": [
+          21.073760795847043,
+          20.580605566501617,
+          21.076888218522072
+        ],
+        "up": [
+          0.02017948665769408,
+          0.9997963734272254,
+          0.0
+        ],
+        "projection": "orthographic",
+        "fov_y_deg": 45.0,
+        "near": 11.016658130812885,
+        "far": 121.18323943894174,
+        "ortho_scale": 35.28187361130205
+      }
+    }
+  ],
+  "source_figure_manifest": {
+    "path": "_tmp/snapshot-support-rerender/snapshot.figure.manifest.json",
+    "sha256": "d84177df8f3f0868e7c4f82dd2033b464130d2b63f2af7c01b67cac8d2451415"
+  },
+  "contract": {
+    "asset_count": 15,
+    "roles": [
+      "unit-cell",
+      "initial",
+      "event",
+      "closeup",
+      "support"
+    ],
+    "assets_are_unannotated": true,
+    "composition_annotations": "labels, axes, circles, guides, arrows, legend and time labels are added only by compose-only"
+  },
+  "unit_cell_sources": [
+    {
+      "material": "DAP-2",
+      "image": {
+        "path": "figures/structures/_qa/DAP-2/combined.png",
+        "sha256": "3371a8b10719870f927838b6875e4f0c6f44bd7192d13131fcf4bb44758c9463"
+      },
+      "receipt": {
+        "path": "figures/structures/_qa/DAP-2/combined.receipt.json",
+        "sha256": "1e437fa5f3a61fe160b29855f16b4bb02049523df6538a5bf7eefde1fb707905"
+      }
+    },
+    {
+      "material": "PAP-2",
+      "image": {
+        "path": "figures/structures/_qa/PAP-2/combined.png",
+        "sha256": "4ff5541dde492a116c821a3cbc53aef6f78ed23300b68e69825d59e670d2dc2d"
+      },
+      "receipt": {
+        "path": "figures/structures/_qa/PAP-2/combined.receipt.json",
+        "sha256": "a7aa9f7b82063235a8b709dbd05d7677b71a434a35f943418474c62187fc3414"
+      }
+    },
+    {
+      "material": "PAP-H2",
+      "image": {
+        "path": "figures/structures/_qa/PAP-H2/combined.png",
+        "sha256": "f6eaa00ea649b8b472787957c501a61ebd51ec584aca8b57d578dbef991377f4"
+      },
+      "receipt": {
+        "path": "figures/structures/_qa/PAP-H2/combined.receipt.json",
+        "sha256": "a70e8b2f4b163f13f87cf611e8c8fa95db8fc258bfcb38f3c89b535bbf0d7a1e"
+      }
+    }
+  ],
+  "support_panel_refresh": {
+    "renderer": "scripts/products/render_polyhedra_reaction_snapshots.py",
+    "renderer_sha256": "763f3c744f1ca2a289720fccbdce253b50cbfd1cb0f9dd6c42f83ceaf363b1cf",
+    "render_receipt_sha256": "e1d2a71237bd7c331840c3912064f0838d112acfc5c663edb717078dbc4968e8"
+  },
+  "trajectory_polyhedra_refresh": {
+    "renderer": "scripts/products/render_polyhedra_reaction_snapshots.py",
+    "renderer_sha256": "445eba856857c4cedb663829154954c74c0220c84d28869c6322c6595ca5aa55",
+    "render_receipt_sha256": "23dd810180f70a9dffe11ea0ec8729b37ce90dd6dbf9dc64af5b881e4d1998f6"
+  },
+  "polyhedron_palette": {
+    "faces": {
+      "A-X12": "#B39A5A",
+      "B-X6": "#7896A8"
+    },
+    "edges": {
+      "A-X12": "#705B28",
+      "B-X6": "#456579"
+    },
+    "sha256": "4128512c66b52af57027843d21502d413c5a629c6b5b35d5dfdf61819b023f20"
+  }
+}

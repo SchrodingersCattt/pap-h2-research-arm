@@ -1,0 +1,736 @@
+material,stage_rank,stage_label,display_group,members,mean_source_equivalents,mean_percent_of_768,retain,reason
+DAP-2,0,0 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.909090909090908,0.11837121212121197,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.227272727272727,0.029592803030302994,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",1.11111111111111,0.1446759259259258,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",6.944444444444437,0.904224537037036,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,"1,2,3,6-tetrahydropyrazin-4-ium","1,2,3,6-tetrahydropyrazin-4-ium",0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.1818181818181815,0.02367424242424238,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,CN connectivity state,CN connectivity state | HCN connectivity state,1.2121212121212106,0.15782828282828262,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,CN connectivity state,CN connectivity state | HCN connectivity state,1.4393939393939377,0.18742108585858563,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.454545454545454,0.05918560606060599,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,CN connectivity state,CN connectivity state | HCN connectivity state,2.037037037037035,0.26523919753086395,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,CN connectivity state,CN connectivity state | HCN connectivity state,1.9074074074074057,0.24836033950617262,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0555555555555555,0.007233796296296289,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,CN connectivity state,CN connectivity state | HCN connectivity state,1.1269841269841265,0.1467427248677248,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,CN connectivity state,CN connectivity state | HCN connectivity state,1.8730158730158726,0.2438822751322751,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,CN connectivity state,CN connectivity state | HCN connectivity state,1.0793650793650789,0.14054232804232797,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,CN connectivity state,CN connectivity state | HCN connectivity state,0.587301587301587,0.0764715608465608,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,HClO2 connectivity state,HClO2 connectivity state,0.21515151515151512,0.028014520202020197,True,protected display identity
+DAP-2,4,40 ps,HClO2 connectivity state,HClO2 connectivity state,2.796969696969697,0.3641887626262626,True,protected display identity
+DAP-2,5,60 ps,HClO2 connectivity state,HClO2 connectivity state,0.21515151515151512,0.028014520202020197,True,protected display identity
+DAP-2,6,100 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,HClO2 connectivity state,HClO2 connectivity state,0.2185185185185185,0.02845293209876543,True,protected display identity
+PAP-2,3,20 ps,HClO2 connectivity state,HClO2 connectivity state,1.9666666666666666,0.2560763888888889,True,protected display identity
+PAP-2,4,40 ps,HClO2 connectivity state,HClO2 connectivity state,1.3111111111111111,0.1707175925925926,True,protected display identity
+PAP-2,5,60 ps,HClO2 connectivity state,HClO2 connectivity state,0.6555555555555556,0.0853587962962963,True,protected display identity
+PAP-2,6,100 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-H2,3,20 ps,HClO2 connectivity state,HClO2 connectivity state,1.2952380952380953,0.16865079365079363,True,protected display identity
+PAP-H2,4,40 ps,HClO2 connectivity state,HClO2 connectivity state,1.0793650793650795,0.14054232804232805,True,protected display identity
+PAP-H2,5,60 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,HClO2 connectivity state,HClO2 connectivity state,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+DAP-2,1,1 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+DAP-2,2,5 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+DAP-2,3,20 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+DAP-2,4,40 ps,azane,azane | azanium,0.6818181818181809,0.08877840909090896,True,at or above threshold
+DAP-2,5,60 ps,azane,azane | azanium,2.8636363636363598,0.3728693181818177,True,at or above threshold
+DAP-2,6,100 ps,azane,azane | azanium,9.2121212121212,1.1994949494949478,True,at or above threshold
+PAP-2,0,0 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+PAP-2,1,1 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+PAP-2,2,5 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+PAP-2,3,20 ps,azane,azane | azanium,0.2407407407407404,0.03134645061728391,True,at or above threshold
+PAP-2,4,40 ps,azane,azane | azanium,2.777777777777775,0.36168981481481444,True,at or above threshold
+PAP-2,5,60 ps,azane,azane | azanium,8.574074074074066,1.1164158950617273,True,at or above threshold
+PAP-2,6,100 ps,azane,azane | azanium,23.25925925925923,3.0285493827160455,True,at or above threshold
+PAP-H2,0,0 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+PAP-H2,1,1 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+PAP-H2,2,5 ps,azane,azane | azanium,0.0,0.0,True,at or above threshold
+PAP-H2,3,20 ps,azane,azane | azanium,0.34920634920634896,0.04546957671957669,True,at or above threshold
+PAP-H2,4,40 ps,azane,azane | azanium,2.1904761904761894,0.2852182539682538,True,at or above threshold
+PAP-H2,5,60 ps,azane,azane | azanium,7.142857142857141,0.9300595238095236,True,at or above threshold
+PAP-H2,6,100 ps,azane,azane | azanium,17.190476190476183,2.238343253968253,True,at or above threshold
+DAP-2,0,0 ps,below-threshold products,below-threshold products,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,below-threshold products,below-threshold products,1.02121212121212,0.13297032828282812,True,protected display identity
+DAP-2,2,5 ps,below-threshold products,below-threshold products,10.860606060606049,1.4141414141414126,True,protected display identity
+DAP-2,3,20 ps,below-threshold products,below-threshold products,99.22727272727263,12.92021780303029,True,protected display identity
+DAP-2,4,40 ps,below-threshold products,below-threshold products,190.8272727272726,24.847301136363622,True,protected display identity
+DAP-2,5,60 ps,below-threshold products,below-threshold products,172.38787878787872,22.446338383838377,True,protected display identity
+DAP-2,6,100 ps,below-threshold products,below-threshold products,152.0848484848484,19.802714646464636,True,protected display identity
+PAP-2,0,0 ps,below-threshold products,below-threshold products,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,below-threshold products,below-threshold products,0.925925925925925,0.12056327160493817,True,protected display identity
+PAP-2,2,5 ps,below-threshold products,below-threshold products,21.7222222222222,2.828414351851849,True,protected display identity
+PAP-2,3,20 ps,below-threshold products,below-threshold products,130.26296296296286,16.961323302469122,True,protected display identity
+PAP-2,4,40 ps,below-threshold products,below-threshold products,113.20740740740736,14.740547839506165,True,protected display identity
+PAP-2,5,60 ps,below-threshold products,below-threshold products,89.14074074074071,11.606867283950614,True,protected display identity
+PAP-2,6,100 ps,below-threshold products,below-threshold products,68.27407407407405,8.889853395061726,True,protected display identity
+PAP-H2,0,0 ps,below-threshold products,below-threshold products,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,below-threshold products,below-threshold products,3.273015873015872,0.4261739417989417,True,protected display identity
+PAP-H2,2,5 ps,below-threshold products,below-threshold products,30.930158730158723,4.027364417989417,True,protected display identity
+PAP-H2,3,20 ps,below-threshold products,below-threshold products,153.56190476190474,19.99503968253968,True,protected display identity
+PAP-H2,4,40 ps,below-threshold products,below-threshold products,168.42222222222222,21.92997685185185,True,protected display identity
+PAP-H2,5,60 ps,below-threshold products,below-threshold products,134.79999999999998,17.552083333333332,True,protected display identity
+PAP-H2,6,100 ps,below-threshold products,below-threshold products,110.4063492063492,14.37582671957672,True,protected display identity
+DAP-2,0,0 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+DAP-2,1,1 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+DAP-2,2,5 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+DAP-2,3,20 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+DAP-2,4,40 ps,carbamic acid,carbamate | carbamic acid,2.0151515151515142,0.26238952020202005,True,at or above threshold
+DAP-2,5,60 ps,carbamic acid,carbamate | carbamic acid,5.790909090909089,0.754024621212121,True,at or above threshold
+DAP-2,6,100 ps,carbamic acid,carbamate | carbamic acid,6.375757575757573,0.8301767676767673,True,at or above threshold
+PAP-2,0,0 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+PAP-2,1,1 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+PAP-2,2,5 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+PAP-2,3,20 ps,carbamic acid,carbamate | carbamic acid,0.8666666666666661,0.11284722222222215,True,at or above threshold
+PAP-2,4,40 ps,carbamic acid,carbamate | carbamic acid,8.818518518518516,1.1482445987654317,True,at or above threshold
+PAP-2,5,60 ps,carbamic acid,carbamate | carbamic acid,20.733333333333327,2.699652777777777,True,at or above threshold
+PAP-2,6,100 ps,carbamic acid,carbamate | carbamic acid,19.88518518518518,2.5892168209876534,True,at or above threshold
+PAP-H2,0,0 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+PAP-H2,1,1 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+PAP-H2,2,5 ps,carbamic acid,carbamate | carbamic acid,0.0,0.0,True,at or above threshold
+PAP-H2,3,20 ps,carbamic acid,carbamate | carbamic acid,0.4095238095238093,0.05332341269841267,True,at or above threshold
+PAP-H2,4,40 ps,carbamic acid,carbamate | carbamic acid,8.536507936507936,1.111524470899471,True,at or above threshold
+PAP-H2,5,60 ps,carbamic acid,carbamate | carbamic acid,10.679365079365079,1.3905423280423281,True,at or above threshold
+PAP-H2,6,100 ps,carbamic acid,carbamate | carbamic acid,9.104761904761904,1.185515873015873,True,at or above threshold
+DAP-2,0,0 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,carbon dioxide,carbon dioxide,9.503030303030302,1.2373737373737372,True,protected display identity
+DAP-2,4,40 ps,carbon dioxide,carbon dioxide,92.95151515151514,12.103061868686867,True,protected display identity
+DAP-2,5,60 ps,carbon dioxide,carbon dioxide,171.94545454545454,22.38873106060606,True,protected display identity
+DAP-2,6,100 ps,carbon dioxide,carbon dioxide,227.47878787878787,29.619633838383837,True,protected display identity
+PAP-2,0,0 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,carbon dioxide,carbon dioxide,0.1518518518518518,0.01977237654320987,True,protected display identity
+PAP-2,3,20 ps,carbon dioxide,carbon dioxide,17.462962962962962,2.2738233024691357,True,protected display identity
+PAP-2,4,40 ps,carbon dioxide,carbon dioxide,111.15555555555554,14.473379629629626,True,protected display identity
+PAP-2,5,60 ps,carbon dioxide,carbon dioxide,146.23333333333332,19.04079861111111,True,protected display identity
+PAP-2,6,100 ps,carbon dioxide,carbon dioxide,188.44814814814814,24.537519290123456,True,protected display identity
+PAP-H2,0,0 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,carbon dioxide,carbon dioxide,0.0,0.0,True,protected display identity
+PAP-H2,3,20 ps,carbon dioxide,carbon dioxide,13.13015873015873,1.7096560846560847,True,protected display identity
+PAP-H2,4,40 ps,carbon dioxide,carbon dioxide,94.29841269841269,12.278439153439152,True,protected display identity
+PAP-H2,5,60 ps,carbon dioxide,carbon dioxide,161.44126984126984,21.020998677248677,True,protected display identity
+PAP-H2,6,100 ps,carbon dioxide,carbon dioxide,215.75238095238095,28.092757936507937,True,protected display identity
+DAP-2,0,0 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,carbon monoxide,carbon monoxide,0.4090909090909089,0.053267045454545435,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,carbon monoxide,carbon monoxide,1.0636363636363635,0.13849431818181815,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,carbon monoxide,carbon monoxide,0.5727272727272725,0.0745738636363636,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,carbon monoxide,carbon monoxide,0.24545454545454531,0.03196022727272726,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,carbon monoxide,carbon monoxide,0.25555555555555554,0.03327546296296296,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,carbon monoxide,carbon monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,carbon monoxide,carbon monoxide,0.5777777777777776,0.07523148148148147,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,carbon monoxide,carbon monoxide,0.7428571428571428,0.09672619047619047,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,carbon monoxide,carbon monoxide,0.0825396825396824,0.01074735449735448,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,carbon monoxide,carbon monoxide,0.0825396825396824,0.01074735449735448,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+DAP-2,1,1 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+DAP-2,2,5 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+DAP-2,3,20 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,2.9333333333333327,0.38194444444444436,True,at or above threshold
+DAP-2,4,40 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,35.78787878787878,4.659880050505049,True,at or above threshold
+DAP-2,5,60 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,45.25151515151514,5.892124368686868,True,at or above threshold
+DAP-2,6,100 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,33.918181818181814,4.416429924242424,True,at or above threshold
+PAP-2,0,0 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+PAP-2,1,1 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+PAP-2,2,5 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+PAP-2,3,20 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,4.229629629629629,0.550733024691358,True,at or above threshold
+PAP-2,4,40 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,44.15555555555555,5.749421296296295,True,at or above threshold
+PAP-2,5,60 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,77.84074074074073,10.13551311728395,True,at or above threshold
+PAP-2,6,100 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,98.54814814814814,12.83179012345679,True,at or above threshold
+PAP-H2,0,0 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+PAP-H2,1,1 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+PAP-H2,2,5 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,0.0,0.0,True,at or above threshold
+PAP-H2,3,20 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,3.2126984126984124,0.4183201058201058,True,at or above threshold
+PAP-H2,4,40 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,41.18730158730159,5.362929894179895,True,at or above threshold
+PAP-H2,5,60 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,52.8984126984127,6.887814153439154,True,at or above threshold
+PAP-H2,6,100 ps,carbonic acid,carbonate | carbonic acid | hydrogencarbonate,46.18412698412698,6.013558201058202,True,at or above threshold
+DAP-2,0,0 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,chloric acid,chloric acid,0.2818181818181817,0.03669507575757574,True,protected display identity
+DAP-2,2,5 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,chloric acid,chloric acid,1.1272727272727274,0.14678030303030307,True,protected display identity
+DAP-2,4,40 ps,chloric acid,chloric acid,2.2545454545454544,0.293560606060606,True,protected display identity
+DAP-2,5,60 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+DAP-2,6,100 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,chloric acid,chloric acid,1.1222222222222225,0.1461226851851852,True,protected display identity
+PAP-2,3,20 ps,chloric acid,chloric acid,7.699999999999999,1.0026041666666665,True,protected display identity
+PAP-2,4,40 ps,chloric acid,chloric acid,2.5666666666666664,0.33420138888888884,True,protected display identity
+PAP-2,5,60 ps,chloric acid,chloric acid,0.2851851851851851,0.03713348765432097,True,protected display identity
+PAP-2,6,100 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,chloric acid,chloric acid,0.8476190476190476,0.11036706349206349,True,protected display identity
+PAP-H2,3,20 ps,chloric acid,chloric acid,3.9555555555555557,0.5150462962962963,True,protected display identity
+PAP-H2,4,40 ps,chloric acid,chloric acid,1.9777777777777779,0.25752314814814814,True,protected display identity
+PAP-H2,5,60 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,chloric acid,chloric acid,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,chlorine atom,chlorine atom,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,chlorine atom,chlorine atom,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,chlorine atom,chlorine atom,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,chlorine atom,chlorine atom,5.0,0.6510416666666666,True,protected display identity
+DAP-2,4,40 ps,chlorine atom,chlorine atom,42.73333333333334,5.564236111111112,True,protected display identity
+DAP-2,5,60 ps,chlorine atom,chlorine atom,59.26666666666667,7.717013888888889,True,protected display identity
+DAP-2,6,100 ps,chlorine atom,chlorine atom,58.46666666666667,7.612847222222222,True,protected display identity
+PAP-2,0,0 ps,chlorine atom,chlorine atom,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,chlorine atom,chlorine atom,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,chlorine atom,chlorine atom,0.1333333333333333,0.01736111111111111,True,protected display identity
+PAP-2,3,20 ps,chlorine atom,chlorine atom,12.6,1.640625,True,protected display identity
+PAP-2,4,40 ps,chlorine atom,chlorine atom,53.13333333333333,6.918402777777778,True,protected display identity
+PAP-2,5,60 ps,chlorine atom,chlorine atom,70.46666666666667,9.175347222222223,True,protected display identity
+PAP-2,6,100 ps,chlorine atom,chlorine atom,81.00000000000001,10.546875000000002,True,protected display identity
+PAP-H2,0,0 ps,chlorine atom,chlorine atom,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,chlorine atom,chlorine atom,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,chlorine atom,chlorine atom,0.0666666666666666,0.008680555555555547,True,protected display identity
+PAP-H2,3,20 ps,chlorine atom,chlorine atom,12.4,1.6145833333333333,True,protected display identity
+PAP-H2,4,40 ps,chlorine atom,chlorine atom,52.13333333333333,6.788194444444444,True,protected display identity
+PAP-H2,5,60 ps,chlorine atom,chlorine atom,58.8,7.65625,True,protected display identity
+PAP-H2,6,100 ps,chlorine atom,chlorine atom,60.73333333333334,7.907986111111112,True,protected display identity
+DAP-2,0,0 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,chlorine dioxide,chlorine dioxide,1.4,0.18229166666666666,True,protected display identity
+DAP-2,3,20 ps,chlorine dioxide,chlorine dioxide,19.8,2.578125,True,protected display identity
+DAP-2,4,40 ps,chlorine dioxide,chlorine dioxide,21.4,2.7864583333333335,True,protected display identity
+DAP-2,5,60 ps,chlorine dioxide,chlorine dioxide,0.2,0.026041666666666668,True,protected display identity
+DAP-2,6,100 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,chlorine dioxide,chlorine dioxide,3.0,0.390625,True,protected display identity
+PAP-2,3,20 ps,chlorine dioxide,chlorine dioxide,45.6,5.9375,True,protected display identity
+PAP-2,4,40 ps,chlorine dioxide,chlorine dioxide,21.8,2.8385416666666665,True,protected display identity
+PAP-2,5,60 ps,chlorine dioxide,chlorine dioxide,8.4,1.09375,True,protected display identity
+PAP-2,6,100 ps,chlorine dioxide,chlorine dioxide,0.8000000000000002,0.10416666666666669,True,protected display identity
+PAP-H2,0,0 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,chlorine dioxide,chlorine dioxide,2.8000000000000003,0.3645833333333333,True,protected display identity
+PAP-H2,3,20 ps,chlorine dioxide,chlorine dioxide,38.6,5.026041666666667,True,protected display identity
+PAP-H2,4,40 ps,chlorine dioxide,chlorine dioxide,12.8,1.6666666666666667,True,protected display identity
+PAP-H2,5,60 ps,chlorine dioxide,chlorine dioxide,0.4000000000000001,0.05208333333333334,True,protected display identity
+PAP-H2,6,100 ps,chlorine dioxide,chlorine dioxide,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,chlorine monoxide,chlorine monoxide,0.1333333333333333,0.01736111111111111,True,protected display identity
+DAP-2,3,20 ps,chlorine monoxide,chlorine monoxide,4.000000000000001,0.5208333333333335,True,protected display identity
+DAP-2,4,40 ps,chlorine monoxide,chlorine monoxide,6.266666666666667,0.8159722222222222,True,protected display identity
+DAP-2,5,60 ps,chlorine monoxide,chlorine monoxide,0.2666666666666666,0.03472222222222222,True,protected display identity
+DAP-2,6,100 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,chlorine monoxide,chlorine monoxide,0.1333333333333333,0.01736111111111111,True,protected display identity
+PAP-2,3,20 ps,chlorine monoxide,chlorine monoxide,9.2,1.1979166666666665,True,protected display identity
+PAP-2,4,40 ps,chlorine monoxide,chlorine monoxide,7.466666666666666,0.9722222222222222,True,protected display identity
+PAP-2,5,60 ps,chlorine monoxide,chlorine monoxide,2.9333333333333336,0.3819444444444445,True,protected display identity
+PAP-2,6,100 ps,chlorine monoxide,chlorine monoxide,0.5333333333333333,0.06944444444444445,True,protected display identity
+PAP-H2,0,0 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,chlorine monoxide,chlorine monoxide,0.4000000000000001,0.05208333333333334,True,protected display identity
+PAP-H2,3,20 ps,chlorine monoxide,chlorine monoxide,7.066666666666667,0.920138888888889,True,protected display identity
+PAP-H2,4,40 ps,chlorine monoxide,chlorine monoxide,2.9333333333333336,0.3819444444444445,True,protected display identity
+PAP-H2,5,60 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,chlorine monoxide,chlorine monoxide,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,chlorine trioxide,chlorine trioxide,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,chlorine trioxide,chlorine trioxide,1.3333333333333333,0.17361111111111108,True,protected display identity
+DAP-2,2,5 ps,chlorine trioxide,chlorine trioxide,7.733333333333334,1.0069444444444446,True,protected display identity
+DAP-2,3,20 ps,chlorine trioxide,chlorine trioxide,59.73333333333333,7.777777777777778,True,protected display identity
+DAP-2,4,40 ps,chlorine trioxide,chlorine trioxide,27.2,3.5416666666666665,True,protected display identity
+DAP-2,5,60 ps,chlorine trioxide,chlorine trioxide,0.5333333333333333,0.06944444444444445,True,protected display identity
+DAP-2,6,100 ps,chlorine trioxide,chlorine trioxide,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,chlorine trioxide,chlorine trioxide,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,chlorine trioxide,chlorine trioxide,2.1333333333333333,0.2777777777777778,True,protected display identity
+PAP-2,2,5 ps,chlorine trioxide,chlorine trioxide,21.066666666666663,2.743055555555555,True,protected display identity
+PAP-2,3,20 ps,chlorine trioxide,chlorine trioxide,58.93333333333334,7.673611111111112,True,protected display identity
+PAP-2,4,40 ps,chlorine trioxide,chlorine trioxide,15.733333333333334,2.048611111111111,True,protected display identity
+PAP-2,5,60 ps,chlorine trioxide,chlorine trioxide,2.1333333333333333,0.2777777777777778,True,protected display identity
+PAP-2,6,100 ps,chlorine trioxide,chlorine trioxide,0.5333333333333333,0.06944444444444445,True,protected display identity
+PAP-H2,0,0 ps,chlorine trioxide,chlorine trioxide,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,chlorine trioxide,chlorine trioxide,3.2000000000000006,0.41666666666666674,True,protected display identity
+PAP-H2,2,5 ps,chlorine trioxide,chlorine trioxide,21.866666666666664,2.847222222222222,True,protected display identity
+PAP-H2,3,20 ps,chlorine trioxide,chlorine trioxide,60.26666666666667,7.847222222222222,True,protected display identity
+PAP-H2,4,40 ps,chlorine trioxide,chlorine trioxide,8.0,1.0416666666666667,True,protected display identity
+PAP-H2,5,60 ps,chlorine trioxide,chlorine trioxide,0.2666666666666666,0.03472222222222222,True,protected display identity
+PAP-H2,6,100 ps,chlorine trioxide,chlorine trioxide,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,chlorocarbonate,chlorocarbonate,0.21515151515151512,0.028014520202020197,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,chlorocarbonate,chlorocarbonate,1.5060606060606063,0.19610164141414144,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,chlorocarbonate,chlorocarbonate,3.6575757575757573,0.4762468434343434,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,chlorocarbonate,chlorocarbonate,4.948484848484848,0.6443339646464646,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,chlorocarbonate,chlorocarbonate,0.43703703703703706,0.05690586419753086,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,chlorocarbonate,chlorocarbonate,2.8407407407407406,0.3698881172839506,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,chlorocarbonate,chlorocarbonate,3.7148148148148143,0.48369984567901225,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,chlorocarbonate,chlorocarbonate,7.866666666666666,1.0243055555555556,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,chlorocarbonate,chlorocarbonate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,chlorocarbonate,chlorocarbonate,0.2158730158730158,0.0281084656084656,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,chlorocarbonate,chlorocarbonate,3.022222222222222,0.39351851851851855,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,chlorocarbonate,chlorocarbonate,4.533333333333333,0.5902777777777778,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,chlorocarbonate,chlorocarbonate,5.828571428571429,0.7589285714285715,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.29696969696969683,0.038667929292929275,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.4606060606060603,0.05997474747474743,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.1636363636363635,0.021306818181818163,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.5592592592592591,0.0728202160493827,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,1.525925925925926,0.19868827160493827,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,2.6333333333333324,0.34288194444444436,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.1492063492063491,0.019427910052910037,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.6126984126984125,0.07977843915343913,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.6444444444444443,0.08391203703703702,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,dinitrogen monoxide,dinitrogen monoxide | nitrogen dioxide | nitrogen monoxide,0.165079365079365,0.021494708994708983,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,hydrogen chloride,hydrogen chloride,0.5727272727272725,0.0745738636363636,True,protected display identity
+DAP-2,4,40 ps,hydrogen chloride,hydrogen chloride,11.536363636363633,1.5021306818181814,True,protected display identity
+DAP-2,5,60 ps,hydrogen chloride,hydrogen chloride,29.536363636363625,3.8458806818181803,True,protected display identity
+DAP-2,6,100 ps,hydrogen chloride,hydrogen chloride,47.6181818181818,6.200284090909089,True,protected display identity
+PAP-2,0,0 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+PAP-2,3,20 ps,hydrogen chloride,hydrogen chloride,3.918518518518517,0.5102237654320986,True,protected display identity
+PAP-2,4,40 ps,hydrogen chloride,hydrogen chloride,14.140740740740739,1.841242283950617,True,protected display identity
+PAP-2,5,60 ps,hydrogen chloride,hydrogen chloride,16.781481481481478,2.1850887345679006,True,protected display identity
+PAP-2,6,100 ps,hydrogen chloride,hydrogen chloride,20.785185185185185,2.706404320987654,True,protected display identity
+PAP-H2,0,0 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,hydrogen chloride,hydrogen chloride,0.0,0.0,True,protected display identity
+PAP-H2,3,20 ps,hydrogen chloride,hydrogen chloride,2.971428571428571,0.38690476190476186,True,protected display identity
+PAP-H2,4,40 ps,hydrogen chloride,hydrogen chloride,19.809523809523807,2.579365079365079,True,protected display identity
+PAP-H2,5,60 ps,hydrogen chloride,hydrogen chloride,33.42857142857142,4.35267857142857,True,protected display identity
+PAP-H2,6,100 ps,hydrogen chloride,hydrogen chloride,46.469841269841275,6.050760582010582,True,protected display identity
+DAP-2,0,0 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,hydroxylamine,hydroxylamine,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,hydroxylamine,hydroxylamine,0.1142857142857141,0.014880952380952356,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,hypochlorous acid,hypochlorous acid,0.8909090909090909,0.11600378787878789,True,protected display identity
+DAP-2,4,40 ps,hypochlorous acid,hypochlorous acid,3.8606060606060604,0.5026830808080808,True,protected display identity
+DAP-2,5,60 ps,hypochlorous acid,hypochlorous acid,0.14848484848484841,0.019333964646464637,True,protected display identity
+DAP-2,6,100 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+PAP-2,3,20 ps,hypochlorous acid,hypochlorous acid,5.162962962962963,0.6722608024691358,True,protected display identity
+PAP-2,4,40 ps,hypochlorous acid,hypochlorous acid,6.681481481481481,0.8699845679012346,True,protected display identity
+PAP-2,5,60 ps,hypochlorous acid,hypochlorous acid,2.5814814814814815,0.3361304012345679,True,protected display identity
+PAP-2,6,100 ps,hypochlorous acid,hypochlorous acid,0.7592592592592591,0.09886188271604936,True,protected display identity
+PAP-H2,0,0 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+PAP-H2,3,20 ps,hypochlorous acid,hypochlorous acid,4.177777777777777,0.5439814814814814,True,protected display identity
+PAP-H2,4,40 ps,hypochlorous acid,hypochlorous acid,2.536507936507937,0.33027447089947093,True,protected display identity
+PAP-H2,5,60 ps,hypochlorous acid,hypochlorous acid,0.1492063492063491,0.019427910052910037,True,protected display identity
+PAP-H2,6,100 ps,hypochlorous acid,hypochlorous acid,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+DAP-2,1,1 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+DAP-2,2,5 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+DAP-2,3,20 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.6424242424242421,0.08364898989898985,True,at or above threshold
+DAP-2,4,40 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,10.09393939393939,1.3143150252525249,True,at or above threshold
+DAP-2,5,60 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,18.951515151515146,2.467645202020201,True,at or above threshold
+DAP-2,6,100 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,15.790909090909082,2.0561079545454533,True,at or above threshold
+PAP-2,0,0 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+PAP-2,1,1 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+PAP-2,2,5 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+PAP-2,3,20 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,5.899999999999998,0.7682291666666664,True,at or above threshold
+PAP-2,4,40 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,40.49259259259257,5.272472993827158,True,at or above threshold
+PAP-2,5,60 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,42.17037037037036,5.490933641975307,True,at or above threshold
+PAP-2,6,100 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,23.12592592592592,3.011188271604938,True,at or above threshold
+PAP-H2,0,0 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+PAP-H2,1,1 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+PAP-H2,2,5 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,0.0,0.0,True,at or above threshold
+PAP-H2,3,20 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,3.336507936507936,0.4344411375661375,True,at or above threshold
+PAP-H2,4,40 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,24.968253968253965,3.2510747354497354,True,at or above threshold
+PAP-H2,5,60 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,28.05079365079365,3.6524470899470898,True,at or above threshold
+PAP-H2,6,100 ps,isocyanic acid / isocyanate,isocyanic acid / isocyanate,22.57142857142857,2.938988095238095,True,at or above threshold
+DAP-2,0,0 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+DAP-2,4,40 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+DAP-2,5,60 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+DAP-2,6,100 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-2,3,20 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-2,4,40 ps,molecular nitrogen,molecular nitrogen,0.148148148148148,0.019290123456790105,True,protected display identity
+PAP-2,5,60 ps,molecular nitrogen,molecular nitrogen,0.592592592592592,0.07716049382716042,True,protected display identity
+PAP-2,6,100 ps,molecular nitrogen,molecular nitrogen,2.111111111111109,0.27488425925925897,True,protected display identity
+PAP-H2,0,0 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-H2,3,20 ps,molecular nitrogen,molecular nitrogen,0.0,0.0,True,protected display identity
+PAP-H2,4,40 ps,molecular nitrogen,molecular nitrogen,0.0634920634920634,0.008267195767195756,True,protected display identity
+PAP-H2,5,60 ps,molecular nitrogen,molecular nitrogen,0.0634920634920634,0.008267195767195756,True,protected display identity
+PAP-H2,6,100 ps,molecular nitrogen,molecular nitrogen,0.0634920634920634,0.008267195767195756,True,protected display identity
+DAP-2,0,0 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,nitrate,nitrate,0.8740740740740741,0.11381172839506172,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,nitrate,nitrate,2.185185185185185,0.2845293209876543,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,nitrate,nitrate,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,nitric acid,nitric acid,0.23703703703703702,0.030864197530864196,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,nitric acid,nitric acid,0.4740740740740741,0.0617283950617284,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,nitric acid,nitric acid,0.2317460317460317,0.030175264550264546,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,nitric acid,nitric acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,nitrous acid,nitrous acid,0.3407407407407406,0.044367283950617266,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,nitrous acid,nitrous acid,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,oxidane,oxidane | oxidanium,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,oxidane,oxidane | oxidanium,0.48484848484848464,0.06313131313131311,True,protected display identity
+DAP-2,2,5 ps,oxidane,oxidane | oxidanium,2.8121212121212107,0.36616161616161597,True,protected display identity
+DAP-2,3,20 ps,oxidane,oxidane | oxidanium,43.330303030303014,5.641966540404038,True,protected display identity
+DAP-2,4,40 ps,oxidane,oxidane | oxidanium,202.0848484848484,26.313131313131304,True,protected display identity
+DAP-2,5,60 ps,oxidane,oxidane | oxidanium,242.42121212121202,31.56526199494948,True,protected display identity
+DAP-2,6,100 ps,oxidane,oxidane | oxidanium,203.06060606060598,26.44018308080807,True,protected display identity
+PAP-2,0,0 ps,oxidane,oxidane | oxidanium,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,oxidane,oxidane | oxidanium,0.41481481481481464,0.05401234567901233,True,protected display identity
+PAP-2,2,5 ps,oxidane,oxidane | oxidanium,9.729629629629628,1.2668788580246912,True,protected display identity
+PAP-2,3,20 ps,oxidane,oxidane | oxidanium,137.8444444444444,17.948495370370363,True,protected display identity
+PAP-2,4,40 ps,oxidane,oxidane | oxidanium,265.1259259259258,34.52160493827159,True,protected display identity
+PAP-2,5,60 ps,oxidane,oxidane | oxidanium,247.50370370370362,32.22704475308641,True,protected display identity
+PAP-2,6,100 ps,oxidane,oxidane | oxidanium,213.12962962962956,27.751253858024683,True,protected display identity
+PAP-H2,0,0 ps,oxidane,oxidane | oxidanium,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,oxidane,oxidane | oxidanium,0.7873015873015872,0.1025132275132275,True,protected display identity
+PAP-H2,2,5 ps,oxidane,oxidane | oxidanium,9.84126984126984,1.2814153439153437,True,protected display identity
+PAP-H2,3,20 ps,oxidane,oxidane | oxidanium,116.95873015873015,15.229001322751321,True,protected display identity
+PAP-H2,4,40 ps,oxidane,oxidane | oxidanium,273.96190476190475,35.67212301587301,True,protected display identity
+PAP-H2,5,60 ps,oxidane,oxidane | oxidanium,260.16190476190474,33.87524801587301,True,protected display identity
+PAP-H2,6,100 ps,oxidane,oxidane | oxidanium,224.40952380952376,29.219990079365072,True,protected display identity
+DAP-2,0,0 ps,oxidanyl,oxidanyl,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,oxidanyl,oxidanyl,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,oxidanyl,oxidanyl,0.4090909090909089,0.053267045454545435,True,protected display identity
+DAP-2,3,20 ps,oxidanyl,oxidanyl,2.945454545454545,0.38352272727272724,True,protected display identity
+DAP-2,4,40 ps,oxidanyl,oxidanyl,11.945454545454544,1.5553977272727268,True,protected display identity
+DAP-2,5,60 ps,oxidanyl,oxidanyl,9.409090909090907,1.2251420454545452,True,protected display identity
+DAP-2,6,100 ps,oxidanyl,oxidanyl,8.18181818181818,1.065340909090909,True,protected display identity
+PAP-2,0,0 ps,oxidanyl,oxidanyl,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,oxidanyl,oxidanyl,0.3222222222222221,0.0419560185185185,True,protected display identity
+PAP-2,2,5 ps,oxidanyl,oxidanyl,1.2777777777777775,0.16637731481481477,True,protected display identity
+PAP-2,3,20 ps,oxidanyl,oxidanyl,8.177777777777777,1.0648148148148147,True,protected display identity
+PAP-2,4,40 ps,oxidanyl,oxidanyl,13.885185185185183,1.807966820987654,True,protected display identity
+PAP-2,5,60 ps,oxidanyl,oxidanyl,13.288888888888886,1.7303240740740737,True,protected display identity
+PAP-2,6,100 ps,oxidanyl,oxidanyl,11.585185185185184,1.5084876543209875,True,protected display identity
+PAP-H2,0,0 ps,oxidanyl,oxidanyl,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,oxidanyl,oxidanyl,0.24761904761904752,0.03224206349206348,True,protected display identity
+PAP-H2,2,5 ps,oxidanyl,oxidanyl,0.6603174603174602,0.08597883597883597,True,protected display identity
+PAP-H2,3,20 ps,oxidanyl,oxidanyl,6.190476190476191,0.8060515873015873,True,protected display identity
+PAP-H2,4,40 ps,oxidanyl,oxidanyl,13.206349206349206,1.7195767195767193,True,protected display identity
+PAP-H2,5,60 ps,oxidanyl,oxidanyl,12.711111111111112,1.6550925925925928,True,protected display identity
+PAP-H2,6,100 ps,oxidanyl,oxidanyl,8.336507936507937,1.0854828042328044,True,protected display identity
+DAP-2,0,0 ps,perchlorate,perchlorate,576.0,75.0,True,protected display identity
+DAP-2,1,1 ps,perchlorate,perchlorate,573.0,74.609375,True,protected display identity
+DAP-2,2,5 ps,perchlorate,perchlorate,561.6666666666666,73.13368055555556,True,protected display identity
+DAP-2,3,20 ps,perchlorate,perchlorate,419.0,54.557291666666664,True,protected display identity
+DAP-2,4,40 ps,perchlorate,perchlorate,89.33333333333333,11.631944444444443,True,protected display identity
+DAP-2,5,60 ps,perchlorate,perchlorate,1.6666666666666667,0.21701388888888892,True,protected display identity
+DAP-2,6,100 ps,perchlorate,perchlorate,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,perchlorate,perchlorate,576.0,75.0,True,protected display identity
+PAP-2,1,1 ps,perchlorate,perchlorate,569.6666666666666,74.17534722222221,True,protected display identity
+PAP-2,2,5 ps,perchlorate,perchlorate,537.6666666666666,70.00868055555556,True,protected display identity
+PAP-2,3,20 ps,perchlorate,perchlorate,267.3333333333333,34.80902777777778,True,protected display identity
+PAP-2,4,40 ps,perchlorate,perchlorate,38.333333333333336,4.991319444444445,True,protected display identity
+PAP-2,5,60 ps,perchlorate,perchlorate,11.333333333333334,1.4756944444444446,True,protected display identity
+PAP-2,6,100 ps,perchlorate,perchlorate,1.6666666666666667,0.21701388888888892,True,protected display identity
+PAP-H2,0,0 ps,perchlorate,perchlorate,576.0,75.0,True,protected display identity
+PAP-H2,1,1 ps,perchlorate,perchlorate,570.0,74.21875,True,protected display identity
+PAP-H2,2,5 ps,perchlorate,perchlorate,540.6666666666666,70.39930555555556,True,protected display identity
+PAP-H2,3,20 ps,perchlorate,perchlorate,303.0,39.453125,True,protected display identity
+PAP-H2,4,40 ps,perchlorate,perchlorate,31.666666666666668,4.123263888888889,True,protected display identity
+PAP-H2,5,60 ps,perchlorate,perchlorate,0.6666666666666666,0.08680555555555554,True,protected display identity
+PAP-H2,6,100 ps,perchlorate,perchlorate,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,perchloric acid,perchloric acid,1.0454545454545454,0.13612689393939395,True,protected display identity
+DAP-2,2,5 ps,perchloric acid,perchloric acid,1.7272727272727273,0.224905303030303,True,protected display identity
+DAP-2,3,20 ps,perchloric acid,perchloric acid,2.439393939393939,0.31762941919191917,True,protected display identity
+DAP-2,4,40 ps,perchloric acid,perchloric acid,3.4848484848484844,0.4537563131313131,True,protected display identity
+DAP-2,5,60 ps,perchloric acid,perchloric acid,0.6969696969696968,0.0907512626262626,True,protected display identity
+DAP-2,6,100 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,perchloric acid,perchloric acid,3.8148148148148144,0.4967206790123457,True,protected display identity
+PAP-2,2,5 ps,perchloric acid,perchloric acid,4.166666666666666,0.5425347222222222,True,protected display identity
+PAP-2,3,20 ps,perchloric acid,perchloric acid,10.907407407407408,1.420235339506173,True,protected display identity
+PAP-2,4,40 ps,perchloric acid,perchloric acid,1.759259259259259,0.22907021604938269,True,protected display identity
+PAP-2,5,60 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+PAP-2,6,100 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,perchloric acid,perchloric acid,1.6984126984126984,0.22114748677248677,True,protected display identity
+PAP-H2,2,5 ps,perchloric acid,perchloric acid,0.6984126984126984,0.09093915343915343,True,protected display identity
+PAP-H2,3,20 ps,perchloric acid,perchloric acid,6.984126984126984,0.9093915343915344,True,protected display identity
+PAP-H2,4,40 ps,perchloric acid,perchloric acid,1.746031746031746,0.2273478835978836,True,protected display identity
+PAP-H2,5,60 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,perchloric acid,perchloric acid,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,1,1 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,2,5 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,3,20 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,4,40 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,5,60 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,6,100 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,0,0 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,1,1 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.592592592592592,0.07716049382716042,False,below threshold at every selected checkpoint and material
+PAP-2,2,5 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,5.925925925925919,0.771604938271604,False,below threshold at every selected checkpoint and material
+PAP-2,3,20 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,5.037037037037032,0.6558641975308636,False,below threshold at every selected checkpoint and material
+PAP-2,4,40 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,5,60 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-2,6,100 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,0,0 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,1,1 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,2,5 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,3,20 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,4,40 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,5,60 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+PAP-H2,6,100 ps,piperazin-1-ium-5-ide,piperazin-1-ium-5-ide,0.0,0.0,False,below threshold at every selected checkpoint and material
+DAP-2,0,0 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,4,40 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,5,60 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,6,100 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,3,20 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,4,40 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,5,60 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,6,100 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,3,20 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,4,40 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,5,60 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,role:C-C,DAP-2 C-C bridge-open connectivity | PAP-2 C-C ring-open connectivity | PAP-H2 C3 C-C-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.3181818181818178,0.04142992424242419,True,protected display identity
+DAP-2,2,5 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",1.2727272727272712,0.16571969696969677,True,protected display identity
+DAP-2,3,20 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",2.5454545454545423,0.33143939393939353,True,protected display identity
+DAP-2,4,40 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.9545454545454534,0.12428977272727258,True,protected display identity
+DAP-2,5,60 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+DAP-2,6,100 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.3148148148148145,0.04099151234567897,True,protected display identity
+PAP-2,2,5 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.9444444444444434,0.12297453703703691,True,protected display identity
+PAP-2,3,20 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-2,4,40 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-2,5,60 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-2,6,100 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.3174603174603174,0.04133597883597883,True,protected display identity
+PAP-H2,2,5 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",2.8571428571428568,0.3720238095238095,True,protected display identity
+PAP-H2,3,20 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.6349206349206348,0.08267195767195766,True,protected display identity
+PAP-H2,4,40 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-H2,5,60 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,role:C-H,"1,4-diazepane-1,4-diium-2-yl | 1,4-diazoniabicyclo[2.2.2]octan-2-yl | PAP-H2 C3-alpha C-H-loss connectivity | PAP-H2 C3-beta C-H-loss connectivity | piperazine-1,4-diium-2-yl",0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,4,40 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,5,60 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,6,100 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,3,20 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,4,40 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,5,60 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-2,6,100 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.3333333333333332,0.04340277777777776,True,protected display identity
+PAP-H2,3,20 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,4,40 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,5,60 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,role:C-N,2-(piperazin-1-ium-1-yl)ethanide | 4-azaniumylbutan-1-ide | PAP-H2 C2 C-N-open connectivity | PAP-H2 C3 C-N-open connectivity,0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",3.181818181818178,0.41429924242424193,True,protected display identity
+DAP-2,2,5 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",7.3181818181818095,0.9528882575757565,True,protected display identity
+DAP-2,3,20 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",20.363636363636346,2.651515151515149,True,protected display identity
+DAP-2,4,40 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",2.4848484848484818,0.3235479797979794,True,protected display identity
+DAP-2,5,60 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.3181818181818178,0.04142992424242419,True,protected display identity
+DAP-2,6,100 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",3.148148148148145,0.4099151234567897,True,protected display identity
+PAP-2,2,5 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",17.944444444444425,2.336516203703701,True,protected display identity
+PAP-2,3,20 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",11.96296296296295,1.5576774691358006,True,protected display identity
+PAP-2,4,40 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-2,5,60 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-2,6,100 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",3.809523809523808,0.4960317460317458,True,protected display identity
+PAP-H2,2,5 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",12.698412698412696,1.6534391534391533,True,protected display identity
+PAP-H2,3,20 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",11.746031746031742,1.5294312169312165,True,protected display identity
+PAP-H2,4,40 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-H2,5,60 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,role:N-H,"1,4-diazepan-1-ium | 4-aza-1-azoniabicyclo[2.2.2]octane | piperazin-1-ium",0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",191.99999999999977,24.99999999999997,True,protected display identity
+DAP-2,1,1 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",187.33333333333312,24.392361111111082,True,protected display identity
+DAP-2,2,5 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",172.6666666666665,22.482638888888868,True,protected display identity
+DAP-2,3,20 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",69.9999999999999,9.11458333333332,True,protected display identity
+DAP-2,4,40 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",2.6666666666666634,0.3472222222222218,True,protected display identity
+DAP-2,5,60 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+DAP-2,6,100 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",191.9999999999998,24.999999999999975,True,protected display identity
+PAP-2,1,1 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",186.6666666666665,24.305555555555532,True,protected display identity
+PAP-2,2,5 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",141.66666666666652,18.446180555555536,True,protected display identity
+PAP-2,3,20 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",12.33333333333332,1.605902777777776,True,protected display identity
+PAP-2,4,40 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,5,60 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,6,100 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",191.99999999999991,24.99999999999999,True,protected display identity
+PAP-H2,1,1 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",184.6666666666666,24.045138888888882,True,protected display identity
+PAP-H2,2,5 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",143.3333333333333,18.66319444444444,True,protected display identity
+PAP-H2,3,20 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",15.333333333333329,1.996527777777777,True,protected display identity
+PAP-H2,4,40 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,5,60 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,role:parent,"1,4-diazepane-1,4-diium | 1,4-diazoniabicyclo[2.2.2]octane | piperazine-1,4-diium",0.0,0.0,True,protected display identity
+DAP-2,0,0 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+DAP-2,1,1 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+DAP-2,2,5 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+DAP-2,3,20 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",2.0151515151515125,0.26238952020201983,True,protected display identity
+DAP-2,4,40 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.3333333333333329,0.04340277777777773,True,protected display identity
+DAP-2,5,60 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+DAP-2,6,100 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,0,0 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,1,1 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,2,5 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0185185185185185,0.002411265432098763,True,protected display identity
+PAP-2,3,20 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.6851851851851843,0.08921682098765421,True,protected display identity
+PAP-2,4,40 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,5,60 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-2,6,100 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,0,0 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,1,1 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,2,5 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,3,20 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.3492063492063491,0.04546957671957671,True,protected display identity
+PAP-H2,4,40 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,5,60 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity
+PAP-H2,6,100 ps,role:recovered parent,"recovered parent: 1,4-diazepane-1,4-diium | recovered parent: 1,4-diazoniabicyclo[2.2.2]octane | recovered parent: piperazine-1,4-diium",0.0,0.0,True,protected display identity

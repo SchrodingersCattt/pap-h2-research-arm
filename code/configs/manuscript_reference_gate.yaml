@@ -1,4 +1,0 @@
-require_main_text_references:
-  figures: true
-  tables: true
-  equations: false

@@ -27,7 +27,7 @@ from matplotlib.ticker import AutoMinorLocator
 import numpy as np
 from PIL import Image
 
-for _font_root in (Path("/root/.local/share/fonts"), Path("/usr/share/fonts")):
+for _font_root in (Path("fonts"), Path("fonts")):
     for _pattern in ("arial*.ttf", "ARIAL*.TTF"):
         for _font_path in sorted(_font_root.glob(_pattern)):
             font_manager.fontManager.addfont(str(_font_path))

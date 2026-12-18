@@ -1,0 +1,745 @@
+{
+  "threshold_percent": 1.5,
+  "denominator": 768,
+  "selection_rule": "retain protected identities or global maximum pooled checkpoint mean >= threshold; one fixed mapping across materials and checkpoints",
+  "statistical_scope": "three-seed pooled mean source-site equivalents; not molecular yield, event frequency, lifetime or full-trajectory maximum",
+  "hidden_species": [
+    "1,2,3,6-tetrahydropyrazin-4-ium",
+    "CN connectivity state",
+    "HCN connectivity state",
+    "carbon monoxide",
+    "chlorocarbonate",
+    "dinitrogen monoxide",
+    "hydroxylamine",
+    "nitrate",
+    "nitric acid",
+    "nitrogen dioxide",
+    "nitrogen monoxide",
+    "nitrous acid",
+    "piperazin-1-ium-5-ide"
+  ],
+  "groups": [
+    {
+      "group": "1,2,3,6-tetrahydropyrazin-4-ium",
+      "members": [
+        "1,2,3,6-tetrahydropyrazin-4-ium"
+      ],
+      "peak_mean_percent": 0.904224537037036,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "CN connectivity state",
+      "members": [
+        "CN connectivity state",
+        "HCN connectivity state"
+      ],
+      "peak_mean_percent": 0.26523919753086395,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "HClO2 connectivity state",
+      "members": [
+        "HClO2 connectivity state"
+      ],
+      "peak_mean_percent": 0.3641887626262626,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "azane",
+      "members": [
+        "azane",
+        "azanium"
+      ],
+      "peak_mean_percent": 3.0285493827160455,
+      "protected": false,
+      "retain": true,
+      "reason": "at or above threshold"
+    },
+    {
+      "group": "below-threshold products",
+      "members": [
+        "below-threshold products"
+      ],
+      "peak_mean_percent": 24.847301136363622,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "carbamic acid",
+      "members": [
+        "carbamate",
+        "carbamic acid"
+      ],
+      "peak_mean_percent": 2.699652777777777,
+      "protected": false,
+      "retain": true,
+      "reason": "at or above threshold"
+    },
+    {
+      "group": "carbon dioxide",
+      "members": [
+        "carbon dioxide"
+      ],
+      "peak_mean_percent": 29.619633838383837,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "carbon monoxide",
+      "members": [
+        "carbon monoxide"
+      ],
+      "peak_mean_percent": 0.13849431818181815,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "carbonic acid",
+      "members": [
+        "carbonate",
+        "carbonic acid",
+        "hydrogencarbonate"
+      ],
+      "peak_mean_percent": 12.83179012345679,
+      "protected": false,
+      "retain": true,
+      "reason": "at or above threshold"
+    },
+    {
+      "group": "chloric acid",
+      "members": [
+        "chloric acid"
+      ],
+      "peak_mean_percent": 1.0026041666666665,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "chlorine atom",
+      "members": [
+        "chlorine atom"
+      ],
+      "peak_mean_percent": 10.546875000000002,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "chlorine dioxide",
+      "members": [
+        "chlorine dioxide"
+      ],
+      "peak_mean_percent": 5.9375,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "chlorine monoxide",
+      "members": [
+        "chlorine monoxide"
+      ],
+      "peak_mean_percent": 1.1979166666666665,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "chlorine trioxide",
+      "members": [
+        "chlorine trioxide"
+      ],
+      "peak_mean_percent": 7.847222222222222,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "chlorocarbonate",
+      "members": [
+        "chlorocarbonate"
+      ],
+      "peak_mean_percent": 1.0243055555555556,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "dinitrogen monoxide",
+      "members": [
+        "dinitrogen monoxide",
+        "nitrogen dioxide",
+        "nitrogen monoxide"
+      ],
+      "peak_mean_percent": 0.34288194444444436,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "hydrogen chloride",
+      "members": [
+        "hydrogen chloride"
+      ],
+      "peak_mean_percent": 6.200284090909089,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "hydroxylamine",
+      "members": [
+        "hydroxylamine"
+      ],
+      "peak_mean_percent": 0.014880952380952356,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "hypochlorous acid",
+      "members": [
+        "hypochlorous acid"
+      ],
+      "peak_mean_percent": 0.8699845679012346,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "isocyanic acid / isocyanate",
+      "members": [
+        "isocyanic acid / isocyanate"
+      ],
+      "peak_mean_percent": 5.490933641975307,
+      "protected": false,
+      "retain": true,
+      "reason": "at or above threshold"
+    },
+    {
+      "group": "molecular nitrogen",
+      "members": [
+        "molecular nitrogen"
+      ],
+      "peak_mean_percent": 0.27488425925925897,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "nitrate",
+      "members": [
+        "nitrate"
+      ],
+      "peak_mean_percent": 0.2845293209876543,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "nitric acid",
+      "members": [
+        "nitric acid"
+      ],
+      "peak_mean_percent": 0.0617283950617284,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "nitrous acid",
+      "members": [
+        "nitrous acid"
+      ],
+      "peak_mean_percent": 0.044367283950617266,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "oxidane",
+      "members": [
+        "oxidane",
+        "oxidanium"
+      ],
+      "peak_mean_percent": 35.67212301587301,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "oxidanyl",
+      "members": [
+        "oxidanyl"
+      ],
+      "peak_mean_percent": 1.807966820987654,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "perchlorate",
+      "members": [
+        "perchlorate"
+      ],
+      "peak_mean_percent": 75.0,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "perchloric acid",
+      "members": [
+        "perchloric acid"
+      ],
+      "peak_mean_percent": 1.420235339506173,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "piperazin-1-ium-5-ide",
+      "members": [
+        "piperazin-1-ium-5-ide"
+      ],
+      "peak_mean_percent": 0.771604938271604,
+      "protected": false,
+      "retain": false,
+      "reason": "below threshold at every selected checkpoint and material"
+    },
+    {
+      "group": "role:C-C",
+      "members": [
+        "DAP-2 C-C bridge-open connectivity",
+        "PAP-2 C-C ring-open connectivity",
+        "PAP-H2 C3 C-C-open connectivity"
+      ],
+      "peak_mean_percent": 0.0,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "role:C-H",
+      "members": [
+        "1,4-diazepane-1,4-diium-2-yl",
+        "1,4-diazoniabicyclo[2.2.2]octan-2-yl",
+        "PAP-H2 C3-alpha C-H-loss connectivity",
+        "PAP-H2 C3-beta C-H-loss connectivity",
+        "piperazine-1,4-diium-2-yl"
+      ],
+      "peak_mean_percent": 0.3720238095238095,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "role:C-N",
+      "members": [
+        "2-(piperazin-1-ium-1-yl)ethanide",
+        "4-azaniumylbutan-1-ide",
+        "PAP-H2 C2 C-N-open connectivity",
+        "PAP-H2 C3 C-N-open connectivity"
+      ],
+      "peak_mean_percent": 0.04340277777777776,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "role:N-H",
+      "members": [
+        "1,4-diazepan-1-ium",
+        "4-aza-1-azoniabicyclo[2.2.2]octane",
+        "piperazin-1-ium"
+      ],
+      "peak_mean_percent": 2.651515151515149,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "role:parent",
+      "members": [
+        "1,4-diazepane-1,4-diium",
+        "1,4-diazoniabicyclo[2.2.2]octane",
+        "piperazine-1,4-diium"
+      ],
+      "peak_mean_percent": 24.99999999999999,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    },
+    {
+      "group": "role:recovered parent",
+      "members": [
+        "recovered parent: 1,4-diazepane-1,4-diium",
+        "recovered parent: 1,4-diazoniabicyclo[2.2.2]octane",
+        "recovered parent: piperazine-1,4-diium"
+      ],
+      "peak_mean_percent": 0.26238952020201983,
+      "protected": true,
+      "retain": true,
+      "reason": "protected display identity"
+    }
+  ],
+  "protected_chlorine_pairs": [
+    [
+      "perchlorate",
+      "perchloric acid"
+    ],
+    [
+      "chlorine trioxide",
+      "chloric acid"
+    ],
+    [
+      "chlorine dioxide",
+      "HClO2 connectivity state"
+    ],
+    [
+      "chlorine monoxide",
+      "hypochlorous acid"
+    ],
+    [
+      "chlorine atom",
+      "hydrogen chloride"
+    ]
+  ],
+  "residual_node": "below-threshold products",
+  "residual_label": "other products",
+  "ribbon_salience": [
+    {
+      "group": "HClO2 connectivity state",
+      "members": [
+        "HClO2 connectivity state"
+      ],
+      "peak_mean_percent": 0.3641887626262626,
+      "positive_ribbon_count": 31,
+      "median_ribbon_percent_of_768": 0.008680555555555546,
+      "fraction_ribbons_below_0_25_percent": 0.967741935483871,
+      "bright_color_priority": true
+    },
+    {
+      "group": "azane",
+      "members": [
+        "azane",
+        "azanium"
+      ],
+      "peak_mean_percent": 3.0285493827160455,
+      "positive_ribbon_count": 193,
+      "median_ribbon_percent_of_768": 0.014467592592592579,
+      "fraction_ribbons_below_0_25_percent": 0.9585492227979274,
+      "bright_color_priority": true
+    },
+    {
+      "group": "below-threshold products",
+      "members": [
+        "below-threshold products"
+      ],
+      "peak_mean_percent": 24.847301136363622,
+      "positive_ribbon_count": 273,
+      "median_ribbon_percent_of_768": 0.10830026455026452,
+      "fraction_ribbons_below_0_25_percent": 0.673992673992674,
+      "bright_color_priority": false
+    },
+    {
+      "group": "carbamic acid",
+      "members": [
+        "carbamate",
+        "carbamic acid"
+      ],
+      "peak_mean_percent": 2.699652777777777,
+      "positive_ribbon_count": 243,
+      "median_ribbon_percent_of_768": 0.016947751322751302,
+      "fraction_ribbons_below_0_25_percent": 0.9753086419753086,
+      "bright_color_priority": true
+    },
+    {
+      "group": "carbon dioxide",
+      "members": [
+        "carbon dioxide"
+      ],
+      "peak_mean_percent": 29.619633838383837,
+      "positive_ribbon_count": 197,
+      "median_ribbon_percent_of_768": 0.12665719696969696,
+      "fraction_ribbons_below_0_25_percent": 0.6345177664974619,
+      "bright_color_priority": false
+    },
+    {
+      "group": "carbonic acid",
+      "members": [
+        "carbonate",
+        "carbonic acid",
+        "hydrogencarbonate"
+      ],
+      "peak_mean_percent": 12.83179012345679,
+      "positive_ribbon_count": 432,
+      "median_ribbon_percent_of_768": 0.03008131914381913,
+      "fraction_ribbons_below_0_25_percent": 0.8564814814814815,
+      "bright_color_priority": false
+    },
+    {
+      "group": "chloric acid",
+      "members": [
+        "chloric acid"
+      ],
+      "peak_mean_percent": 1.0026041666666665,
+      "positive_ribbon_count": 38,
+      "median_ribbon_percent_of_768": 0.011746307319223964,
+      "fraction_ribbons_below_0_25_percent": 0.8947368421052632,
+      "bright_color_priority": true
+    },
+    {
+      "group": "chlorine atom",
+      "members": [
+        "chlorine atom"
+      ],
+      "peak_mean_percent": 10.546875000000002,
+      "positive_ribbon_count": 107,
+      "median_ribbon_percent_of_768": 0.15625000000000003,
+      "fraction_ribbons_below_0_25_percent": 0.5700934579439252,
+      "bright_color_priority": false
+    },
+    {
+      "group": "chlorine dioxide",
+      "members": [
+        "chlorine dioxide"
+      ],
+      "peak_mean_percent": 5.9375,
+      "positive_ribbon_count": 44,
+      "median_ribbon_percent_of_768": 0.05208333333333334,
+      "fraction_ribbons_below_0_25_percent": 0.75,
+      "bright_color_priority": false
+    },
+    {
+      "group": "chlorine monoxide",
+      "members": [
+        "chlorine monoxide"
+      ],
+      "peak_mean_percent": 1.1979166666666665,
+      "positive_ribbon_count": 39,
+      "median_ribbon_percent_of_768": 0.017361111111111105,
+      "fraction_ribbons_below_0_25_percent": 0.8461538461538461,
+      "bright_color_priority": false
+    },
+    {
+      "group": "chlorine trioxide",
+      "members": [
+        "chlorine trioxide"
+      ],
+      "peak_mean_percent": 7.847222222222222,
+      "positive_ribbon_count": 32,
+      "median_ribbon_percent_of_768": 0.20833333333333331,
+      "fraction_ribbons_below_0_25_percent": 0.53125,
+      "bright_color_priority": false
+    },
+    {
+      "group": "hydrogen chloride",
+      "members": [
+        "hydrogen chloride"
+      ],
+      "peak_mean_percent": 6.200284090909089,
+      "positive_ribbon_count": 190,
+      "median_ribbon_percent_of_768": 0.023630401234567864,
+      "fraction_ribbons_below_0_25_percent": 0.8315789473684211,
+      "bright_color_priority": false
+    },
+    {
+      "group": "hypochlorous acid",
+      "members": [
+        "hypochlorous acid"
+      ],
+      "peak_mean_percent": 0.8699845679012346,
+      "positive_ribbon_count": 64,
+      "median_ribbon_percent_of_768": 0.015848590067340032,
+      "fraction_ribbons_below_0_25_percent": 0.921875,
+      "bright_color_priority": true
+    },
+    {
+      "group": "isocyanic acid / isocyanate",
+      "members": [
+        "isocyanic acid / isocyanate"
+      ],
+      "peak_mean_percent": 5.490933641975307,
+      "positive_ribbon_count": 170,
+      "median_ribbon_percent_of_768": 0.02111579585537917,
+      "fraction_ribbons_below_0_25_percent": 0.8235294117647058,
+      "bright_color_priority": true
+    },
+    {
+      "group": "molecular nitrogen",
+      "members": [
+        "molecular nitrogen"
+      ],
+      "peak_mean_percent": 0.27488425925925897,
+      "positive_ribbon_count": 14,
+      "median_ribbon_percent_of_768": 0.01326195987654319,
+      "fraction_ribbons_below_0_25_percent": 1.0,
+      "bright_color_priority": true
+    },
+    {
+      "group": "oxidane",
+      "members": [
+        "oxidane",
+        "oxidanium"
+      ],
+      "peak_mean_percent": 35.67212301587301,
+      "positive_ribbon_count": 426,
+      "median_ribbon_percent_of_768": 0.06055720899470898,
+      "fraction_ribbons_below_0_25_percent": 0.7276995305164319,
+      "bright_color_priority": false
+    },
+    {
+      "group": "oxidanyl",
+      "members": [
+        "oxidanyl"
+      ],
+      "peak_mean_percent": 1.807966820987654,
+      "positive_ribbon_count": 186,
+      "median_ribbon_percent_of_768": 0.017361111111111105,
+      "fraction_ribbons_below_0_25_percent": 0.9247311827956989,
+      "bright_color_priority": true
+    },
+    {
+      "group": "perchlorate",
+      "members": [
+        "perchlorate"
+      ],
+      "peak_mean_percent": 75.0,
+      "positive_ribbon_count": 30,
+      "median_ribbon_percent_of_768": 0.2170138888888889,
+      "fraction_ribbons_below_0_25_percent": 0.5333333333333333,
+      "bright_color_priority": false
+    },
+    {
+      "group": "perchloric acid",
+      "members": [
+        "perchloric acid"
+      ],
+      "peak_mean_percent": 1.420235339506173,
+      "positive_ribbon_count": 46,
+      "median_ribbon_percent_of_768": 0.006200396825396803,
+      "fraction_ribbons_below_0_25_percent": 0.8695652173913043,
+      "bright_color_priority": true
+    },
+    {
+      "group": "role:C-C",
+      "members": [
+        "DAP-2 C-C bridge-open connectivity",
+        "PAP-2 C-C ring-open connectivity",
+        "PAP-H2 C3 C-C-open connectivity"
+      ],
+      "peak_mean_percent": 0.0,
+      "positive_ribbon_count": 0,
+      "median_ribbon_percent_of_768": null,
+      "fraction_ribbons_below_0_25_percent": null,
+      "bright_color_priority": false
+    },
+    {
+      "group": "role:C-H",
+      "members": [
+        "1,4-diazepane-1,4-diium-2-yl",
+        "1,4-diazoniabicyclo[2.2.2]octan-2-yl",
+        "PAP-H2 C3-alpha C-H-loss connectivity",
+        "PAP-H2 C3-beta C-H-loss connectivity",
+        "piperazine-1,4-diium-2-yl"
+      ],
+      "peak_mean_percent": 0.3720238095238095,
+      "positive_ribbon_count": 16,
+      "median_ribbon_percent_of_768": 0.04138295153920151,
+      "fraction_ribbons_below_0_25_percent": 0.9375,
+      "bright_color_priority": false
+    },
+    {
+      "group": "role:C-N",
+      "members": [
+        "2-(piperazin-1-ium-1-yl)ethanide",
+        "4-azaniumylbutan-1-ide",
+        "PAP-H2 C2 C-N-open connectivity",
+        "PAP-H2 C3 C-N-open connectivity"
+      ],
+      "peak_mean_percent": 0.04340277777777776,
+      "positive_ribbon_count": 1,
+      "median_ribbon_percent_of_768": 0.04340277777777776,
+      "fraction_ribbons_below_0_25_percent": 1.0,
+      "bright_color_priority": false
+    },
+    {
+      "group": "role:N-H",
+      "members": [
+        "1,4-diazepan-1-ium",
+        "4-aza-1-azoniabicyclo[2.2.2]octane",
+        "piperazin-1-ium"
+      ],
+      "peak_mean_percent": 2.651515151515149,
+      "positive_ribbon_count": 35,
+      "median_ribbon_percent_of_768": 0.04537563131313124,
+      "fraction_ribbons_below_0_25_percent": 0.7714285714285715,
+      "bright_color_priority": false
+    },
+    {
+      "group": "role:parent",
+      "members": [
+        "1,4-diazepane-1,4-diium",
+        "1,4-diazoniabicyclo[2.2.2]octane",
+        "piperazine-1,4-diium"
+      ],
+      "peak_mean_percent": 24.99999999999999,
+      "positive_ribbon_count": 25,
+      "median_ribbon_percent_of_768": 2.3003472222222197,
+      "fraction_ribbons_below_0_25_percent": 0.08,
+      "bright_color_priority": false
+    },
+    {
+      "group": "role:recovered parent",
+      "members": [
+        "recovered parent: 1,4-diazepane-1,4-diium",
+        "recovered parent: 1,4-diazoniabicyclo[2.2.2]octane",
+        "recovered parent: piperazine-1,4-diium"
+      ],
+      "peak_mean_percent": 0.26238952020201983,
+      "positive_ribbon_count": 10,
+      "median_ribbon_percent_of_768": 0.002411265432098763,
+      "fraction_ribbons_below_0_25_percent": 0.9,
+      "bright_color_priority": false
+    }
+  ],
+  "salience_rule": "retained peak <=6% and median positive displayed ribbon <0.25% of 768; protect fixed role anchors and dark members of chemical pairs from lightness overrides",
+  "schema": "pap-h2.source-residence-selection/v1",
+  "inputs": [
+    {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/source_residence_display_nodes.csv",
+      "sha256": "9805f73f611307adbf5de107a33d8c556485cf4ca2dd5f501548e078a61c9f99"
+    },
+    {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/source_residence_display_links.csv",
+      "sha256": "e043ee2a3e28585e19b921fa95350fdd0bad3d3a6964108ad073b3e5e6bd9558"
+    },
+    {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/source_residence_display_species_key.csv",
+      "sha256": "a4579525ffedc2dc0ff142fe74c672cdf119bb4086f6cd649eaa8c2604ec802b"
+    },
+    {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/source_residence_species_catalog.csv",
+      "sha256": "406530f76e595f0d9422ace2c136759da669c4efa7ec0cdbabe0d6af06f57989"
+    }
+  ],
+  "builder": {
+    "path": "scripts/products/build_source_residence_selection.py",
+    "sha256": "0af73cac17456fd26879793ccca3090e71a8a9a3801784fbf598225aa8e8d9ea"
+  },
+  "audit": {
+    "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/source_residence_selection_audit.csv",
+    "sha256": "dc30cbc48d3ede95b1bfad74900a0ec448c9d1b37ed8583927d9045abb354b8f"
+  }
+}

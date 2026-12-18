@@ -1,0 +1,474 @@
+{
+  "schema_version": 2,
+  "description": "Canonical naming for A-site decomposition species and reaction channels. Referenced by si_arrhenius, si_reactions, and main panel c.",
+  "material_species": {
+    "DAP-2": {
+      "parent": "DAP2_parent",
+      "NH_product": "DAP2_NH_product",
+      "CH_product": "DAP2_CH_product",
+      "CN_product": "DAP2_CN_product"
+    },
+    "PAP-2": {
+      "parent": "PAP2_parent",
+      "NH_product": "PAP2_NH_product",
+      "CH_product": "PAP2_CH_product",
+      "CN_product": "PAP2_CN_product"
+    },
+    "PAP-H2": {
+      "parent": "PAPH2_parent",
+      "NH_product": "PAPH2_NH_product",
+      "C2alpha_product": "PAPH2_C2alpha_product",
+      "C3alpha_product": "PAPH2_C3alpha_product",
+      "C3beta_product": "PAPH2_C3beta_product",
+      "C2_CN_product": "PAPH2_C2_CN_product",
+      "C3_CN_product": "PAPH2_C3_CN_product"
+    }
+  },
+  "species": {
+    "DAP2_parent": {
+      "smiles": "[H][C]1([H])[C]([H])([H])[N]2([H])[C]([H])([H])[C]([H])([H])[N]1([H])[C]([H])([H])[C]2([H])[H]",
+      "name": "H2DABCO2+",
+      "display_formula": "H₂dabco²⁺",
+      "display_smiles": "C1C[NH+]2CC[NH+]1CC2",
+      "label": "intact parent A (H$_2$DABCO$^{2+}$)",
+      "material": "DAP-2",
+      "role": "parent",
+      "formula": "C6H14N2",
+      "charge": 2
+    },
+    "DAP2_NH_product": {
+      "smiles": "[H][C]1([H])[N]2[C]([H])([H])[C]([H])([H])[N]([H])([C]1([H])[H])[C]([H])([H])[C]2([H])[H]",
+      "name": "HDABCO+",
+      "display_formula": "Hdabco⁺",
+      "display_smiles": "C1C[NH+]2CCN1CC2",
+      "label": "N-H−",
+      "material": "DAP-2",
+      "role": "product",
+      "formula": "C6H13N2",
+      "charge": 1,
+      "operation": "N-H−"
+    },
+    "DAP2_CH_product": {
+      "smiles": "[H][C]1[C]([H])([H])[N]2([H])[C]([H])([H])[C]([H])([H])[N]1([H])[C]([H])([H])[C]2([H])[H]",
+      "name": "CH-deprotonated HDABCO+",
+      "display_formula": "Hdabco⁺",
+      "display_smiles": "[CH-]1C[NH+]2CC[NH+]1CC2",
+      "material": "DAP-2",
+      "role": "product",
+      "formula": "C6H13N2",
+      "charge": 1,
+      "operation": "C-H transfer"
+    },
+    "DAP2_CN_product": {
+      "smiles": "[H][C]([H])[C]([H])([H])[N]1([H])[C]([H])([H])[C]([H])([H])[N]([H])[C]([H])([H])[C]1([H])[H]",
+      "name": "C-N-open H2DABCO2+",
+      "display_formula": "H₂dabco²⁺",
+      "display_smiles": "CC[NH+]1CC[NH+](CC)CC1",
+      "material": "DAP-2",
+      "role": "product",
+      "formula": "C6H14N2",
+      "charge": 2,
+      "operation": "C-N-open"
+    },
+    "PAP2_parent": {
+      "smiles": "[H][C]1([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]1([H])[H]",
+      "name": "H2pz2+",
+      "display_formula": "H₂pz²⁺",
+      "display_smiles": "C1C[NH2+]CC[NH2+]1",
+      "label": "intact parent A (H$_2$pz$^{2+}$)",
+      "material": "PAP-2",
+      "role": "parent",
+      "formula": "C4H12N2",
+      "charge": 2
+    },
+    "PAP2_NH_product": {
+      "smiles": "[H][N]1[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]1([H])[H]",
+      "name": "Hpz+",
+      "display_formula": "Hpz⁺",
+      "display_smiles": "C1C[NH2+]CCN1",
+      "label": "N-H−",
+      "material": "PAP-2",
+      "role": "product",
+      "formula": "C4H11N2",
+      "charge": 1,
+      "operation": "N-H−"
+    },
+    "PAP2_CH_product": {
+      "smiles": "[H][C]1[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]1([H])[H]",
+      "name": "CH-deprotonated Hpz+",
+      "display_formula": "Hpz⁺",
+      "display_smiles": "[CH-]1C[NH2+]CC[NH2+]1",
+      "material": "PAP-2",
+      "role": "product",
+      "formula": "C4H11N2",
+      "charge": 1,
+      "operation": "C-H transfer"
+    },
+    "PAP2_CN_product": {
+      "smiles": "[H][C]([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])[H]",
+      "name": "C-N-open H2pz2+",
+      "display_formula": "H₂pz²⁺",
+      "display_smiles": "CC[NH2+]CC[NH2+]",
+      "material": "PAP-2",
+      "role": "product",
+      "formula": "C4H12N2",
+      "charge": 2,
+      "operation": "C-N-open"
+    },
+    "PAPH2_parent": {
+      "smiles": "[H][C]1([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]1([H])[H]",
+      "name": "H2hpz2+",
+      "display_formula": "H₂hpz²⁺",
+      "display_smiles": "C1C[NH2+]CC[NH2+]C1",
+      "label": "intact parent A (H$_2$hpz$^{2+}$)",
+      "material": [
+        "PAP-H2"
+      ],
+      "role": "parent",
+      "formula": "C5H14N2",
+      "charge": 2
+    },
+    "PAPH2_NH_product": {
+      "smiles": "[H][N]1[C]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]1([H])[H]",
+      "name": "Hhpz+",
+      "display_formula": "Hhpz⁺",
+      "display_smiles": "C1CNCC[NH2+]C1",
+      "label": "N-H−",
+      "material": [
+        "PAP-H2"
+      ],
+      "role": "product",
+      "formula": "C5H13N2",
+      "charge": 1,
+      "operation": "N-H−"
+    },
+    "PAPH2_C2alpha_product": {
+      "smiles": "[H][C]1[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[C]([H])([H])[N]1([H])[H]",
+      "name": "hpz_C2alpha+",
+      "display_formula": "Hhpz⁺",
+      "display_smiles": "[CH-]1C[NH2+]CCC[NH2+]1",
+      "label": "C2-α-H−",
+      "material": [
+        "PAP-H2"
+      ],
+      "role": "product",
+      "formula": "C5H13N2",
+      "charge": 1,
+      "operation": "C2-α-H−"
+    },
+    "PAPH2_C3alpha_product": {
+      "smiles": "[H][C]1[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]1([H])[H]",
+      "name": "hpz_C3alpha+",
+      "display_formula": "Hhpz⁺",
+      "display_smiles": "[CH-]1CC[NH2+]CC[NH2+]1",
+      "label": "C3-α-H−",
+      "material": [
+        "PAP-H2"
+      ],
+      "role": "product",
+      "formula": "C5H13N2",
+      "charge": 1,
+      "operation": "C3-α-H−"
+    },
+    "PAPH2_C3beta_product": {
+      "smiles": "[H][C]1[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]1([H])[H]",
+      "name": "hpz_C3beta+",
+      "display_formula": "Hhpz⁺",
+      "display_smiles": "[CH-]1C[NH2+]CC[NH2+]C1",
+      "label": "C3-β-H−",
+      "material": [
+        "PAP-H2"
+      ],
+      "role": "product",
+      "formula": "C5H13N2",
+      "charge": 1,
+      "operation": "C3-β-H−"
+    },
+    "PAPH2_C2_CN_product": {
+      "smiles": "[H][C]([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])[H]",
+      "name": "C2-CN-open H2hpz2+",
+      "display_formula": "H₂hpz²⁺",
+      "display_smiles": "CC[NH2+]CCC[NH2+]",
+      "material": [
+        "PAP-H2"
+      ],
+      "role": "product",
+      "formula": "C5H14N2",
+      "charge": 2,
+      "operation": "C2-CN-open"
+    },
+    "PAPH2_C3_CN_product": {
+      "smiles": "[H][C]([H])[C]([H])([H])[C]([H])([H])[N]([H])([H])[C]([H])([H])[C]([H])([H])[N]([H])[H]",
+      "name": "C3-CN-open H2hpz2+",
+      "display_formula": "H₂hpz²⁺",
+      "display_smiles": "CCC[NH2+]CC[NH2+]",
+      "material": [
+        "PAP-H2"
+      ],
+      "role": "product",
+      "formula": "C5H14N2",
+      "charge": 2,
+      "operation": "C3-CN-open"
+    },
+    "ClO4_minus": {
+      "smiles": "[O][Cl]([O])([O])[O]",
+      "name": "ClO4-",
+      "display_formula": "ClO₄–",
+      "display_smiles": "[O-][Cl+3]([O-])([O-])[O-]",
+      "label": "ClO$_4^-$",
+      "role": "reactant",
+      "formula": "ClO4",
+      "charge": -1
+    },
+    "HClO4": {
+      "smiles": "[H][O][Cl]([O])([O])[O]",
+      "name": "HClO4",
+      "display_formula": "HClO₄",
+      "display_smiles": "[O-][Cl+3]([O-])([O-])O",
+      "label": "HClO$_4$",
+      "role": "product",
+      "formula": "HClO4",
+      "charge": 0
+    }
+  },
+  "channels": {
+    "NH_to_ClO4": {
+      "internal_id_prefix": "PT-NH-ClO4",
+      "canonical_channel_id": "HT-NH-ClO4",
+      "display_name": "N–H → ClO₄⁻",
+      "display_label": "N–H transfer to ClO₄–",
+      "description": "Proton transfer from an A-site N-H bond to a neighbouring perchlorate anion",
+      "materials": [
+        "DAP-2",
+        "PAP-2",
+        "PAP-H2"
+      ],
+      "reactant_species": [
+        "parent",
+        "ClO4_minus"
+      ],
+      "product_species": [
+        "NH_product",
+        "HClO4"
+      ],
+      "species_time_label": "N-H−"
+    },
+    "CH_to_ClO4": {
+      "internal_id_prefix": "PT-CH-ClO4",
+      "canonical_channel_id": "HT-CH-ClO4",
+      "display_name": "C–H → ClO₄⁻",
+      "display_label": "C–H transfer to ClO₄–",
+      "description": "Proton transfer from an equivalent A-site C-H bond to perchlorate",
+      "materials": [
+        "DAP-2",
+        "PAP-2"
+      ],
+      "reactant_species": [
+        "parent",
+        "ClO4_minus"
+      ],
+      "product_species": [
+        "CH_product",
+        "HClO4"
+      ],
+      "species_time_label": "C-H−"
+    },
+    "C2alpha_to_ClO4": {
+      "internal_id_prefix": "PT-C2-ClO4",
+      "canonical_channel_id": "HT-C2-ClO4",
+      "display_name": "C₂–α–H → ClO₄⁻",
+      "display_label": "C₂–α–H transfer to ClO₄–",
+      "description": "Proton transfer from a two-carbon-bridge alpha C-H to perchlorate",
+      "materials": [
+        "PAP-H2"
+      ],
+      "reactant_species": [
+        "parent",
+        "ClO4_minus"
+      ],
+      "product_species": [
+        "C2alpha_product",
+        "HClO4"
+      ],
+      "species_time_label": "C2-α-H−"
+    },
+    "C3alpha_to_ClO4": {
+      "internal_id_prefix": "PT-C3a-ClO4",
+      "canonical_channel_id": "HT-C3a-ClO4",
+      "display_name": "C₃–α–H → ClO₄⁻",
+      "display_label": "C₃–α–H transfer to ClO₄–",
+      "description": "Proton transfer from a three-carbon-bridge alpha C-H to perchlorate",
+      "materials": [
+        "PAP-H2"
+      ],
+      "reactant_species": [
+        "parent",
+        "ClO4_minus"
+      ],
+      "product_species": [
+        "C3alpha_product",
+        "HClO4"
+      ],
+      "species_time_label": "C3-α-H−"
+    },
+    "C3beta_to_ClO4": {
+      "internal_id_prefix": "PT-C3b-ClO4",
+      "canonical_channel_id": "HT-C3b-ClO4",
+      "display_name": "C₃–β–H → ClO₄⁻",
+      "display_label": "C₃–β–H transfer to ClO₄–",
+      "description": "Proton transfer from a three-carbon-bridge beta C-H to perchlorate",
+      "materials": [
+        "PAP-H2"
+      ],
+      "reactant_species": [
+        "parent",
+        "ClO4_minus"
+      ],
+      "product_species": [
+        "C3beta_product",
+        "HClO4"
+      ],
+      "species_time_label": "C3-β-H−"
+    },
+    "NH_homolysis": {
+      "internal_id_prefix": "DH-NH",
+      "display_name": "N-H homolysis",
+      "operation": "H-:N",
+      "pathway": "n_h",
+      "explicit_product": "[H]",
+      "species_time_label": "N-H−"
+    },
+    "CH_homolysis": {
+      "internal_id_prefix": "DH-CH",
+      "display_name": "C-H homolysis",
+      "operation": "H-:C",
+      "pathway": "c_h_equivalent",
+      "explicit_product": "[H]",
+      "species_time_label": "C-H−"
+    },
+    "C2alpha_homolysis": {
+      "internal_id_prefix": "DH-C2",
+      "display_name": "C2-α-H homolysis",
+      "operation": "H-:C_short_alpha",
+      "pathway": "c_h_short_alpha",
+      "explicit_product": "[H]",
+      "species_time_label": "C2-α-H−"
+    },
+    "C3alpha_homolysis": {
+      "internal_id_prefix": "DH-C3a",
+      "display_name": "C3-α-H homolysis",
+      "operation": "H-:C_long_alpha",
+      "pathway": "c_h_long_alpha",
+      "explicit_product": "[H]",
+      "species_time_label": "C3-α-H−"
+    },
+    "C3beta_homolysis": {
+      "internal_id_prefix": "DH-C3b",
+      "display_name": "C3-β-H homolysis",
+      "operation": "H-:C_long_beta",
+      "pathway": "c_h_long_beta",
+      "explicit_product": "[H]",
+      "species_time_label": "C3-β-H−"
+    },
+    "CN_open": {
+      "canonical_channel_id": "RO-CN",
+      "display_name": "C-N-open",
+      "display_label": "C–N opening",
+      "materials": [
+        "DAP-2",
+        "PAP-2"
+      ],
+      "reactant_species": [
+        "parent"
+      ],
+      "product_species": [
+        "CN_product"
+      ],
+      "operations": [
+        "break:C-N_bridge",
+        "break:C-N_equivalent"
+      ],
+      "reaction_class": "C-N ring opening"
+    },
+    "C2_CN_open": {
+      "canonical_channel_id": "RO-CN2",
+      "display_name": "C2-CN-open",
+      "display_label": "C₂–N opening",
+      "materials": [
+        "PAP-H2"
+      ],
+      "reactant_species": [
+        "parent"
+      ],
+      "product_species": [
+        "C2_CN_product"
+      ],
+      "operations": [
+        "break:C-N_short_arc"
+      ],
+      "reaction_class": "C-N ring opening"
+    },
+    "C3_CN_open": {
+      "canonical_channel_id": "RO-CN3",
+      "display_name": "C3-CN-open",
+      "display_label": "C₃–N opening",
+      "materials": [
+        "PAP-H2"
+      ],
+      "reactant_species": [
+        "parent"
+      ],
+      "product_species": [
+        "C3_CN_product"
+      ],
+      "operations": [
+        "break:C-N_long_arc"
+      ],
+      "reaction_class": "C-N ring opening"
+    }
+  },
+  "cross_references": {
+    "si_arrhenius": "figures/heating/ft_iter7/reacnet-si01-10fs/si_arrhenius/",
+    "main_panel_c": "figures/heating/ft_iter7/reacnet-si01-10fs/main/",
+    "si_reactions": "figures/heating/ft_iter7/reacnet-si01-10fs/si_reactions/",
+    "init_decomp_structures": "figures/init_decomp/"
+  },
+  "selection_policy": "docs/contracts/a-site-reaction-channel-policy.md",
+  "canonical_scope": {
+    "cn_ring_opening": {
+      "include": [
+        "break:C-N_bridge",
+        "break:C-N_equivalent",
+        "break:C-N_short_arc",
+        "break:C-N_long_arc"
+      ],
+      "require_exact_single_operation": true,
+      "display_labels": {
+        "break:C-N_bridge": "C-N-open",
+        "break:C-N_equivalent": "C-N-open",
+        "break:C-N_short_arc": "C2-CN-open",
+        "break:C-N_long_arc": "C3-CN-open"
+      }
+    },
+    "hydrogen_transfer": {
+      "proton_transfer": {
+        "acceptor": "chemically identified acceptor; for this registry ClO4-",
+        "require_protonated_acceptor_product": true,
+        "internal_id_prefix": "PT-",
+        "internal_id_display_forbidden": true
+      },
+      "h_radical": {
+        "require_explicit_product_smiles": "[H]",
+        "require_protonated_acceptor_product": false,
+        "display_suffix": "homolysis"
+      }
+    },
+    "excluded": [
+      "coupled_multi_operation",
+      "multiple_H_change",
+      "adduct",
+      "external_inventory_change",
+      "no_exact_parent_reactant"
+    ]
+  }
+}

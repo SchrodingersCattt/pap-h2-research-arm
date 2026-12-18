@@ -1,0 +1,51 @@
+{
+  "archive_members": {
+    "run1_ftir": "1-\u7ea2\u5916-3d.xls, series00010001",
+    "run1_thermal_ms": "1-2#-\u5f52\u4e00\u5316.xlsx, sheet 1-2#",
+    "run2_ftir": "2-\u7ea2\u5916-3d.xls, series00020001",
+    "run2_thermal": "2-1#.csv"
+  },
+  "ftir_axes": "First column is wavenumber in cm^-1. Other headers are workbook temperatures in \u00b0C.",
+  "ftir_signal": "Original percent-transmittance scale; zero-filled boundary row omitted.",
+  "limitations": "Run 2 CSV columns 5\u20137 have no supplied headers and retain positional labels.",
+  "outputs": {
+    "run1_ftir": {
+      "file": "run1_ftir.csv",
+      "rows": 7468,
+      "sha256": "0c614d6d0f106a4d646b99925506ba8fd683a00f468ce78fa83f2193a7e839fb"
+    },
+    "run1_thermal_ms": {
+      "file": "run1_thermal_ms.csv",
+      "rows": 2363,
+      "sha256": "75accd3fa43885ffa29490e9130e01afedf62da711c252b5f2c76d3610124f68"
+    },
+    "run2_ftir": {
+      "file": "run2_ftir.csv",
+      "rows": 7468,
+      "sha256": "898cd01c83579da06e6c15fa18c2c85869594ea32244a92ab81b66c1b09698b6"
+    },
+    "run2_thermal": {
+      "file": "run2_thermal.csv",
+      "rows": 2337,
+      "sha256": "ba9ef9ac6db2b7573bf3b58f14442df760d50395f0cec32bdacc3e3dfed911dc"
+    }
+  },
+  "run1_acquisition": {
+    "gas": "Ar",
+    "ramp_K_per_min": 10,
+    "thermal_analyzer": "NETZSCH STA 449 F3"
+  },
+  "schema": "pap-h2.evolved-gas-instrument-data/v1",
+  "source": [
+    {
+      "bytes": 14071380,
+      "path": "data/experimental/thermal_analysis/dsc_tg_ms_ftir/raw/3682-SY.zip",
+      "sha256": "c627e8a83a138b9bbe5c47b25c8da56f9cb6cdc552089a5422e029617a4ede62"
+    },
+    {
+      "bytes": 5338,
+      "path": "scripts/products/convert_paph2_evolved_gas.py",
+      "sha256": "bd7237c9155e566a7f06a585d4c1de55fbf30f81f56ad2b61e1292e9a7715045"
+    }
+  ]
+}

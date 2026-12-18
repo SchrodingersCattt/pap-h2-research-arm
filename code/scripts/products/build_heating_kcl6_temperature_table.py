@@ -42,12 +42,6 @@ def sha256(path: Path) -> str:
 
 def resolve(value: str | Path) -> Path:
     text = str(value)
-    for prefix in (
-        "/aisi-nas/researcher/personal/pap-h2",
-        "/aisi-vepfs/researcher/personal/pap-h2",
-    ):
-        if text.startswith(prefix):
-            return ROOT / text[len(prefix):].lstrip("/")
     path = Path(text)
     return path if path.is_absolute() else ROOT / path
 

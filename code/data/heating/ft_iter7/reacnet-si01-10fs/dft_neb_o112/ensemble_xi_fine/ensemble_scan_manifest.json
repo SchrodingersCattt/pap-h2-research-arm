@@ -1,0 +1,44 @@
+{
+  "schema": "pap-h2.constrained-scan-ensemble/v1",
+  "generated_utc": "2026-11-26T07:44:23.351805+00:00",
+  "models": {
+    "runtime/heating/ft_iter7/PAP-H2/T1666/seed-26083101/frozen_iter7_0.pt2": "fd5174073070b672b3fba733eccee4c03c64aa2d87508cf1ae8899e42809451d",
+    "runtime/heating/ft_iter7/PAP-H2/T1666/seed-26083101/frozen_iter7_1.pt2": "0fa64bb9497f9c8cda140259e30798abb98ccca353bc0289a92881e02cc2200b",
+    "runtime/heating/ft_iter7/PAP-H2/T1666/seed-26083101/frozen_iter7_2.pt2": "8b9ffb24087aaa96fd79c69acd0f56fbea0364580a8e67ea84ce0ade99318700",
+    "runtime/heating/ft_iter7/PAP-H2/T1666/seed-26083101/frozen_iter7_3.pt2": "ae653866221391acedbf6c3d8cc3930d00a13005cb4bde534d6137eaa12ed82b"
+  },
+  "scans": [
+    {
+      "scan": "_tmp/neb-reconstruct-20261122/nh_xi_scan_fine/nh-xi-o96-fine.scan.extxyz",
+      "sha256": "3e0ab8d960d7bd9b55e974c5442b47513584ddbd87cb3125fc93e614c7d21e42",
+      "n_frames": 10,
+      "csv": "data/heating/ft_iter7/reacnet-si01-10fs/dft_neb_o112/ensemble_xi_fine/nh-xi-o96-fine_ensemble_profile.csv",
+      "mean_relative_eV": [
+        0.0,
+        0.043033,
+        0.136239,
+        0.142068,
+        0.140299,
+        0.133962,
+        0.113734,
+        0.091451,
+        0.076901,
+        -0.015028
+      ],
+      "ensemble_spread_relative_eV": [
+        0.0,
+        0.043703,
+        0.081425,
+        0.117145,
+        0.140888,
+        0.157172,
+        0.184663,
+        0.190495,
+        0.189495,
+        0.224585
+      ],
+      "max_spread_eV": 0.224585,
+      "spread_at_highest_point_eV": 0.117145
+    }
+  ]
+}

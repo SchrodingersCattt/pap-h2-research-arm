@@ -32,7 +32,7 @@ for path in (SCRIPTS, PRODUCTS):
 from _lib.heating_colors import (  # noqa: E402
     POLYHEDRON_COLORS, REACTION_COLORS, polyhedron_palette,
 )
-import render_polyhedra_reaction_snapshots as source  # noqa: E402
+import snapshot_style as source  # noqa: E402
 
 
 SCHEMA = "pap-h2.snapshot-assets/v1"
@@ -380,10 +380,15 @@ def main() -> None:
                 compass_axis = figure.add_axes([x, axis_y, column_width, axis_height], frameon=False)
                 compass_axis.set_axis_off()
                 camera = SimpleNamespace(**records[role]["camera"])
-                transform = source.CameraTransform(camera, source.PANE_WIDTH_PX, source.PANE_HEIGHT_PX)
+                # Orthographic camera basis for the archived views.
+                forward = np.subtract(camera.target, camera.position)
+                forward /= np.linalg.norm(forward)
+                right = np.cross(forward, camera.up)
+                right /= np.linalg.norm(right)
+                up = np.cross(right, forward)
                 unit_axes = np.eye(3)
                 projected_axes = np.column_stack(
-                    (unit_axes @ transform.right, unit_axes @ transform.up)
+                    (unit_axes @ right, unit_axes @ up)
                 )
                 source.draw_projected_compass(
                     compass_axis,

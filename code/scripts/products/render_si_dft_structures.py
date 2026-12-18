@@ -37,7 +37,7 @@ from ase.io import write as ase_write
 from PIL import Image
 
 CELL = np.array([9.7513254, 14.9251924, 21.2135428])
-MATVIS = "/root/miniconda3/bin/mat-vis"
+MATVIS = "mat-vis"
 CANVAS = (1500, 1150)
 
 # tag, scan (relative to work root), frame indices, labels, foreground atom indices
@@ -179,9 +179,9 @@ def composite(background: pathlib.Path, foreground: pathlib.Path, out: pathlib.P
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--work-root", type=pathlib.Path,
-                        default=pathlib.Path("_tmp/neb-reconstruct-20261122"))
+                        default=pathlib.Path("data/scans"))
     parser.add_argument("--output-dir", type=pathlib.Path,
-                        default=pathlib.Path("_tmp/neb-reconstruct-20261122/review/structure_panels"))
+                        default=pathlib.Path("data/scans/review/structure_panels"))
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 

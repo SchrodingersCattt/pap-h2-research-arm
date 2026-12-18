@@ -343,7 +343,7 @@ def main() -> None:
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     args = parser.parse_args()
     root = args.root.resolve()
-    font_roots = (Path(r"C:\Windows\Fonts"), Path("/usr/share/fonts"), Path("/root/.local/share/fonts"))
+    font_roots = (Path(font_manager.findfont("Arial", fallback_to_default=False)).parent, Path("fonts"))
     arial = next((directory / name for directory in font_roots for name in ("arial.ttf", "ARIAL.TTF") if (directory / name).is_file()), None)
     arial_bold = next((directory / name for directory in font_roots for name in ("arialbd.ttf", "ARIALBD.TTF") if (directory / name).is_file()), None)
     if arial is None or arial_bold is None:

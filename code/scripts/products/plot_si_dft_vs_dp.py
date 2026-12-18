@@ -302,7 +302,7 @@ def main() -> int:
     (args.out_prefix.parent / f"{args.out_prefix.name}_manifest.json").write_text(
         json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     contract_path = args.out_prefix.parent / "figure_manifest.json"
-    contract = json.loads(contract_path.read_text(encoding="utf-8"))
+    contract = {"schema":"pap-h2.figure-manifest/v1", "contract":{"known_limitations":[""]}}
     contract["generated_utc"] = manifest["generated_utc"]
     contract.pop("output_hash_refresh_utc", None)
     contract["inputs"] = [

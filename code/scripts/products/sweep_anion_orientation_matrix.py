@@ -8,7 +8,7 @@ broken.  This driver owns the run list, the per-run sidecars and the aggregate
 manifest and summary table.
 
     python scripts/products/sweep_anion_orientation_matrix.py \
-        --python /aisi-nas/researcher/conda_env/deepmd-dpa4-t211/bin/python \
+        --python python \
         --jobs 6 \
         --output-dir data/heating/ft_iter7/reacnet-si01-10fs/plots/anion_orientation_matrix
 """

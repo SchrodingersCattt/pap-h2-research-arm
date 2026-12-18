@@ -14,3 +14,9 @@ __pycache__/
 *.pem
 .env
 .env.*
+/code/figures/
+/code/data/experimental/thermal_analysis/dsc_tg_ms_ftir/plots/run1_ftir.csv
+/code/data/experimental_zwj/thermal_analysis/dta_curves.csv
+/code/data/heating/ft_iter7/reacnet-si01-10fs/plots/product_species_evolution.csv
+/code/data/heating/ft_iter7/reacnet-si01-10fs/plots/species_time.csv
+/code/data/heating/ft_iter7/reacnet-si01-10fs/plots/species_time_main_evo_1666K.csv

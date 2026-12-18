@@ -1,0 +1,1024 @@
+{
+  "schema": "pap-h2.source-residence-palette-optimization/v2",
+  "source": {
+    "path": "scripts/_lib/heating_colors.py",
+    "sha256": "292bd69f7bf84463ceadda22e327542050057cd9fea26e2440abd63905a84ec6"
+  },
+  "reaction_anchors": {
+    "HT-NH-ClO4": "#4DA2D2",
+    "HT-CH-ClO4": "#008E68",
+    "HT-C2-ClO4": "#008E68",
+    "HT-C3a-ClO4": "#729319",
+    "HT-C3b-ClO4": "#0D694C",
+    "RO-CN": "#BF5400",
+    "RO-CN2": "#CF8F00",
+    "RO-CN3": "#B76D96"
+  },
+  "role_colors": {
+    "parent": "#4B5563",
+    "N-H": "#4DA2D2",
+    "C-H": "#008E68",
+    "C-N": "#BF5400",
+    "C-C": "#8C564B",
+    "multiple-H": "#667A45",
+    "H+skeleton": "#7A7A7A",
+    "fragmentation": "#A45E3B",
+    "adduct": "#C39A4A",
+    "residual": "#BDBDBD",
+    "interaction": "#151515"
+  },
+  "display_selection": {
+    "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/source_residence_selection_manifest.json",
+    "sha256": "a0b73ea2f7d5a4f22a90efb0d42571f75d4f8ff59171d3331a39a38880450c66",
+    "original_sha256": "da39510e8afb9138c46c5cab317a76bd1ff41ecfa9dd3647275ea14138f0dffa"
+  },
+  "palette": {
+    "perchlorate": [
+      "chlorine",
+      "#A7B95A"
+    ],
+    "perchloric acid": [
+      "chlorine",
+      "#535E1E"
+    ],
+    "chlorate": [
+      "chlorine",
+      "#7C9BF2"
+    ],
+    "chlorine trioxide": [
+      "chlorine",
+      "#7C9BF2"
+    ],
+    "chloric acid": [
+      "chlorine",
+      "#132454"
+    ],
+    "chlorine dioxide": [
+      "chlorine",
+      "#9875EA"
+    ],
+    "HClO2 connectivity state": [
+      "chlorine",
+      "#3D1B87"
+    ],
+    "chlorine monoxide": [
+      "chlorine",
+      "#F273C8"
+    ],
+    "hypochlorous acid": [
+      "chlorine",
+      "#94206F"
+    ],
+    "chloride": [
+      "chlorine",
+      "#5A1315"
+    ],
+    "hydrogen chloride": [
+      "chlorine",
+      "#DA575B"
+    ],
+    "chlorine atom": [
+      "chlorine",
+      "#5A1315"
+    ],
+    "1,4-diazepane-1,4-diium": [
+      "organic",
+      "#244778"
+    ],
+    "1,4-diazoniabicyclo[2.2.2]octane": [
+      "organic",
+      "#417DB0"
+    ],
+    "piperazine-1,4-diium": [
+      "organic",
+      "#73A4CA"
+    ],
+    "1,4-diazepane-1,4-diium-2-yl": [
+      "organic",
+      "#343E96"
+    ],
+    "1,4-diazoniabicyclo[2.2.2]octan-2-yl": [
+      "organic",
+      "#6369B5"
+    ],
+    "piperazine-1,4-diium-2-yl": [
+      "organic",
+      "#9699CD"
+    ],
+    "2-(piperazin-1-ium-1-yl)ethanide": [
+      "organic",
+      "#386773"
+    ],
+    "4-azaniumylbutan-1-ide": [
+      "organic",
+      "#7698A6"
+    ],
+    "piperazin-1-ium-5-ide": [
+      "organic",
+      "#CCA36A"
+    ],
+    "1,2,3,6-tetrahydropyrazin-4-ium": [
+      "organic",
+      "#5C9D87"
+    ],
+    "oxidane": [
+      "water",
+      "#006C5D"
+    ],
+    "oxidanyl": [
+      "water",
+      "#1ED1E5"
+    ],
+    "oxidanium": [
+      "water",
+      "#006C5D"
+    ],
+    "carbon dioxide": [
+      "carbon",
+      "#EEB42E"
+    ],
+    "carbon monoxide": [
+      "carbon",
+      "#AF54A0"
+    ],
+    "carbonic acid": [
+      "carbon",
+      "#3B3BCA"
+    ],
+    "isocyanic acid / isocyanate": [
+      "carbon",
+      "#0DCC73"
+    ],
+    "carbamic acid": [
+      "carbon",
+      "#AFA40F"
+    ],
+    "carbamate": [
+      "carbon",
+      "#AFA40F"
+    ],
+    "carbonate": [
+      "carbon",
+      "#3B3BCA"
+    ],
+    "chlorocarbonate": [
+      "carbon",
+      "#363AC2"
+    ],
+    "molecular nitrogen": [
+      "nitrogen",
+      "#763096"
+    ],
+    "nitrogen monoxide": [
+      "nitrogen",
+      "#826FCA"
+    ],
+    "nitrogen dioxide": [
+      "nitrogen",
+      "#826FCA"
+    ],
+    "dinitrogen monoxide": [
+      "nitrogen",
+      "#826FCA"
+    ],
+    "nitrate": [
+      "nitrogen",
+      "#15235E"
+    ],
+    "nitric acid": [
+      "nitrogen",
+      "#4160E1"
+    ],
+    "nitrous acid": [
+      "nitrogen",
+      "#BC3639"
+    ],
+    "hydroxylamine": [
+      "nitrogen",
+      "#889E1A"
+    ],
+    "azane": [
+      "nitrogen",
+      "#72D419"
+    ],
+    "CN connectivity state": [
+      "carbon",
+      "#6CBEC9"
+    ],
+    "HCN connectivity state": [
+      "carbon",
+      "#6CBEC9"
+    ],
+    "below-threshold products": [
+      "residual",
+      "#C0C0C0"
+    ]
+  },
+  "report": {
+    "seed": 20260925,
+    "iterations": 24000,
+    "accepted": 88,
+    "priority_constraints_passed": true,
+    "salience_constraints_passed": true,
+    "user_color_swaps": [
+      [
+        "carbon dioxide",
+        "molecular nitrogen"
+      ],
+      [
+        "perchlorate",
+        "perchloric acid"
+      ],
+      [
+        "chlorine trioxide",
+        "chloric acid"
+      ],
+      [
+        "chlorine dioxide",
+        "HClO2 connectivity state"
+      ],
+      [
+        "chlorine monoxide",
+        "hypochlorous acid"
+      ]
+    ],
+    "postprocessing": "exact user color permutation, uniform chlorine HSL L increase, water/hydronium teal adjustment, then NH2CO2-family lemon yellow; all other swatches unchanged",
+    "carbamate_color_adjustment": {
+      "members": [
+        "carbamic acid",
+        "carbamate"
+      ],
+      "before": "#C58418",
+      "after": "#AFA40F",
+      "co2_normal_distance": 8.892757807577437
+    },
+    "water_color_adjustment": {
+      "members": [
+        "oxidane",
+        "oxidanium"
+      ],
+      "before": "#173B3F",
+      "after": "#006C5D",
+      "reference_species": "chloric acid",
+      "minimum_normal": 17,
+      "minimum_cvd": 15,
+      "distances": {
+        "normal": 17.416290584224555,
+        "deutan": 15.51954347760644,
+        "protan": 17.54719354301563,
+        "tritan": 15.600892345608145
+      },
+      "passed": true
+    },
+    "uniform_lightness_shift": {
+      "space": "HSL",
+      "delta_L": 0.04,
+      "clipping": false,
+      "preserved": [
+        "hue",
+        "saturation",
+        "pairwise L differences"
+      ],
+      "colors_before": {
+        "perchlorate": "#9FB34C",
+        "perchloric acid": "#454F19",
+        "chlorine trioxide": "#698DF0",
+        "chloric acid": "#0F1D43",
+        "chlorine dioxide": "#8B63E7",
+        "HClO2 connectivity state": "#351876",
+        "chlorine monoxide": "#F060C1",
+        "hypochlorous acid": "#831C62"
+      },
+      "colors_after": {
+        "perchlorate": "#A7B95A",
+        "perchloric acid": "#535E1E",
+        "chlorine trioxide": "#7C9BF2",
+        "chloric acid": "#132454",
+        "chlorine dioxide": "#9875EA",
+        "HClO2 connectivity state": "#3D1B87",
+        "chlorine monoxide": "#F273C8",
+        "hypochlorous acid": "#94206F"
+      },
+      "precision": "8-bit RGB rounding only"
+    },
+    "before_uniform_lightness_shift": {
+      "metric": "100 * Euclidean OKLab distance; severity-100 CVD simulated after 0.80 alpha on white",
+      "ribbon_alpha": 0.8,
+      "swatch_count": 25,
+      "limitations": "No guarantee of unique identification for every pair, especially under severe CVD; labels remain necessary.",
+      "normal": {
+        "minimum": 6.86,
+        "hardest_pairs": [
+          [
+            "chlorine trioxide",
+            "role:N-H",
+            6.86
+          ],
+          [
+            "hypochlorous acid",
+            "molecular nitrogen",
+            6.91
+          ],
+          [
+            "chloric acid",
+            "oxidane",
+            7.91
+          ],
+          [
+            "perchloric acid",
+            "role:parent",
+            8.57
+          ],
+          [
+            "chlorine trioxide",
+            "chlorine dioxide",
+            8.72
+          ]
+        ]
+      },
+      "deutan": {
+        "minimum": 2.63,
+        "hardest_pairs": [
+          [
+            "carbon dioxide",
+            "azane",
+            2.63
+          ],
+          [
+            "chlorine monoxide",
+            "recovered parent",
+            3.29
+          ],
+          [
+            "hypochlorous acid",
+            "role:parent",
+            3.57
+          ],
+          [
+            "chlorine monoxide",
+            "role:N-H",
+            4.12
+          ],
+          [
+            "perchlorate",
+            "isocyanic acid / isocyanate",
+            4.32
+          ]
+        ]
+      },
+      "protan": {
+        "minimum": 3.91,
+        "hardest_pairs": [
+          [
+            "carbon dioxide",
+            "azane",
+            3.91
+          ],
+          [
+            "oxidanyl",
+            "below-threshold products",
+            4.05
+          ],
+          [
+            "perchlorate",
+            "carbon dioxide",
+            4.17
+          ],
+          [
+            "perchlorate",
+            "isocyanic acid / isocyanate",
+            4.42
+          ],
+          [
+            "hydrogen chloride",
+            "role:C-C",
+            4.53
+          ]
+        ]
+      },
+      "tritan": {
+        "minimum": 3.51,
+        "hardest_pairs": [
+          [
+            "chlorine trioxide",
+            "role:N-H",
+            3.51
+          ],
+          [
+            "perchloric acid",
+            "role:parent",
+            3.66
+          ],
+          [
+            "carbamic acid",
+            "recovered parent",
+            4.69
+          ],
+          [
+            "hydrogen chloride",
+            "role:C-N",
+            4.7
+          ],
+          [
+            "oxidanyl",
+            "isocyanic acid / isocyanate",
+            4.81
+          ]
+        ]
+      },
+      "reported_conflicts": [
+        {
+          "left": "hydrogen chloride",
+          "right": "HClO2 connectivity state",
+          "minimum_normal": 18,
+          "distances": {
+            "normal": 28.96,
+            "deutan": 30.18,
+            "protan": 22.87,
+            "tritan": 30.13
+          }
+        },
+        {
+          "left": "carbon dioxide",
+          "right": "molecular nitrogen",
+          "minimum_normal": 32,
+          "distances": {
+            "normal": 37.06,
+            "deutan": 36.99,
+            "protan": 36.79,
+            "tritan": 28.41
+          }
+        },
+        {
+          "left": "oxidane",
+          "right": "oxidanyl",
+          "minimum_normal": 20,
+          "distances": {
+            "normal": 35.52,
+            "deutan": 34.21,
+            "protan": 37.63,
+            "tritan": 36.7
+          }
+        },
+        {
+          "left": "oxidane",
+          "right": "chloric acid",
+          "minimum_normal": 17,
+          "distances": {
+            "normal": 7.91,
+            "deutan": 7.52,
+            "protan": 7.95,
+            "tritan": 6.5
+          }
+        }
+      ],
+      "thin_species_visibility": [
+        {
+          "name": "chlorine dioxide",
+          "lightness": 68.1684847916191,
+          "chroma": 15.357063414350426,
+          "white_contrast": 3.020246232349065,
+          "passed": true
+        },
+        {
+          "name": "azane",
+          "lightness": 81.65346838566857,
+          "chroma": 19.603544072739748,
+          "white_contrast": 1.6739644261592175,
+          "passed": true
+        },
+        {
+          "name": "carbamic acid",
+          "lightness": 72.77139748817339,
+          "chroma": 11.991765064831169,
+          "white_contrast": 2.446379554672127,
+          "passed": true
+        },
+        {
+          "name": "chlorine trioxide",
+          "lightness": 72.84972319553626,
+          "chroma": 12.004033904221075,
+          "white_contrast": 2.436118665867716,
+          "passed": true
+        },
+        {
+          "name": "chlorine monoxide",
+          "lightness": 75.13762825909916,
+          "chroma": 16.69886036211569,
+          "white_contrast": 2.393542830442341,
+          "passed": true
+        },
+        {
+          "name": "isocyanic acid / isocyanate",
+          "lightness": 78.06458523809438,
+          "chroma": 16.297625300392692,
+          "white_contrast": 1.8689111429578609,
+          "passed": true
+        },
+        {
+          "name": "carbon dioxide",
+          "lightness": 83.83144018688866,
+          "chroma": 13.457153148045167,
+          "white_contrast": 1.6534722395667787,
+          "passed": true
+        },
+        {
+          "name": "oxidanyl",
+          "lightness": 81.98815684574352,
+          "chroma": 12.109739736236634,
+          "white_contrast": 1.6747887447681693,
+          "passed": true
+        },
+        {
+          "name": "perchlorate",
+          "lightness": 78.37102536768154,
+          "chroma": 10.850002138302225,
+          "white_contrast": 1.9327507068332743,
+          "passed": true
+        }
+      ],
+      "brightness_scope": "user-assigned bright swatches; explicit swaps supersede earlier rarity-based recommendations",
+      "minimum_scope": "all represented pairs except fixed role-to-role pairs"
+    },
+    "baseline": "previous selected-palette colors rescored on the restored chlorine-family inventory",
+    "objective": 3317.05,
+    "before": {
+      "metric": "100 * Euclidean OKLab distance; severity-100 CVD simulated after 0.80 alpha on white",
+      "ribbon_alpha": 0.8,
+      "swatch_count": 25,
+      "limitations": "No guarantee of unique identification for every pair, especially under severe CVD; labels remain necessary.",
+      "normal": {
+        "minimum": 2.64,
+        "hardest_pairs": [
+          [
+            "chloric acid",
+            "oxidanyl",
+            2.64
+          ],
+          [
+            "perchloric acid",
+            "molecular nitrogen",
+            3.61
+          ],
+          [
+            "chlorine monoxide",
+            "chlorine atom",
+            6.27
+          ],
+          [
+            "hypochlorous acid",
+            "hydrogen chloride",
+            6.84
+          ],
+          [
+            "HClO2 connectivity state",
+            "below-threshold products",
+            8.04
+          ]
+        ]
+      },
+      "deutan": {
+        "minimum": 1.32,
+        "hardest_pairs": [
+          [
+            "chloric acid",
+            "oxidanyl",
+            1.32
+          ],
+          [
+            "hypochlorous acid",
+            "recovered parent",
+            2.09
+          ],
+          [
+            "perchloric acid",
+            "molecular nitrogen",
+            2.43
+          ],
+          [
+            "chlorine monoxide",
+            "role:parent",
+            2.84
+          ],
+          [
+            "perchlorate",
+            "role:C-N",
+            3.28
+          ]
+        ]
+      },
+      "protan": {
+        "minimum": 1.9,
+        "hardest_pairs": [
+          [
+            "chloric acid",
+            "oxidanyl",
+            1.9
+          ],
+          [
+            "perchloric acid",
+            "molecular nitrogen",
+            3.1
+          ],
+          [
+            "chlorine atom",
+            "oxidane",
+            3.28
+          ],
+          [
+            "isocyanic acid / isocyanate",
+            "below-threshold products",
+            3.39
+          ],
+          [
+            "chlorine trioxide",
+            "hypochlorous acid",
+            3.66
+          ]
+        ]
+      },
+      "tritan": {
+        "minimum": 2.01,
+        "hardest_pairs": [
+          [
+            "chloric acid",
+            "oxidanyl",
+            2.01
+          ],
+          [
+            "HClO2 connectivity state",
+            "below-threshold products",
+            2.95
+          ],
+          [
+            "hypochlorous acid",
+            "hydrogen chloride",
+            3.47
+          ],
+          [
+            "chlorine monoxide",
+            "chlorine atom",
+            3.72
+          ],
+          [
+            "perchloric acid",
+            "molecular nitrogen",
+            4.18
+          ]
+        ]
+      },
+      "reported_conflicts": [
+        {
+          "left": "hydrogen chloride",
+          "right": "HClO2 connectivity state",
+          "minimum_normal": 18,
+          "distances": {
+            "normal": 17.71,
+            "deutan": 15.1,
+            "protan": 19.23,
+            "tritan": 19.47
+          }
+        },
+        {
+          "left": "carbon dioxide",
+          "right": "molecular nitrogen",
+          "minimum_normal": 32,
+          "distances": {
+            "normal": 54.22,
+            "deutan": 53.88,
+            "protan": 54.87,
+            "tritan": 50.17
+          }
+        },
+        {
+          "left": "oxidane",
+          "right": "oxidanyl",
+          "minimum_normal": 20,
+          "distances": {
+            "normal": 43.38,
+            "deutan": 42.87,
+            "protan": 44.96,
+            "tritan": 43.42
+          }
+        },
+        {
+          "left": "oxidane",
+          "right": "chloric acid",
+          "minimum_normal": 17,
+          "distances": {
+            "normal": 42.77,
+            "deutan": 42.41,
+            "protan": 43.98,
+            "tritan": 42.71
+          }
+        }
+      ],
+      "thin_species_visibility": [
+        {
+          "name": "HClO2 connectivity state",
+          "lightness": 82.68326061249672,
+          "chroma": 7.78286014167546,
+          "white_contrast": 1.7472259102454175,
+          "passed": false
+        },
+        {
+          "name": "azane",
+          "lightness": 81.03719711389971,
+          "chroma": 16.135841598560102,
+          "white_contrast": 1.7248097888543574,
+          "passed": true
+        },
+        {
+          "name": "carbamic acid",
+          "lightness": 76.12216061373374,
+          "chroma": 7.193093933653769,
+          "white_contrast": 2.1153962572864726,
+          "passed": false
+        },
+        {
+          "name": "chloric acid",
+          "lightness": 89.6899290545454,
+          "chroma": 7.747432698404216,
+          "white_contrast": 1.3258485719639315,
+          "passed": false
+        },
+        {
+          "name": "hypochlorous acid",
+          "lightness": 73.34282504558186,
+          "chroma": 15.273260914712495,
+          "white_contrast": 2.540645283623741,
+          "passed": true
+        },
+        {
+          "name": "isocyanic acid / isocyanate",
+          "lightness": 79.82314349637697,
+          "chroma": 11.19982620429816,
+          "white_contrast": 1.791632863187559,
+          "passed": true
+        },
+        {
+          "name": "molecular nitrogen",
+          "lightness": 91.70573416679159,
+          "chroma": 15.194464884463496,
+          "white_contrast": 1.2623120339819074,
+          "passed": false
+        },
+        {
+          "name": "oxidanyl",
+          "lightness": 90.1454843459734,
+          "chroma": 9.468737074516854,
+          "white_contrast": 1.2950386994692347,
+          "passed": false
+        },
+        {
+          "name": "perchloric acid",
+          "lightness": 93.07009513450076,
+          "chroma": 14.281167212629574,
+          "white_contrast": 1.1971361257626587,
+          "passed": false
+        }
+      ],
+      "brightness_scope": "user-assigned bright swatches; explicit swaps supersede earlier rarity-based recommendations",
+      "minimum_scope": "all represented pairs except fixed role-to-role pairs"
+    },
+    "after": {
+      "metric": "100 * Euclidean OKLab distance; severity-100 CVD simulated after 0.80 alpha on white",
+      "ribbon_alpha": 0.8,
+      "swatch_count": 25,
+      "limitations": "No guarantee of unique identification for every pair, especially under severe CVD; labels remain necessary.",
+      "normal": {
+        "minimum": 5.93,
+        "hardest_pairs": [
+          [
+            "perchlorate",
+            "carbamic acid",
+            5.93
+          ],
+          [
+            "chlorine trioxide",
+            "role:N-H",
+            6.24
+          ],
+          [
+            "hypochlorous acid",
+            "molecular nitrogen",
+            6.55
+          ],
+          [
+            "chlorine trioxide",
+            "chlorine dioxide",
+            7.87
+          ],
+          [
+            "oxidane",
+            "role:C-H",
+            8.02
+          ]
+        ]
+      },
+      "deutan": {
+        "minimum": 1.34,
+        "hardest_pairs": [
+          [
+            "oxidane",
+            "role:parent",
+            1.34
+          ],
+          [
+            "hypochlorous acid",
+            "role:parent",
+            1.6
+          ],
+          [
+            "carbon dioxide",
+            "azane",
+            2.63
+          ],
+          [
+            "hypochlorous acid",
+            "oxidane",
+            2.89
+          ],
+          [
+            "chlorine trioxide",
+            "role:N-H",
+            3.51
+          ]
+        ]
+      },
+      "protan": {
+        "minimum": 2.24,
+        "hardest_pairs": [
+          [
+            "oxidane",
+            "role:C-C",
+            2.24
+          ],
+          [
+            "perchlorate",
+            "isocyanic acid / isocyanate",
+            2.64
+          ],
+          [
+            "hydrogen chloride",
+            "oxidane",
+            3.25
+          ],
+          [
+            "chlorine trioxide",
+            "role:N-H",
+            3.91
+          ],
+          [
+            "carbon dioxide",
+            "azane",
+            3.91
+          ]
+        ]
+      },
+      "tritan": {
+        "minimum": 2.54,
+        "hardest_pairs": [
+          [
+            "perchloric acid",
+            "role:parent",
+            2.54
+          ],
+          [
+            "carbamic acid",
+            "recovered parent",
+            3.98
+          ],
+          [
+            "perchlorate",
+            "below-threshold products",
+            4.67
+          ],
+          [
+            "hydrogen chloride",
+            "role:C-N",
+            4.7
+          ],
+          [
+            "chlorine trioxide",
+            "role:N-H",
+            4.8
+          ]
+        ]
+      },
+      "reported_conflicts": [
+        {
+          "left": "hydrogen chloride",
+          "right": "HClO2 connectivity state",
+          "minimum_normal": 18,
+          "distances": {
+            "normal": 28.03,
+            "deutan": 29.51,
+            "protan": 22.4,
+            "tritan": 28.71
+          }
+        },
+        {
+          "left": "carbon dioxide",
+          "right": "molecular nitrogen",
+          "minimum_normal": 32,
+          "distances": {
+            "normal": 37.06,
+            "deutan": 36.99,
+            "protan": 36.79,
+            "tritan": 28.41
+          }
+        },
+        {
+          "left": "oxidane",
+          "right": "oxidanyl",
+          "minimum_normal": 20,
+          "distances": {
+            "normal": 24.98,
+            "deutan": 24.44,
+            "protan": 26.2,
+            "tritan": 25.48
+          }
+        },
+        {
+          "left": "oxidane",
+          "right": "chloric acid",
+          "minimum_normal": 17,
+          "distances": {
+            "normal": 17.42,
+            "deutan": 15.52,
+            "protan": 17.55,
+            "tritan": 15.6
+          }
+        }
+      ],
+      "thin_species_visibility": [
+        {
+          "name": "chlorine dioxide",
+          "lightness": 71.76567240439933,
+          "chroma": 13.555050215319298,
+          "white_contrast": 2.6150448142306923,
+          "passed": true
+        },
+        {
+          "name": "azane",
+          "lightness": 81.65346838566857,
+          "chroma": 19.603544072739748,
+          "white_contrast": 1.6739644261592175,
+          "passed": true
+        },
+        {
+          "name": "carbamic acid",
+          "lightness": 76.23682946598213,
+          "chroma": 13.772047150667934,
+          "white_contrast": 2.101129345800097,
+          "passed": true
+        },
+        {
+          "name": "chlorine trioxide",
+          "lightness": 76.18755057319095,
+          "chroma": 10.42264640754635,
+          "white_contrast": 2.154680144914941,
+          "passed": true
+        },
+        {
+          "name": "chlorine monoxide",
+          "lightness": 77.76883875499158,
+          "chroma": 14.717045489727576,
+          "white_contrast": 2.156558838770811,
+          "passed": true
+        },
+        {
+          "name": "isocyanic acid / isocyanate",
+          "lightness": 78.06458523809438,
+          "chroma": 16.297625300392692,
+          "white_contrast": 1.8689111429578609,
+          "passed": true
+        },
+        {
+          "name": "carbon dioxide",
+          "lightness": 83.83144018688866,
+          "chroma": 13.457153148045167,
+          "white_contrast": 1.6534722395667787,
+          "passed": true
+        },
+        {
+          "name": "oxidanyl",
+          "lightness": 81.98815684574352,
+          "chroma": 12.109739736236634,
+          "white_contrast": 1.6747887447681693,
+          "passed": true
+        },
+        {
+          "name": "perchlorate",
+          "lightness": 80.09774650617061,
+          "chroma": 10.061414924813763,
+          "white_contrast": 1.8247694770094234,
+          "passed": true
+        }
+      ],
+      "brightness_scope": "user-assigned bright swatches; explicit swaps supersede earlier rarity-based recommendations",
+      "minimum_scope": "all represented pairs except fixed role-to-role pairs"
+    }
+  }
+}

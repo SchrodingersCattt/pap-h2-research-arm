@@ -1,0 +1,108 @@
+{
+ "target_px_per_A": 60,
+ "window_A": 10.5,
+ "fade_band": 0.1,
+ "out": "/workspace/paph2_jpcl/fig2/v2/fig2_r13.png",
+ "panels": [
+  {
+   "letter": "a",
+   "key": "NH",
+   "title": "N\u2212H $\\rightarrow$ $\\mathrm{ClO_4^{-}}$",
+   "frames": [
+    [
+     "fr_r9/NH_39.png",
+     0.39
+    ],
+    [
+     "fr_r9/NH_40.png",
+     0.4
+    ],
+    [
+     "fr_r9/NH_44.png",
+     0.44
+    ]
+   ],
+   "px_per_A": 61.411764705882376
+  },
+  {
+   "letter": "b",
+   "key": "C2a",
+   "title": "C2-$\\alpha$ C\u2212H $\\rightarrow$ $\\mathrm{ClO_4^{-}}$",
+   "frames": [
+    [
+     "fr_r9/C2a_78.png",
+     8.31
+    ],
+    [
+     "fr_r9/C2a_79.png",
+     8.32
+    ],
+    [
+     "fr_r9/C2a_85.png",
+     8.38
+    ]
+   ],
+   "px_per_A": 47.020209432255
+  },
+  {
+   "letter": "c",
+   "key": "C3a",
+   "title": "C3-$\\alpha$ C\u2212H $\\rightarrow$ $\\mathrm{ClO_4^{-}}$",
+   "frames": [
+    [
+     "fr_r9/C3a_80.png",
+     9.62
+    ],
+    [
+     "fr_r9/C3a_81.png",
+     9.63
+    ],
+    [
+     "fr_r9/C3a_87.png",
+     9.69
+    ]
+   ],
+   "px_per_A": 57.03590232646542
+  },
+  {
+   "letter": "d",
+   "key": "CN2",
+   "title": "C2\u2212N opening",
+   "frames": [
+    [
+     "fr_r9/CN2_38.png",
+     0.38
+    ],
+    [
+     "fr_r9/CN2_39.png",
+     0.39
+    ],
+    [
+     "fr_r9/CN2_65.png",
+     0.73
+    ]
+   ],
+   "px_per_A": 61.411764705882376
+  },
+  {
+   "letter": "e",
+   "key": "CN3",
+   "title": "C3\u2212N opening",
+   "frames": [
+    [
+     "fr_r9/CN3_40.png",
+     0.41
+    ],
+    [
+     "fr_r9/CN3_41.png",
+     0.42
+    ],
+    [
+     "fr_r9/CN3_66.png",
+     0.73
+    ]
+   ],
+   "px_per_A": 61.411764705882376
+  }
+ ]
+}

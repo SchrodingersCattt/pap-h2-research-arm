@@ -1,0 +1,75 @@
+{
+  "schema": "pap-h2.revision-controls-analysis/v1",
+  "generated_utc": "2026-11-21T07:04:41.330597+00:00",
+  "inputs": {
+    "threshold": {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/cshm_threshold_sweep.csv",
+      "bytes": 38982,
+      "sha256": "74a6a463e37136b5d03e7c83d13e1b3a75bce5f166be52741189be28a9733201"
+    },
+    "arrhenius": {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/persistent_channel_arrhenius.csv",
+      "bytes": 33502,
+      "sha256": "a59284519cca8df52021722462754fa1fdf407f9a0274c7f413919879503bcfa"
+    },
+    "fit_range": {
+      "path": "data/heating/ft_iter7/reacnet-si01-10fs/plots/channel_fit_range_sensitivity.csv",
+      "bytes": 1936,
+      "sha256": "f06f1c01771ad2b4592f07111da942eb02cb88e933c361f19716057a93a6f331"
+    },
+    "input_manifest": {
+      "path": "runtime/reacnet/ft_iter7/reacnet-si01-10fs/run_manifest.json",
+      "bytes": 178944,
+      "sha256": "0bac5f278d7c743a951fde7d57ac48e0bbce89173a24451277d3c0336d2fd86f"
+    },
+    "config": {
+      "path": "configs/heating_analysis_variants.yaml",
+      "bytes": 5588,
+      "sha256": "0b82c8e170c89becb6228063cf5174f5ba6e194fd7b66b82ea5bb34b0b17f1f7"
+    },
+    "structures": {
+      "path": "manifests/structures_manifest.yaml",
+      "bytes": 8962,
+      "sha256": "59552415db0c82e966027c3a15530a7ba6da9b41057d16976fed4e0b2f3326c3"
+    }
+  },
+  "analysis_software": [
+    {
+      "path": "scripts/analyze_heating.py",
+      "bytes": 116557,
+      "sha256": "f4bd590030a78cb4e5818a03f96f990dee4efc8fe7fc5245fffef96811aa9505"
+    },
+    {
+      "path": "scripts/_lib/revision_controls.py",
+      "bytes": 3338,
+      "sha256": "971237c824b5dba237f369cab783854b8d68d5e1660308fd37a1347add000da3"
+    }
+  ],
+  "parameters": {
+    "temperature_K": 1666,
+    "shells": [
+      "A-X12",
+      "B-X6"
+    ],
+    "persistence_fs": [
+      100,
+      500,
+      1000
+    ],
+    "aggregation": "equal-weight mean of three seeds",
+    "residual": "observed ln(rate) minus five-temperature fit ln(rate)"
+  },
+  "outputs": [
+    {
+      "path": "plots/revision_cshm_sensitivity.csv",
+      "bytes": 2818,
+      "sha256": "61caaf9e7a67aef89e77f58e0ec96c5ed1ad431a96d3a5b644e1c656556ef421"
+    },
+    {
+      "path": "plots/revision_channel_residuals.csv",
+      "bytes": 1478,
+      "sha256": "b77d23325a0faf786b68ebaebfa5089d4e1e3688d07182fd7e2d5a9f50a99cde"
+    }
+  ],
+  "claim_boundary": "CShM threshold crossings and persistent K\u2013Cl6 support loss are separate observables. Fit residuals cover only 1666\u20132500 K."
+}

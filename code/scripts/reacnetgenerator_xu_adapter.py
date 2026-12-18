@@ -25,7 +25,7 @@ def main() -> int:
             if line.startswith("ITEM: ATOMS"):
                 header = line
                 break
-    real = "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/bin/reacnetgenerator"
+    real = "reacnetgenerator"
     if header is None or "xu" not in header:
         return subprocess.run([real, *argv], check=False).returncode
     normalized = source.with_name(source.name + ".normalized")

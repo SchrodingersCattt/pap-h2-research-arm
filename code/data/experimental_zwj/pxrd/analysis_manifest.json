@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-09-21T14:14:22.836890+00:00",
+  "config": {
+    "path": "configs/experimental_zwj_pxrd.json",
+    "sha256": "ae38fcb5d6a07402432271d07c4bc75bc9f3d40a97df861de0fd04f4b506dbae"
+  },
+  "structures": [
+    {
+      "material": "DAP-2",
+      "path": "knowledge/crystallography/experimental_zwj_pxrd/DAP-2.cif",
+      "sha256": "323b116f984691a2d3c5e2b50f28865847610eebd992d5516e0723160dc400f3",
+      "ccdc_deposition": 1528106,
+      "refcode": "RORWON",
+      "formula": "K8 H112 C48 N16 Cl24 O96",
+      "space_group": "Pa-3",
+      "space_group_number": 205,
+      "sites": 304,
+      "kalpha1_reflection_groups": 71
+    },
+    {
+      "material": "PAP-2",
+      "path": "knowledge/crystallography/experimental_zwj_pxrd/PAP-2_ccdc-2354496.cif",
+      "sha256": "4ae2684bb911ddd975f2559332b1a83543088223e1be21e4ed8c8200fd0a8b5b",
+      "ccdc_deposition": 2354496,
+      "refcode": "QAFLOD",
+      "formula": "K8 H96 C32 N16 Cl24 O96",
+      "space_group": "Pnma",
+      "space_group_number": 62,
+      "sites": 272,
+      "kalpha1_reflection_groups": 233
+    },
+    {
+      "material": "PAP-H2",
+      "path": "knowledge/crystallography/experimental_zwj_pxrd/PAP-H2_ccdc-1564731_378K.cif",
+      "sha256": "27fd3707ccf54b30e827e78b0d111c9e0750ab17d92b9f6635145b2af523536e",
+      "ccdc_deposition": 1564731,
+      "refcode": "XENFEE02",
+      "formula": "K4 H56 C20 N8 Cl12 O48",
+      "space_group": "Pbcm",
+      "space_group_number": 57,
+      "sites": 228,
+      "kalpha1_reflection_groups": 141
+    }
+  ],
+  "csd_query_provenance": {
+    "method": "CCDC Python API TextNumericSearch.add_ccdc_number",
+    "api_version": "3.7.2",
+    "database_updates_through": "September 2026"
+  },
+  "software": {
+    "python": "3.12.8",
+    "numpy": "2.5.3",
+    "pymatgen": "2026.5.4"
+  },
+  "radiation": {
+    "Kalpha1": {
+      "wavelength_A": 1.540593,
+      "relative_weight": 1.0
+    },
+    "Kalpha2": {
+      "wavelength_A": 1.544414,
+      "relative_weight": 0.5
+    },
+    "Kbeta": {
+      "wavelength_A": 1.392246,
+      "relative_weight": 0.0,
+      "included": false,
+      "reason": "The Rigaku export records wavelength but no residual Kbeta fraction; filtered Cu Kalpha radiation is assumed."
+    }
+  },
+  "two_theta": {
+    "min_deg": 5.0,
+    "max_deg": 50.0,
+    "step_deg": 0.01
+  },
+  "broadening": {
+    "profile": "gaussian",
+    "fwhm_deg_2theta": 0.1,
+    "status": "display-only; not fitted and not instrument-calibrated"
+  },
+  "bragg_ticks": {
+    "radiation_component": "Kalpha1",
+    "minimum_relative_intensity_percent": 1.0,
+    "display_merge_tolerance_deg": 0.02
+  },
+  "experimental_scans": {
+    "DAP-2": "DAP-2_2026-09-07_scan-1",
+    "PAP-2": "PAP-2_2026-09-13_scan-1",
+    "PAP-H2": "PAP-H2_2026-09-15_scan-1"
+  },
+  "outputs": [
+    {
+      "path": "data/experimental_zwj/pxrd/simulated_patterns.csv",
+      "sha256": "e8b2d2c333f3c8d38489317b611cb8cd8454c1da3d14014659a862dbf167c7c1",
+      "rows": 13503
+    },
+    {
+      "path": "data/experimental_zwj/pxrd/bragg_reflections.csv",
+      "sha256": "3043261ea215fbf908e6acc3ee0141207ac5098045201378c7200e13e8e531d8",
+      "rows": 883
+    }
+  ],
+  "claim_limits": [
+    "Calculated intensities are normalized display references, not phase-fraction fits.",
+    "Gaussian FWHM is display-only and is not an instrumental, size, or strain refinement.",
+    "Kbeta is excluded because the instrument export does not report a residual Kbeta fraction.",
+    "The PAP-H2 source block is labeled 378 K but its internal temperature tags report 293(2) K and its cation is disordered."
+  ]
+}

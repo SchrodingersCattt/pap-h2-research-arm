@@ -1,0 +1,46 @@
+display_code,short_identity,member_internal_codes,display_names,interpreted_formulas,grouped_code,conjugate_family
+S01,,S37|S38,perchlorate | perchloric acid,ClO4^- / HClO4,True,True
+S02,PAP-H2 parent/-H near-parent family,S01|S12,"1,4-diazepane-1,4-diium | 1,4-diazepan-1-ium",C5H14N2^2+ / C5H13N2^+,True,True
+S03,DAP-2 parent/-H near-parent family,S04|S05,"1,4-diazoniabicyclo[2.2.2]octane | 4-aza-1-azoniabicyclo[2.2.2]octane",C6H14N2^2+ / C6H13N2^+,True,True
+S04,PAP-2 parent/-H near-parent family,S06|S15,"piperazine-1,4-diium | piperazin-1-ium",C4H12N2^2+ / C4H11N2^+,True,True
+S05,PAP-H2 C-H-loss connectivity state,S02,"1,4-diazepane-1,4-diium-2-yl",C5H13N2^2+,False,False
+S06,DAP-2 C-H-loss connectivity state,S03,"1,4-diazoniabicyclo[2.2.2]octan-2-yl",C6H13N2^2+,False,False
+S07,,S13,2-(piperazin-1-ium-1-yl)ethanide,C6H14N2,False,False
+S08,,S14,4-azaniumylbutan-1-ide,C4H12N2,False,False
+S09,,S45,below-threshold products,,False,False
+S10,PAP-2 C-H-loss connectivity state,S07,"piperazine-1,4-diium-2-yl",C4H11N2^2+,False,False
+S11,,S39,chloric acid,HClO3,False,False
+S12,,S40,chlorine trioxide,ClO3,False,False
+S13,,S32|S34,oxidane | oxidanium,H2O / H3O^+,True,True
+S14,,S33,oxidanyl,OH,False,False
+S15,,S16,piperazin-1-ium-5-ide,C4H10N2,False,False
+S16,,S27,carbon dioxide,CO2,False,False
+S17,,S43,chlorine atom,Cl,False,False
+S18,,S41,chlorine dioxide,ClO2,False,False
+S19,,S42,chlorine monoxide,ClO,False,False
+S20,,S11,"1,2,3,6-tetrahydropyrazin-4-ium",C4H9N2^+,False,False
+S21,,S28,carbon monoxide,CO,False,False
+S22,,S36,hydrogen chloride,HCl,False,False
+S23,,S29|S30|S31,carbonic acid | hydrogencarbonate | carbonate,H2CO3 / HCO3^- / CO3^2-,True,True
+S24,,S35,hypochlorous acid,HClO,False,False
+S25,,S08,isocyanic acid / isocyanate,HNCO / NCO^-,False,False
+S26,,S25|S26,azane | azanium,NH3 / NH4^+,True,True
+S27,,S09|S10,carbamic acid | carbamate,NH2CO2H / NH2CO2^-,True,True
+S28,,S44,chlorocarbonate,ClCO2^-,False,False
+S29,,S19,nitrogen dioxide,NO2,False,False
+S30,,S18,nitrogen monoxide,NO,False,False
+S31,,S17,molecular nitrogen,N2,False,False
+S32,,S21,dinitrogen monoxide,N2O,False,False
+S33,,S20|S22,nitrate | nitric acid,NO3^- / HNO3,True,True
+S34,,S24,hydroxylamine,NH2OH,False,False
+S35,,S23,nitrous acid,HNO2,False,False
+S36,,S46,HClO2 connectivity state,HClO2,False,False
+S37,,S47,CN connectivity state,CN,False,False
+S38,,S48,HCN connectivity state,HCN,False,False
+S39,DAP-2 C-C bridge-open connectivity,S49,DAP-2 C-C bridge-open connectivity,C6H14N2,False,False
+S40,PAP-2 C-C ring-open connectivity,S50,PAP-2 C-C ring-open connectivity,C4H12N2,False,False
+S41,PAP-H2 C2 C-N-open connectivity,S51,PAP-H2 C2 C-N-open connectivity,C5H14N2,False,False
+S42,PAP-H2 C3 C-N-open connectivity,S52,PAP-H2 C3 C-N-open connectivity,C5H14N2,False,False
+S43,PAP-H2 C3 C-C-open connectivity,S53,PAP-H2 C3 C-C-open connectivity,C5H14N2,False,False
+S44,PAP-H2 C3-alpha C-H-loss connectivity,S54,PAP-H2 C3-alpha C-H-loss connectivity,C5H13N2,False,False
+S45,PAP-H2 C3-beta C-H-loss connectivity,S55,PAP-H2 C3-beta C-H-loss connectivity,C5H13N2,False,False

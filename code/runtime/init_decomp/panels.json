@@ -1,0 +1,212 @@
+[
+  {
+    "figure": "S4",
+    "species": "H2DABCO2p",
+    "xyz": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p/H2DABCO2p.xyz",
+    "source_sha256": "c0a8c40529bb048e6314728ec66265e63832caa90829e69f4c9f5b8e229ddb10",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -345.661494281387,
+    "operation": "intact parent A",
+    "selection": "parent",
+    "display_label": "intact parent"
+  },
+  {
+    "figure": "S4",
+    "species": "H2DABCO2p_nh_rad",
+    "xyz": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_nh_rad/H2DABCO2p_nh_rad.xyz",
+    "source_sha256": "643c5c46f848d4b190ccf038c25e2a567ce19b0fb30c6fbb2cfaa8ceb3047ab3",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -344.986200219718,
+    "operation": "N-H\u2212",
+    "selection": "representative H-loss geometry",
+    "display_label": "N\u2013H loss"
+  },
+  {
+    "figure": "S4",
+    "species": "H2DABCO2p_ch_rad",
+    "xyz": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_ch_rad/H2DABCO2p_ch_rad.xyz",
+    "source_sha256": "d44dd5eaf2f1aeec78f2d3a3ee32fbbe32a7a5f9e89ca8ad22cd94d73b00787a",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -344.988239261629,
+    "operation": "C-H\u2212",
+    "selection": "representative H-loss geometry",
+    "display_label": "C\u2013H loss"
+  },
+  {
+    "figure": "S4",
+    "species": "H2DABCO2p_cn_bs_singlet",
+    "xyz": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_cn_bs_singlet/H2DABCO2p_cn_bs_singlet.xyz",
+    "source_sha256": "187c1225b8bbe2d688ec974351f220a5e9e262b2e755ab1fa1d344e9d4ee0595",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -345.543027916143,
+    "operation": "C-N-open",
+    "selection": "lowest-energy normally terminated spin state",
+    "display_label": "C\u2013N opening"
+  },
+  {
+    "figure": "S4",
+    "species": "H2DABCO2p_cc_bs_singlet",
+    "xyz": "runtime/init_decomp/species/opt/DAP-2/H2DABCO2p_cc_bs_singlet/H2DABCO2p_cc_bs_singlet.xyz",
+    "source_sha256": "04a5585d6dff60fddef4339626410d4d52693ce4ddbe96e5a15a9fab04ec0bb3",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -345.51770645866,
+    "operation": "C-C-open",
+    "selection": "lowest-energy normally terminated spin state",
+    "display_label": "C\u2013C opening"
+  },
+  {
+    "figure": "S5",
+    "species": "H2pz2p",
+    "xyz": "runtime/init_decomp/species/opt/PAP-2/H2pz2p/H2pz2p.xyz",
+    "source_sha256": "f4ba12346ce37e7315ffa2610a1ba171478e710700852d66b1b56d73ca1636aa",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -268.30855430099,
+    "operation": "intact parent A",
+    "selection": "parent",
+    "display_label": "intact parent"
+  },
+  {
+    "figure": "S5",
+    "species": "H2pz2p_nh_rad",
+    "xyz": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_nh_rad/H2pz2p_nh_rad.xyz",
+    "source_sha256": "e77d00ee122e52064e9c7034bf6fc1b9790313c6f33c56f18a0d9f56285b5ec8",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -267.635048241789,
+    "operation": "N-H\u2212",
+    "selection": "representative H-loss geometry",
+    "display_label": "N\u2013H loss"
+  },
+  {
+    "figure": "S5",
+    "species": "H2pz2p_ch_rad",
+    "xyz": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_ch_rad/H2pz2p_ch_rad.xyz",
+    "source_sha256": "992927a324fce60851543a003c5771ff4f553bde60d71e9e71d448fc31b8b6b5",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -267.632795781176,
+    "operation": "C-H\u2212",
+    "selection": "representative H-loss geometry",
+    "display_label": "C\u2013H loss"
+  },
+  {
+    "figure": "S5",
+    "species": "H2pz2p_cn_triplet",
+    "xyz": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_cn_triplet/H2pz2p_cn_triplet.xyz",
+    "source_sha256": "504536384cd67b3f0a112c7843f13e6b8df0497d0b346f786c81310e4d5fe42a",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -268.161488530312,
+    "operation": "C-N-open",
+    "selection": "topology-preserving constrained triplet",
+    "display_label": "C\u2013N opening"
+  },
+  {
+    "figure": "S5",
+    "species": "H2pz2p_cc_triplet",
+    "xyz": "runtime/init_decomp/species/opt/PAP-2/H2pz2p_cc_triplet/H2pz2p_cc_triplet.xyz",
+    "source_sha256": "c0482e91efd772ced881f3e0f7c43f76064af7df21d0bc5fa090c2adf2987c44",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -268.148239224773,
+    "operation": "C-C-open",
+    "selection": "lowest-energy normally terminated spin state",
+    "display_label": "C\u2013C opening"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p/H2hpz2p.xyz",
+    "source_sha256": "260452bd11cf5610dc46e578b97fc3ae8ffdae12f536b535a4ae9efc6907d392",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -307.601429991809,
+    "operation": "intact parent A",
+    "selection": "parent",
+    "display_label": "intact parent"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_nh_n1_rad",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_nh_n1_rad/H2hpz2p_nh_n1_rad.xyz",
+    "source_sha256": "180b622fcf720be6ee0cc1eb969c88c8566a1c136e3dfc8eb483a3f170cc3a5c",
+    "source_status": "optimized_geometry_recovered_in_frequency_stage",
+    "final_energy_Eh": null,
+    "operation": "N-H\u2212",
+    "selection": "N1 representative of the main-figure N-H\u2212 class",
+    "display_label": "N\u2013H loss",
+    "recovery_evidence": "runtime/init_decomp/species/freq/PAP-H2/H2hpz2p_nh_n1_rad/H2hpz2p_nh_n1_rad.xyz"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_ch_short_alpha_rad",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_short_alpha_rad/H2hpz2p_ch_short_alpha_rad.xyz",
+    "source_sha256": "ed89723f4899555e9d75a1b0a70098592dbd650856fcad3cb5c7bff62083c618",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -306.928928253781,
+    "operation": "C2-\u03b1-H\u2212",
+    "selection": "C2-arc alpha H-loss geometry",
+    "display_label": "C2-\u03b1-H loss"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_ch_long_beta_rad",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_long_beta_rad/H2hpz2p_ch_long_beta_rad.xyz",
+    "source_sha256": "d8ca76314a376453aaf173015e110a77d22c229065b95043cddc009a403868f6",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -306.927698170289,
+    "operation": "C3-\u03b1-H\u2212",
+    "selection": "C3 endpoint H5A/C5 geometry",
+    "display_label": "C3-\u03b1-H loss"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_ch_long_alpha_rad",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_ch_long_alpha_rad/H2hpz2p_ch_long_alpha_rad.xyz",
+    "source_sha256": "955dd62319ef3a73bef6b681cce1fa8ea0d91f54aaaba88430827a5e50ec5928",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -306.934238428477,
+    "operation": "C3-\u03b2-H\u2212",
+    "selection": "C3 midpoint H4A/C4 geometry",
+    "display_label": "C3-\u03b2-H loss"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_cn_short_triplet",
+    "xyz": "runtime/init_decomp/corrections/2026-09-14-cn-short-triplet/H2hpz2p_cn_short_triplet_retry.xyz",
+    "source_sha256": "7f4e773c9cd508ad1bfdeed576078c6db810e8d6b83e7540c8d03fdf4c9465f6",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -307.466874434999,
+    "operation": "C2-CN-open",
+    "selection": "topology-preserving constrained C2 triplet",
+    "display_label": "C2 C\u2013N opening"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_cn_long_triplet",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_cn_long_triplet/H2hpz2p_cn_long_triplet.xyz",
+    "source_sha256": "a3f8f79d56f2fc2eac28fcb2d80b1e8461f64d5510d18917752f36cf83d637e9",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -307.454542166512,
+    "operation": "C3-CN-open",
+    "selection": "topology-preserving constrained C3 triplet",
+    "display_label": "C3 C\u2013N opening"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_cc_short_bs_singlet",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_cc_short_bs_singlet/H2hpz2p_cc_short_bs_singlet.xyz",
+    "source_sha256": "02d5da04ba3a42333d5a8436c4cd85bccf6a39ce2250b9ddb4a7a6e8d1bd437f",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -307.460515736651,
+    "operation": "C2-CC-open",
+    "selection": "lowest-energy normally terminated C2 spin state",
+    "display_label": "C2 C\u2013C opening"
+  },
+  {
+    "figure": "S6",
+    "species": "H2hpz2p_cc_long_triplet",
+    "xyz": "runtime/init_decomp/species/opt/PAP-H2/H2hpz2p_cc_long_triplet/H2hpz2p_cc_long_triplet.xyz",
+    "source_sha256": "920ab58cbbf72d4852f239b4bc62afe93cdb193934e71a8843113b04497ccac2",
+    "source_status": "normal_terminated_orca_optimization",
+    "final_energy_Eh": -307.447481675401,
+    "operation": "C3-CC-open",
+    "selection": "lowest-energy normally terminated C3 spin state",
+    "display_label": "C3 C\u2013C opening"
+  }
+]

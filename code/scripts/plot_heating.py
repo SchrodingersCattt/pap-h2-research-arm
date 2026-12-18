@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import linregress
 
-_mck_root = environ.get("MOLCRYSKIT_ROOT", "/aisi-nas/researcher/personal/MolCrysKit-perf-lazy-cli")
+_mck_root = environ.get("MOLCRYSKIT_ROOT", "vendor/MolCrysKit")
 if Path(_mck_root).is_dir() and _mck_root not in sys.path:
     sys.path.insert(0, _mck_root)
 try:
@@ -39,7 +39,7 @@ from _lib.source_residence_figure import render_source_residence
 
 PRODUCTS = {
     "main", "main-arrhenius", "main-evo", "si_arrhenius", "si_paph4",
-    "si_temperature_sensitivity", "source_residence", "isotope-comparison", "si_revision_controls", "all",
+    "si_temperature_sensitivity", "source_residence", "si_revision_controls", "all",
 }
 MATERIALS = ["DAP-2", "PAP-2", "PAP-H2", "PAP-H4"]
 MAIN_MATERIALS = ["DAP-2", "PAP-2", "PAP-H2"]
@@ -444,155 +444,6 @@ def save_a4_figure(fig: plt.Figure, directory: Path, stem: str) -> list[str]:
     return paths
 
 
-def draw_isotope_rate_axis(ax_rate: plt.Axes, rates: pd.DataFrame) -> None:
-    styles = {"H": ("#4A90C4", "o", "-"), "D": ("#C97A50", "s", "--")}
-    for isotope in ("H", "D"):
-        series = rates[rates["isotope"] == isotope].sort_values("x_1000_over_T_K")
-        color, marker, line = styles[isotope]
-        ax_rate.plot(series["x_1000_over_T_K"], series["fit_log_rate"], line, color=color, linewidth=1.0,
-                     zorder=1)
-        errorbar = ax_rate.errorbar(series["x_1000_over_T_K"], series["log_rate"],
-                                    yerr=series["log_rate_sem"], fmt=marker, color=color,
-                                    markerfacecolor=color if isotope == "H" else "none", markeredgecolor=color,
-                                    markeredgewidth=0.9, markersize=3.5 if isotope == "H" else 5.0,
-                                    capsize=2, linewidth=0.75, label=isotope, zorder=2)
-        errorbar.lines[0].set_zorder(3 if isotope == "H" else 4)
-    ax_rate.set_xlabel(r"$1000/T$ (K$^{-1}$)")
-    ax_rate.set_ylabel(r"$\ln(k / \mathrm{s}^{-1})$")
-    ax_rate.legend(title="Initial isotope", frameon=False, loc="best", fontsize=8, title_fontsize=8)
-
-
-def draw_isotope_ratio_axis(ax_ratio: plt.Axes, ratios: pd.DataFrame) -> None:
-    ordered = ratios.sort_values("temperature_K")
-    finite = ordered[["temperature_K", "h_over_d", "bootstrap_2p5", "bootstrap_97p5"]].dropna()
-    if finite.empty:
-        raise ValueError("no finite isotope-ratio points for plotting")
-    ax_ratio.axhline(1, color="#999999", linestyle=":", linewidth=0.75)
-    ax_ratio.vlines(finite["temperature_K"], finite["bootstrap_2p5"], finite["bootstrap_97p5"],
-                    color="#4C5963", linewidth=0.8)
-    ax_ratio.plot(finite["temperature_K"], finite["h_over_d"], "o-", color="#4C5963", markersize=3.5)
-    ax_ratio.set_xlabel("Temperature (K)")
-    ax_ratio.set_ylabel(r"Apparent $k_H/k_D$")
-
-
-def write_isotope_text_spec(fig: plt.Figure, path: Path) -> None:
-    """Capture renderer-measured visible text bounds against the figure canvas."""
-    fig.set_dpi(600)
-    fig.canvas.draw()
-    renderer = fig.canvas.get_renderer()
-    width, height = float(fig.bbox.width), float(fig.bbox.height)
-    records = []
-    for axis in fig.axes:
-        xlim, ylim = sorted(axis.get_xlim()), sorted(axis.get_ylim())
-        xlabels = [label for value, label in zip(axis.get_xticks(), axis.get_xticklabels())
-                   if xlim[0] <= value <= xlim[1]]
-        ylabels = [label for value, label in zip(axis.get_yticks(), axis.get_yticklabels())
-                   if ylim[0] <= value <= ylim[1]]
-        texts = [axis.xaxis.label, axis.yaxis.label, axis.title, *axis.texts, *xlabels, *ylabels,
-                 axis.xaxis.get_offset_text(), axis.yaxis.get_offset_text()]
-        legend = axis.get_legend()
-        if legend is not None:
-            texts.extend([legend.get_title(), *legend.get_texts()])
-        for text in texts:
-            if not text.get_visible() or not text.get_text().strip():
-                continue
-            box = text.get_window_extent(renderer)
-            if box.width <= 0 or box.height <= 0 or box.x1 < 0 or box.y1 < 0 or box.x0 > width or box.y0 > height:
-                continue
-            records.append({"id": f"text-{len(records)}", "text": text.get_text(),
-                            "text_bbox_px": [float(box.x0), float(box.y0), float(box.x1), float(box.y1)],
-                            "container_bbox_px": [0.0, 0.0, width, height], "min_padding_px": 2.0})
-    if not records:
-        raise ValueError("isotope figure has no measurable text")
-    path.write_text(json.dumps({"panel": "isotope-comparison", "dpi": 600,
-                                "coordinate_origin": "bottom-left", "records": records}, indent=2) + "\n", encoding="utf-8")
-
-
-def write_isotope_qa_contract(directory: Path) -> None:
-    """Create strict-QA inputs; visual review stays pending until inspection."""
-    manifest = {
-        "version": 1, "figure": {"canonical_stem": "isotope-comparison"},
-        "outputs": [{"path": f"isotope-comparison.{suffix}"} for suffix in ("png", "pdf", "svg")],
-        "target": {"width_mm": 171.45, "qa_dpi": 300, "min_dpi": 600, "max_dpi": 600},
-        "panels": [
-            {"id": "a", "source": "_qa/source-panel-a.png", "source_stage": "raw-render",
-             "slot": [0.01, 0.02, 0.49, 0.98], "source_min_clearance_px": 8, "min_clearance_px": 8,
-             "source_allow_touch_edges": [], "allow_touch_edges": []},
-            {"id": "b", "source": "_qa/source-panel-b.png", "source_stage": "raw-render",
-             "slot": [0.53, 0.02, 0.99, 0.98], "source_min_clearance_px": 8, "min_clearance_px": 8,
-             "source_allow_touch_edges": [], "allow_touch_edges": []},
-        ],
-        "checks": {
-            "whitespace": {"background_threshold": 245, "min_ink_fraction": 0.005,
-                           "min_panel_bbox_fill": 0.15, "grid_rows": 12, "grid_columns": 20},
-            "boundaries": {"bands": [{"id": "panel-gap", "rect": [0.49, 0.0, 0.53, 1.0], "max_ink_pixels": 0}]},
-            "text_containment": {"applicable": True, "spec": "_qa/text_containment.json"},
-            "annotations": {"applicable": False, "reason": "No arrows or callouts; axes labels, panel labels and legend are checked as text."},
-            "geometry": {"applicable": False, "reason": "Both panels are direct vector plots without raster resizing or geometric transforms."},
-            "colors": {"semantics": [{"id": "H", "color": "#4A90C4", "min_pixels": 10},
-                                      {"id": "D", "color": "#C97A50", "min_pixels": 10}]},
-        },
-        "integrity": {"required_content": ["H and D apparent rates", "same-temperature rate ratio", "uncertainty"],
-            "evidence": {"H and D apparent rates": "analysis plot table isotope_arrhenius_rates.csv",
-                         "same-temperature rate ratio": "analysis plot table isotope_kie_by_temperature.csv",
-                         "uncertainty": "seed SEM and independent seed-cluster bootstrap from analysis tables"},
-            "scientific_changes": []},
-        "consistency": {"constraints": ["Both panels use the same 500 fs persistent first-exit channel."],
-                        "evidence": {"source": "analysis_manifest.json and the two plot-ready CSV files"}},
-        "quantitative": {"transformations": ["Log rates, fits and bootstrap intervals were calculated during analysis."],
-                         "units": {"temperature": "K", "rate": "s^-1", "ratio": "dimensionless"}},
-        "deviations": {"records": []},
-        "review": {"render_sha256": "REPLACE_AFTER_RENDER", "reviewer": "",
-            "inspection": {"image": "isotope-comparison.png", "physical_width_mm": 171.45},
-            "visual_status": "", "problems": {"scientific_expression": "", "geometry": "", "annotations": "",
-                "readability": "", "submission_quality": ""}, "action": "", "stop_condition": "fixed"},
-    }
-    (directory / "figure.manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    (directory / "figure_contract.md").write_text(
-        "# Figure contract: DAP-2 isotope comparison\n\n"
-        "Canonical stem: isotope-comparison. The left panel displays precomputed 500 fs persistent "
-        "first-exit H and D rates and their fitted lines; the right panel displays their same-temperature "
-        "ratio and independent seed-cluster bootstrap intervals. Rates are in s^-1, temperature in K. "
-        "H uses filled blue circles and D uses larger hollow orange squares, both at their exact temperature "
-        "coordinates, so coincident values remain visible. Rate bars are the seed SEM in a log-rate "
-        "approximation; ratio bars are 95% percentile bootstrap intervals. "
-        "This is a high-temperature classical apparent comparison, not an experimental KIE or elementary barrier. "
-        "Sparse line plots use a 0.005 minimum global ink fraction; raw panel renders and measured text bounds "
-        "are retained under _qa. Final review is pending inspection at the target physical width.\n",
-        encoding="utf-8")
-
-
-def draw_isotope_comparison(data: Path, output: Path) -> list[str]:
-    """Draw precomputed data and independent raw panel renders for strict QA."""
-    rates = read_table(data, "isotope_arrhenius_rates.csv", (
-        "isotope", "temperature_K", "x_1000_over_T_K", "log_rate", "log_rate_sem", "fit_log_rate",
-    ))
-    ratios = read_table(data, "isotope_kie_by_temperature.csv", (
-        "temperature_K", "h_over_d", "bootstrap_2p5", "bootstrap_97p5",
-    ))
-    if rates.empty or ratios.empty or set(rates["isotope"]) != {"H", "D"}:
-        raise ValueError("isotope plot tables require both H and D rates and observed ratios")
-    if not np.isfinite(rates[["x_1000_over_T_K", "log_rate", "fit_log_rate"]].to_numpy(float)).all():
-        raise ValueError("isotope Arrhenius plot contains unavailable rates or fits")
-    qa_root = output / "isotope-comparison" / "_qa"
-    qa_root.mkdir(parents=True, exist_ok=False)
-    for panel, draw, table in (("a", draw_isotope_rate_axis, rates), ("b", draw_isotope_ratio_axis, ratios)):
-        raw, axis = plt.subplots(figsize=(3.375, 2.65))
-        draw(axis, table)
-        label_panel(axis, panel, x=-0.19, y=1.03)
-        raw.subplots_adjust(left=0.20, right=0.98, bottom=0.22, top=0.87)
-        raw.savefig(qa_root / f"source-panel-{panel}.png", dpi=600)
-        plt.close(raw)
-    fig, (ax_rate, ax_ratio) = plt.subplots(1, 2, figsize=(6.75, 2.65))
-    draw_isotope_rate_axis(ax_rate, rates)
-    draw_isotope_ratio_axis(ax_ratio, ratios)
-    label_panel(ax_rate, "a", x=-0.19, y=1.03)
-    label_panel(ax_ratio, "b", x=-0.19, y=1.03)
-    fig.subplots_adjust(left=0.105, right=0.985, bottom=0.22, top=0.87, wspace=0.48)
-    write_isotope_text_spec(fig, qa_root / "text_containment.json")
-    paths = save_figure(fig, output / "isotope-comparison", "isotope-comparison")
-    write_isotope_qa_contract(output / "isotope-comparison")
-    return paths
 
 
 def resolve_mattervis(executable: str) -> str | None:
@@ -1964,16 +1815,11 @@ def main() -> None:
         render(Path(args.data_dir).expanduser().resolve(), Path(args.output_dir).expanduser().resolve(), Path(__file__))
         return
     if "all" in products:
-        products = PRODUCTS - {"all", "isotope-comparison", "si_revision_controls"}
+        products = PRODUCTS - {"all", "si_revision_controls"}
     data = Path(args.data_dir).expanduser().resolve()
     output = Path(args.output_dir).expanduser().resolve()
     if not (data / "plots").is_dir():
         raise FileNotFoundError(f"plot-ready directory not found: {data / 'plots'}")
-    if "isotope-comparison" in products:
-        if not (data / "analysis_manifest.json").is_file():
-            raise FileNotFoundError("isotope comparison requires its analysis manifest")
-        if (output / "isotope-comparison").exists() or (output / "figure_manifest.json").exists():
-            raise FileExistsError("existing isotope figure or manifest; use a fresh output directory")
     style()
     temperatures = parse_temperatures(args.temperatures) if "si_temperature_sensitivity" in products else []
     rendered: list[str] = []
@@ -1999,14 +1845,11 @@ def main() -> None:
         source_paths, _ = render_source_residence(data / "plots", output / "source_residence",
                                                  selection_manifest=args.source_residence_selection)
         rendered += source_paths
-    if "isotope-comparison" in products:
-        rendered += draw_isotope_comparison(data, output)
     product_stems = {
         "main": "main", "main-arrhenius": "main-arrhenius", "main-evo": "main-evo",
         "si_arrhenius": "si_arrhenius", "si_paph4": "si_paph4",
         "si_temperature_sensitivity": "si_temperature_sensitivity",
         "source_residence": "source_residence",
-        "isotope-comparison": "isotope-comparison",
     }
     product_inputs = {
         "main": {
@@ -2032,7 +1875,6 @@ def main() -> None:
             "source_residence_opening_graph_audit.csv",
             "source_residence_display_gating_audit.csv",
         },
-        "isotope-comparison": {"isotope_arrhenius_rates.csv", "isotope_kie_by_temperature.csv"},
     }
     available_products: set[str] = set(products)
     all_rendered = [
@@ -2045,9 +1887,7 @@ def main() -> None:
         "schema_version": 1,
         "data_dir": str(data),
         "analysis_manifest": (
-            file_record(data / "analysis_manifest.json", root=repository_root())
-            if products == {"isotope-comparison"} and (data / "analysis_manifest.json").is_file()
-            else file_record(data / "main_evo_analysis_manifest.json", root=repository_root())
+            file_record(data / "main_evo_analysis_manifest.json", root=repository_root())
             if products == {"main-evo"} and (data / "main_evo_analysis_manifest.json").is_file()
             else file_record(data / "source_residence_opening_recovery_manifest.json", root=repository_root())
             if products == {"source_residence"} and (data / "source_residence_opening_recovery_manifest.json").is_file()
@@ -2065,23 +1905,6 @@ def main() -> None:
         "files": [file_record(path, root=repository_root()) for path in all_rendered],
         "plotter": str(Path(__file__).resolve()),
         "plotter_sha256": sha256_file(Path(__file__).resolve()),
-        "claim_boundary": (
-            "Observed high-temperature classical persistent first-exit rates; not an experimental KIE or elementary barrier."
-            if "isotope-comparison" in products else None
-        ),
-        "isotope_parameters": (
-            {"width_in": 6.75, "height_in": 2.65, "png_dpi": 600,
-             "rate_error_bars": "seed SEM in log-rate approximation",
-             "ratio_intervals": "2.5–97.5 percentile independent seed-cluster bootstrap",
-             "model": json.loads((data / "analysis_manifest.json").read_text(encoding="utf-8"))["model"],
-             "variant": json.loads((data / "analysis_manifest.json").read_text(encoding="utf-8"))["variant"]}
-            if "isotope-comparison" in products else None
-        ),
-        "isotope_raw_panel_sources": (
-            [file_record(output / "isotope-comparison" / "_qa" / f"source-panel-{panel}.png", root=repository_root())
-             for panel in ("a", "b")]
-            if "isotope-comparison" in products else None
-        ),
           **({"source_residence_selection": file_record(args.source_residence_selection, root=repository_root())}
               if "source_residence" in products and args.source_residence_selection is not None else {}),
     }

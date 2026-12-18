@@ -71,9 +71,9 @@ from reaction_animation_common import (  # noqa: E402
 WIDTH, HEIGHT = 1754, 1240
 HEADER, FOOTER = 104, 92
 PANEL_WIDTH, PANEL_HEIGHT = WIDTH // 2, HEIGHT - HEADER - FOOTER
-ARIAL = "/usr/share/fonts/ARIAL.TTF"
-ARIAL_BOLD = "/usr/share/fonts/ARIALBD.TTF"
-ARIAL_ITALIC = "/usr/share/fonts/ARIALI.TTF"
+ARIAL = "fonts/ARIAL.TTF"
+ARIAL_BOLD = "fonts/ARIALBD.TTF"
+ARIAL_ITALIC = "fonts/ARIALI.TTF"
 EXPECTED_TRACKS = {
     "DAP_2_CN", "PAP_2_CN", "PAP_H2_CN", "DAP_2_NH", "PAP_2_NH",
     "PAP_H2_NH", "DAP_2_CH", "PAP_2_CH", "PAP_H2_CH_C2alpha",
@@ -176,8 +176,8 @@ def font(size: int, bold: bool = False, italic: bool = False):
         return ImageFont.truetype(ARIAL_BOLD, size=size)
     candidates = (
         ARIAL if Path(ARIAL).is_file() else "",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-        "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
+        "fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "fonts/truetype/dejavu/DejaVuSans.ttf",
+        "fonts/truetype/liberation2/LiberationSans-Bold.ttf" if bold else "fonts/truetype/liberation2/LiberationSans-Regular.ttf",
     )
     for candidate in candidates:
         if Path(candidate).is_file():

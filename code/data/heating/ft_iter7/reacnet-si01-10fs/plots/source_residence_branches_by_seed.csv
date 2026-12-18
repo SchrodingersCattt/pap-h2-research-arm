@@ -1,0 +1,70 @@
+material,seed,main_branch,site_count
+DAP-2,26083101,Adduct / inventory change,1
+DAP-2,26083101,C-C opening,3
+DAP-2,26083101,C-H loss,63
+DAP-2,26083101,C-N opening,18
+DAP-2,26083101,Complex skeleton / fragmentation,2
+DAP-2,26083101,H + skeleton change,10
+DAP-2,26083101,Multiple H changes,14
+DAP-2,26083101,N-H loss,81
+DAP-2,26083102,C-C opening,3
+DAP-2,26083102,C-H loss,53
+DAP-2,26083102,C-N opening,19
+DAP-2,26083102,Complex skeleton / fragmentation,1
+DAP-2,26083102,H + skeleton change,8
+DAP-2,26083102,Multiple H changes,20
+DAP-2,26083102,N-H loss,88
+DAP-2,26083103,Adduct / inventory change,2
+DAP-2,26083103,C-C opening,4
+DAP-2,26083103,C-H loss,45
+DAP-2,26083103,C-N opening,16
+DAP-2,26083103,Complex skeleton / fragmentation,1
+DAP-2,26083103,H + skeleton change,15
+DAP-2,26083103,Multiple H changes,18
+DAP-2,26083103,N-H loss,91
+PAP-2,26083101,C-C opening,1
+PAP-2,26083101,C-H loss,31
+PAP-2,26083101,C-N opening,8
+PAP-2,26083101,H + skeleton change,12
+PAP-2,26083101,Multiple H changes,19
+PAP-2,26083101,N-H loss,121
+PAP-2,26083102,Adduct / inventory change,1
+PAP-2,26083102,C-H loss,37
+PAP-2,26083102,C-N opening,13
+PAP-2,26083102,H + skeleton change,3
+PAP-2,26083102,Multiple H changes,20
+PAP-2,26083102,N-H loss,118
+PAP-2,26083103,C-H loss,38
+PAP-2,26083103,C-N opening,8
+PAP-2,26083103,Complex skeleton / fragmentation,1
+PAP-2,26083103,H + skeleton change,6
+PAP-2,26083103,Multiple H changes,25
+PAP-2,26083103,N-H loss,114
+PAP-H2,26083101,Adduct / inventory change,3
+PAP-H2,26083101,C2 C-N opening,8
+PAP-H2,26083101,C2-alpha C-H loss,20
+PAP-H2,26083101,C3 C-C opening,1
+PAP-H2,26083101,C3 C-N opening,5
+PAP-H2,26083101,C3-alpha C-H loss,15
+PAP-H2,26083101,C3-beta C-H loss,10
+PAP-H2,26083101,Complex skeleton / fragmentation,2
+PAP-H2,26083101,H + skeleton change,11
+PAP-H2,26083101,Multiple H changes,25
+PAP-H2,26083101,N-H loss,92
+PAP-H2,26083102,Adduct / inventory change,4
+PAP-H2,26083102,C2 C-N opening,13
+PAP-H2,26083102,C2-alpha C-H loss,12
+PAP-H2,26083102,C3 C-N opening,8
+PAP-H2,26083102,C3-alpha C-H loss,14
+PAP-H2,26083102,C3-beta C-H loss,5
+PAP-H2,26083102,H + skeleton change,7
+PAP-H2,26083102,Multiple H changes,23
+PAP-H2,26083102,N-H loss,106
+PAP-H2,26083103,C2 C-N opening,7
+PAP-H2,26083103,C2-alpha C-H loss,18
+PAP-H2,26083103,C3 C-N opening,9
+PAP-H2,26083103,C3-alpha C-H loss,14
+PAP-H2,26083103,C3-beta C-H loss,11
+PAP-H2,26083103,H + skeleton change,12
+PAP-H2,26083103,Multiple H changes,22
+PAP-H2,26083103,N-H loss,99

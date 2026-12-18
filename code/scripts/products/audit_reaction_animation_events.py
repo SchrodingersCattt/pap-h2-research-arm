@@ -236,7 +236,7 @@ def run_sparse_reacnet(
     if output_dir.exists():
         shutil.rmtree(output_dir)
     command = [
-        "/aisi-nas/researcher/conda_env/deepmd-dpa4-t211/bin/python",
+        "python",
         str(launcher),
         "--type",
         "dump",

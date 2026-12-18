@@ -1,0 +1,191 @@
+{
+  "schema": "pap-h2.difference-coordinate-scan/v1",
+  "generated_utc": "2026-11-23T07:22:33.249952+00:00",
+  "case_id": "nh-xi-o96",
+  "coordinate": {
+    "definition": "xi = d(donor-proton) - d(proton-acceptor)",
+    "atoms_zero_based": [
+      156,
+      172,
+      96
+    ],
+    "atoms_1_based_for_cp2k": [
+      157,
+      173,
+      97
+    ],
+    "atom_roles": [
+      "donor N",
+      "transferring H",
+      "acceptor O"
+    ],
+    "xi_start_A": -1.01235,
+    "targets_A": [
+      -1.0,
+      -0.8,
+      -0.6,
+      -0.4,
+      -0.2,
+      0.0,
+      0.2,
+      0.4,
+      0.7,
+      1.0,
+      1.4
+    ]
+  },
+  "inputs": {
+    "_tmp/neb-reconstruct-20261122/screen/md/reactant.relaxed.extxyz": "93ca75dc515fdd4a91fa1fa3a8ac9b15e2ca1e540b59818d62cb4e56ffdf0641",
+    "runtime/heating/ft_iter7/PAP-H2/T1666/seed-26083101/frozen_iter7_0.pt2": "fd5174073070b672b3fba733eccee4c03c64aa2d87508cf1ae8899e42809451d"
+  },
+  "settings": {
+    "optimiser": "ASE FIRE, maxstep 0.15 A",
+    "constraint": "projection holding d(N-H) - d(H-O) fixed",
+    "preset": "proton placed on the N...O line at t = (xi/R + 1)/2 before relaxation",
+    "relax_fmax_eV_per_A": 0.02,
+    "cell": "fixed; all other degrees of freedom relaxed"
+  },
+  "results": [
+    {
+      "target_xi_A": -1.0,
+      "achieved_xi_A": -1.0,
+      "d_NH_A": 1.04,
+      "d_HO_A": 2.04,
+      "d_NO_A": 2.9952,
+      "e_start_eV": -70025.291251,
+      "e_relaxed_eV": -70025.800334,
+      "converged": true,
+      "seconds": 0.3,
+      "relative_eV": 0.0
+    },
+    {
+      "target_xi_A": -0.8,
+      "achieved_xi_A": -0.8,
+      "d_NH_A": 1.0564,
+      "d_HO_A": 1.8564,
+      "d_NO_A": 2.8497,
+      "e_start_eV": -70025.344733,
+      "e_relaxed_eV": -70025.784043,
+      "converged": true,
+      "seconds": 0.3,
+      "relative_eV": 0.016291
+    },
+    {
+      "target_xi_A": -0.6,
+      "achieved_xi_A": -0.6,
+      "d_NH_A": 1.0781,
+      "d_HO_A": 1.6781,
+      "d_NO_A": 2.7193,
+      "e_start_eV": -70025.149853,
+      "e_relaxed_eV": -70025.735613,
+      "converged": true,
+      "seconds": 0.4,
+      "relative_eV": 0.064721
+    },
+    {
+      "target_xi_A": -0.4,
+      "achieved_xi_A": -0.4,
+      "d_NH_A": 1.1174,
+      "d_HO_A": 1.5174,
+      "d_NO_A": 2.622,
+      "e_start_eV": -70024.856041,
+      "e_relaxed_eV": -70025.685365,
+      "converged": true,
+      "seconds": 1.4,
+      "relative_eV": 0.114969
+    },
+    {
+      "target_xi_A": -0.2,
+      "achieved_xi_A": -0.2,
+      "d_NH_A": 1.1794,
+      "d_HO_A": 1.3794,
+      "d_NO_A": 2.5519,
+      "e_start_eV": -70024.546752,
+      "e_relaxed_eV": -70025.546453,
+      "converged": true,
+      "seconds": 1.6,
+      "relative_eV": 0.253881
+    },
+    {
+      "target_xi_A": 0.0,
+      "achieved_xi_A": 0.0,
+      "d_NH_A": 1.2633,
+      "d_HO_A": 1.2633,
+      "d_NO_A": 2.5224,
+      "e_start_eV": -70024.260298,
+      "e_relaxed_eV": -70025.371375,
+      "converged": true,
+      "seconds": 1.4,
+      "relative_eV": 0.428959
+    },
+    {
+      "target_xi_A": 0.2,
+      "achieved_xi_A": 0.2,
+      "d_NH_A": 1.3673,
+      "d_HO_A": 1.1673,
+      "d_NO_A": 2.5321,
+      "e_start_eV": -70024.008064,
+      "e_relaxed_eV": -70025.165389,
+      "converged": true,
+      "seconds": 1.4,
+      "relative_eV": 0.634945
+    },
+    {
+      "target_xi_A": 0.4,
+      "achieved_xi_A": 0.4,
+      "d_NH_A": 1.4908,
+      "d_HO_A": 1.0908,
+      "d_NO_A": 2.5796,
+      "e_start_eV": -70023.834376,
+      "e_relaxed_eV": -70024.939654,
+      "converged": true,
+      "seconds": 1.6,
+      "relative_eV": 0.86068
+    },
+    {
+      "target_xi_A": 0.7,
+      "achieved_xi_A": 0.7,
+      "d_NH_A": 1.7285,
+      "d_HO_A": 1.0285,
+      "d_NO_A": 2.7553,
+      "e_start_eV": -70023.769153,
+      "e_relaxed_eV": -70024.626419,
+      "converged": true,
+      "seconds": 1.6,
+      "relative_eV": 1.173915
+    },
+    {
+      "target_xi_A": 1.0,
+      "achieved_xi_A": 1.0,
+      "d_NH_A": 2.0188,
+      "d_HO_A": 1.0188,
+      "d_NO_A": 3.0256,
+      "e_start_eV": -70023.693179,
+      "e_relaxed_eV": -70024.471088,
+      "converged": true,
+      "seconds": 0.5,
+      "relative_eV": 1.329246
+    },
+    {
+      "target_xi_A": 1.4,
+      "achieved_xi_A": 1.4,
+      "d_NH_A": 2.4012,
+      "d_HO_A": 1.0012,
+      "d_NO_A": 3.3549,
+      "e_start_eV": -70022.023792,
+      "e_relaxed_eV": -70024.535067,
+      "converged": true,
+      "seconds": 0.7,
+      "relative_eV": 1.265267
+    }
+  ],
+  "peak": {
+    "target_xi_A": 1.0,
+    "relative_eV": 1.329246
+  },
+  "outputs": {
+    "geometries": "_tmp/neb-reconstruct-20261122/nh_xi_scan/nh-xi-o96.scan.extxyz",
+    "dp_profile": "_tmp/neb-reconstruct-20261122/nh_xi_scan/nh-xi-o96_dp_profile.csv"
+  },
+  "claim_boundary": "A constrained scan of one difference coordinate on the deep-potential surface. The highest point is an upper estimate of the cost along that coordinate; it is not a minimum-energy path, not a verified transition state, and not a barrier. Deep-potential energies are not electronic-structure energies, free energies, or zero-point corrected."
+}

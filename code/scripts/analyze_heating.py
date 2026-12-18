@@ -43,12 +43,12 @@ from _lib.fast_lammps import sample_lammps_dump  # noqa: E402
 
 
 ITEMS = {
-    "channel_rates", "isotope_compare", "isotope_scenario", "isotope_labels", "isotope_mixture", "isotope_deviation", "isotope_single_temperature", "isotope_direct_coverage",
+    "channel_rates",
     "species", "persistent", "pathways", "h2hpz", "polyhedra", "qa",
     "asite_perchlorate", "event_support", "event_ordering", "censored_ordering", "product_species_evolution", "channel_fit_range", "revision_controls", "all",
 }
 # Items that never stage trajectory files; direct coverage reads existing sidecars.
-TABLE_ONLY_ITEMS = {"event_support", "event_ordering", "isotope_compare", "isotope_scenario", "isotope_labels", "isotope_mixture", "isotope_deviation", "isotope_single_temperature", "isotope_direct_coverage"}
+TABLE_ONLY_ITEMS = {"event_support", "event_ordering"}
 MATERIALS = ("DAP-2", "PAP-2", "PAP-H2", "PAP-H4")
 REQUIRED_COLUMNS = {
     "campaign",
@@ -1653,88 +1653,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--trajectory-timestep-fs", type=float, default=0.1)
     parser.add_argument("--event-structure-input")
     parser.add_argument("--bx6-geometry-input")
-    parser.add_argument("--isotope-comparison-config")
-    parser.add_argument("--isotope-control-rates")
-    parser.add_argument("--isotope-test-rates")
-    parser.add_argument("--isotope-mixed-rates")
-    parser.add_argument("--isotope-control-rate-manifest")
-    parser.add_argument("--isotope-test-rate-manifest")
-    parser.add_argument("--isotope-mixed-rate-manifest")
-    parser.add_argument("--isotope-control-direct-rates")
-    parser.add_argument("--isotope-test-direct-rates")
-    parser.add_argument("--isotope-control-direct-manifest")
-    parser.add_argument("--isotope-test-direct-manifest")
-    parser.add_argument("--isotope-control-direct-coverage")
-    parser.add_argument("--isotope-test-direct-coverage")
-    parser.add_argument("--isotope-exit-ledger")
-    parser.add_argument("--isotope-destination-ledger")
-    parser.add_argument("--isotope-event-analysis-manifest")
-    parser.add_argument("--isotope-deviation-input")
-    parser.add_argument("--isotope-deviation-config")
-    parser.add_argument("--isotope-coverage-rates")
-    parser.add_argument("--isotope-coverage-manifest")
     return parser.parse_args()
 
 
-def verify_isotope_direct_source(rate_path: Path, analysis_path: Path) -> None:
-    """Require provenance showing all observed exact direct-transfer rows were retained."""
-    source = json.loads(analysis_path.read_text(encoding="utf-8"))
-    root = Path(source["output_dir"]).resolve()
-    if rate_path.resolve() != root / "audit/asite_perchlorate_rates.csv" or "asite_perchlorate" not in source["items"]:
-        raise ValueError("direct-transfer rates do not match their analysis manifest")
-    matches = [item for item in source["tables"] if item["path"] == "audit/asite_perchlorate_rates.csv"]
-    if len(matches) != 1 or sha256_file(rate_path) != matches[0]["sha256"]:
-        raise ValueError("direct-transfer rate hash does not match its analysis manifest")
-    config_record = source["config"]
-    config_path = Path(config_record["path"])
-    if sha256_file(config_path) != config_record["sha256"]:
-        raise ValueError("direct-transfer analysis configuration changed")
-    if int(read_config(config_path)["rates"]["minimum_path_occurrence"]) != 1:
-        raise ValueError("direct-transfer comparison requires all observed occurrences")
-
-
-def verify_isotope_rate_source(rate_path: Path, analysis_path: Path) -> None:
-    source = json.loads(analysis_path.read_text(encoding="utf-8"))
-    root = Path(source["output_dir"]).resolve()
-    if (rate_path.resolve() != root / "audit/channel_rates_by_seed.csv" or
-            "channel_rates" not in source["items"] or
-            float(source["scientific_contract"]["persistent_window_fs"]) != 500.0):
-        raise ValueError("isotope rate source does not use the required persistent first-exit analysis")
-    matches = [item for item in source["tables"] if item["path"] == "audit/channel_rates_by_seed.csv"]
-    if len(matches) != 1 or sha256_file(rate_path) != matches[0]["sha256"]:
-        raise ValueError("isotope rate table hash does not match its analysis manifest")
-
-
-def verify_isotope_direct_coverage(rate_path: Path, analysis_path: Path, coverage_path: Path) -> None:
-    source = json.loads(analysis_path.read_text(encoding="utf-8"))
-    coverage = json.loads(coverage_path.read_text(encoding="utf-8"))
-    if "isotope_direct_coverage" not in coverage.get("items", []):
-        raise ValueError("direct transfer has no occurrence-coverage audit")
-    evidence = coverage["isotope_direct_coverage_sources"]
-    if (evidence["rates"]["sha256"] != sha256_file(rate_path) or
-            evidence["analysis_manifest"]["sha256"] != sha256_file(analysis_path) or
-            sorted(coverage["input_identity"]) != sorted(source["input_identity"])):
-        raise ValueError("direct occurrence-coverage inputs do not match the rate analysis")
-    relative = "tables/isotope_direct_coverage_by_seed.csv"
-    table = Path(coverage["output_dir"]) / relative
-    matches = [item for item in coverage["tables"] if item["path"] == relative]
-    if len(matches) != 1 or sha256_file(table) != matches[0]["sha256"]:
-        raise ValueError("direct occurrence-coverage summary changed")
-    summary = pd.read_csv(table)
-    if len(summary) != len(source["input_identity"]) or (summary["status"] != "passed").any():
-        raise ValueError("direct transfer has unmatched raw occurrences; do not report an all-occurrence rate")
-
-
-def verify_isotope_event_source(exit_path: Path, destination_path: Path, analysis_path: Path) -> None:
-    source = json.loads(analysis_path.read_text(encoding="utf-8"))
-    root = Path(source["output_dir"]).resolve()
-    if "channel_rates" not in source["items"]:
-        raise ValueError("isotope event source did not run channel_rates")
-    for path, relative in ((exit_path, "audit/channel_first_exits.csv"),
-                           (destination_path, "audit/h_destination_events.csv")):
-        matches = [item for item in source["tables"] if item["path"] == relative]
-        if path.resolve() != root / relative or len(matches) != 1 or sha256_file(path) != matches[0]["sha256"]:
-            raise ValueError(f"isotope event ledger does not match its analysis manifest: {relative}")
 
 
 def main() -> None:
@@ -1785,18 +1706,9 @@ def main() -> None:
         )
         return
     if "all" in items:
-        # Isotope comparisons need explicit additional inputs and are opt-in.
-        items = ITEMS - {"all", "isotope_compare", "isotope_scenario", "isotope_labels", "isotope_mixture", "isotope_deviation", "isotope_single_temperature", "isotope_direct_coverage", "product_species_evolution", "channel_fit_range", "revision_controls", "censored_ordering"}
+        items = ITEMS - {"all", "product_species_evolution", "channel_fit_range", "revision_controls", "censored_ordering"}
     if "censored_ordering" in items and items != {"censored_ordering"}:
         raise ValueError("censored_ordering must run alone in its own output directory")
-    direct_values = (args.isotope_control_direct_rates, args.isotope_test_direct_rates,
-                     args.isotope_control_direct_manifest, args.isotope_test_direct_manifest,
-                     args.isotope_control_direct_coverage, args.isotope_test_direct_coverage)
-    if any(direct_values) and (not ({"isotope_compare", "isotope_single_temperature"} & items) or not all(direct_values)):
-        raise ValueError("direct-transfer inputs require an isotope comparison and all six explicit paths")
-    event_values = (args.isotope_exit_ledger, args.isotope_destination_ledger, args.isotope_event_analysis_manifest)
-    if ("isotope_labels" in items and not all(event_values)) or (any(event_values) and "isotope_labels" not in items):
-        raise ValueError("isotope_labels requires both event ledgers and their analysis manifest")
     manifest_path = resolve_path(repository_root(), args.input_manifest)
     config_path = resolve_path(repository_root(), args.config)
     structures_path = resolve_path(repository_root(), args.structures_manifest)
@@ -1918,215 +1830,6 @@ def main() -> None:
                 raise ValueError(f"variant {variant_id!r} has no event_ordering config block")
             ordering = analyse_censored_ordering(trajectories, science, variant, output)
             outputs["censored_ordering_rows"] = {name: len(frame) for name, frame in ordering.items()}
-        isotope_settings = None
-        if {"isotope_compare", "isotope_scenario", "isotope_mixture", "isotope_single_temperature", "isotope_direct_coverage"} & items:
-            if not args.isotope_comparison_config:
-                raise ValueError("--isotope-comparison-config is required for isotope items")
-            isotope_settings_path = resolve_path(repository_root(), args.isotope_comparison_config)
-            isotope_settings = json.loads(isotope_settings_path.read_text(encoding="utf-8"))
-            if (isotope_settings.get("schema") != "pap-h2.isotope-comparison-config/v1" or
-                    isotope_settings.get("model") != model_id or
-                    isotope_settings.get("material") not in {str(r["material"]) for r in records}):
-                raise ValueError("isotope comparison configuration does not match the analysis input")
-            if float(isotope_settings["window_frames"]) * float(isotope_settings["frame_fs"]) != 500.0:
-                raise ValueError("isotope comparison must use the 500 fs persistent window")
-            from _lib import isotope_kinetics
-
-            if "isotope_compare" in items:
-                if not all((args.isotope_control_rates, args.isotope_test_rates,
-                            args.isotope_control_rate_manifest, args.isotope_test_rate_manifest)):
-                    raise ValueError("isotope comparison requires both rate tables and their analysis manifests")
-                control_path = resolve_path(repository_root(), args.isotope_control_rates)
-                test_path = resolve_path(repository_root(), args.isotope_test_rates)
-                verify_isotope_rate_source(control_path, resolve_path(repository_root(), args.isotope_control_rate_manifest))
-                verify_isotope_rate_source(test_path, resolve_path(repository_root(), args.isotope_test_rate_manifest))
-                isotope_tables = isotope_kinetics.compare_persistent_rates(
-                    pd.read_csv(control_path), pd.read_csv(test_path), isotope_settings
-                )
-                destinations = {"observed": "tables/isotope_kie_by_temperature.csv",
-                    "fits": "tables/isotope_arrhenius_fits.csv",
-                    "plot_rates": "plots/isotope_arrhenius_rates.csv",
-                    "extrapolation": "tables/isotope_formal_extrapolation.csv",
-                    "bootstrap": "audit/isotope_bootstrap_fits.csv",
-                    "vibrational_scenarios": "tables/reactant_vibrational_scenarios.csv"}
-                for name, frame in isotope_tables.items():
-                    write_frame(output / destinations[name], frame)
-                write_frame(output / "plots/isotope_kie_by_temperature.csv", isotope_tables["observed"])
-                write_frame(output / "plots/isotope_formal_extrapolation.csv", isotope_tables["extrapolation"])
-                outputs["isotope_comparison"] = sorted([*destinations.values(),
-                    "plots/isotope_kie_by_temperature.csv", "plots/isotope_formal_extrapolation.csv"])
-                direct_args = direct_values
-                if any(direct_args):
-                    if not all(direct_args):
-                        raise ValueError("direct-transfer comparison requires both rate tables, analysis manifests, and coverage manifests")
-                    h_direct, d_direct, h_manifest, d_manifest, h_coverage, d_coverage = (
-                        resolve_path(repository_root(), value) for value in direct_args
-                    )
-                    try:
-                        verify_isotope_direct_source(h_direct, h_manifest)
-                        verify_isotope_direct_source(d_direct, d_manifest)
-                        verify_isotope_direct_coverage(h_direct, h_manifest, h_coverage)
-                        verify_isotope_direct_coverage(d_direct, d_manifest, d_coverage)
-                    except ValueError as error:
-                        write_frame(output / "tables/isotope_direct_transfer_unavailable.csv",
-                                    pd.DataFrame([{"status": "unavailable", "reason": str(error)}]))
-                        outputs["isotope_direct_transfer"] = {"status": "unavailable", "reason": str(error)}
-                    else:
-                        direct = isotope_kinetics.compare_direct_transfer(
-                            pd.read_csv(h_direct), pd.read_csv(d_direct), isotope_settings
-                        )
-                        direct_destinations = {"observed": "tables/isotope_direct_transfer_by_temperature.csv",
-                            "fits": "tables/isotope_direct_transfer_fits.csv",
-                            "h_seed_rates": "audit/isotope_direct_transfer_h_by_seed.csv",
-                            "d_seed_rates": "audit/isotope_direct_transfer_d_by_seed.csv"}
-                        for name, frame in direct.items():
-                            write_frame(output / direct_destinations[name], frame)
-                        outputs["isotope_direct_transfer"] = sorted(direct_destinations.values())
-            elif "isotope_scenario" in items:
-                scenario = isotope_kinetics.vibrational_scenarios(isotope_settings)
-                write_frame(output / "tables/reactant_vibrational_scenarios.csv", scenario)
-                outputs["isotope_scenario_rows"] = len(scenario)
-            if "isotope_mixture" in items:
-                mixture_args = (args.isotope_control_rates, args.isotope_test_rates, args.isotope_mixed_rates,
-                                args.isotope_control_rate_manifest, args.isotope_test_rate_manifest,
-                                args.isotope_mixed_rate_manifest)
-                if not all(mixture_args):
-                    raise ValueError("isotope mixture needs three rate tables and three analysis manifests")
-                h_rate, d_rate, mixed_rate, h_manifest, d_manifest, mixed_manifest = (
-                    resolve_path(repository_root(), value) for value in mixture_args
-                )
-                for rate, source in ((h_rate, h_manifest), (d_rate, d_manifest), (mixed_rate, mixed_manifest)):
-                    verify_isotope_rate_source(rate, source)
-                counts = {}
-                for row in records:
-                    if int(row["temperature_K"]) != int(isotope_settings["mixed_isotope_model"]["temperature_K"]):
-                        continue
-                    item = row.get("isotope_map")
-                    if not isinstance(item, dict) or not item.get("path") or not item.get("sha256"):
-                        raise ValueError("mixed isotope trajectory needs an explicit hashed atom map")
-                    map_path = resolve_manifest_file(item["path"], manifest_path)
-                    if sha256_file(map_path) != item["sha256"]:
-                        raise ValueError("mixed isotope map changed after trajectory processing")
-                    counts[int(row["seed"])] = json.loads(map_path.read_text(encoding="utf-8"))["initial_isotopologue_counts"]
-                mixture = isotope_kinetics.compare_mixed_isotope_rates(
-                    pd.read_csv(h_rate), pd.read_csv(d_rate), pd.read_csv(mixed_rate), counts, isotope_settings
-                )
-                write_frame(output / "tables/isotope_mixture_null.csv", mixture["summary"])
-                write_frame(output / "audit/isotope_mixture_initial_composition.csv", mixture["initial_composition"])
-                outputs["isotope_mixture"] = ["tables/isotope_mixture_null.csv", "audit/isotope_mixture_initial_composition.csv"]
-            if "isotope_single_temperature" in items:
-                single_args = (args.isotope_control_rates, args.isotope_test_rates,
-                               args.isotope_control_rate_manifest, args.isotope_test_rate_manifest)
-                if not all(single_args):
-                    raise ValueError("single-temperature comparison requires both rate tables and both analysis manifests")
-                h_rate, d_rate, h_manifest, d_manifest = (resolve_path(repository_root(), value) for value in single_args)
-                verify_isotope_rate_source(h_rate, h_manifest)
-                verify_isotope_rate_source(d_rate, d_manifest)
-                single = isotope_kinetics.compare_single_temperature(pd.read_csv(h_rate), pd.read_csv(d_rate), isotope_settings)
-                write_frame(output / "tables/isotope_single_temperature.csv", single)
-                outputs["isotope_single_temperature_rows"] = len(single)
-                if all(direct_values):
-                    h_direct, d_direct, h_direct_manifest, d_direct_manifest, h_coverage, d_coverage = (
-                        resolve_path(repository_root(), value) for value in direct_values
-                    )
-                    try:
-                        verify_isotope_direct_source(h_direct, h_direct_manifest)
-                        verify_isotope_direct_source(d_direct, d_direct_manifest)
-                        verify_isotope_direct_coverage(h_direct, h_direct_manifest, h_coverage)
-                        verify_isotope_direct_coverage(d_direct, d_direct_manifest, d_coverage)
-                    except ValueError as error:
-                        write_frame(output / "tables/isotope_direct_transfer_unavailable.csv",
-                                    pd.DataFrame([{"status": "unavailable", "reason": str(error)}]))
-                        outputs["isotope_direct_transfer"] = {"status": "unavailable", "reason": str(error)}
-                    else:
-                        direct = isotope_kinetics.compare_direct_transfer(
-                            pd.read_csv(h_direct), pd.read_csv(d_direct), isotope_settings
-                        )["observed"]
-                        temperature = int(isotope_settings["mixed_isotope_model"]["temperature_K"])
-                        direct = direct[direct["temperature_K"] == temperature]
-                        write_frame(output / "tables/isotope_direct_single_temperature.csv", direct)
-                        outputs["isotope_direct_single_temperature_rows"] = len(direct)
-            if "isotope_direct_coverage" in items:
-                from _lib import isotope_direct_coverage
-
-                if not args.isotope_coverage_rates or not args.isotope_coverage_manifest:
-                    raise ValueError("direct coverage requires an explicit rate table and analysis manifest")
-                coverage_rates = resolve_path(repository_root(), args.isotope_coverage_rates)
-                coverage_manifest = resolve_path(repository_root(), args.isotope_coverage_manifest)
-                verify_isotope_direct_source(coverage_rates, coverage_manifest)
-                coverage_records = []
-                for record in records:
-                    row = dict(record)
-                    row["sidecars"] = {role: str(resolve_manifest_file(value, manifest_path))
-                                       for role, value in (record.get("sidecars") or {}).items()}
-                    coverage_records.append(row)
-                summary, detail = isotope_direct_coverage.coverage_tables(
-                    coverage_records, pd.read_csv(coverage_rates), science, isotope_settings["direct_transfer"]
-                )
-                write_frame(output / "tables/isotope_direct_coverage_by_seed.csv", summary)
-                write_frame(output / "audit/isotope_direct_coverage_reactions.csv", detail)
-                outputs["isotope_direct_coverage"] = {"records": len(summary),
-                    "incomplete_records": int((summary["status"] != "passed").sum())}
-        if "isotope_labels" in items:
-            from _lib import isotope_kinetics
-
-            exit_path, destination_path, event_manifest = (
-                resolve_path(repository_root(), value) for value in event_values
-            )
-            verify_isotope_event_source(exit_path, destination_path, event_manifest)
-            isotope_maps = {}
-            for row in records:
-                item = row.get("isotope_map")
-                if not isinstance(item, dict) or not item.get("path") or not item.get("sha256"):
-                    raise ValueError("each isotope trajectory needs an explicit hashed atom map")
-                map_path = resolve_manifest_file(item["path"], manifest_path)
-                if sha256_file(map_path) != item["sha256"]:
-                    raise ValueError("isotope atom map changed after trajectory processing")
-                isotope_maps[(int(row["temperature_K"]), int(row["seed"]))] = set(
-                    json.loads(map_path.read_text(encoding="utf-8"))["selected_atom_ids_one_based"]
-                )
-            try:
-                exit_table = pd.read_csv(exit_path)
-            except pd.errors.EmptyDataError:
-                exit_table = pd.DataFrame(columns=["material", "temperature_K", "seed", "site", "exit_frame", "pathway"])
-            try:
-                destination_table = pd.read_csv(destination_path)
-            except pd.errors.EmptyDataError:
-                destination_table = pd.DataFrame(columns=["material", "temperature_K", "seed", "site", "exit_frame", "h_atom", "channels"])
-            labeled = isotope_kinetics.annotate_first_exit_isotopes(exit_table, destination_table, isotope_maps)
-            write_frame(output / "audit/isotope_initial_first_exits.csv", labeled)
-            summary = labeled.groupby(["temperature_K", "seed", "initial_isotope_label"], as_index=False).size()
-            summary = summary.rename(columns={"size": "first_exit_events"})
-            write_frame(output / "tables/isotope_initial_label_summary.csv", summary)
-            outputs["isotope_initial_label_rows"] = len(labeled)
-        if "isotope_deviation" in items:
-            from _lib import isotope_deviation
-
-            if not args.isotope_deviation_input or not args.isotope_deviation_config:
-                raise ValueError("isotope_deviation requires explicit input and configuration manifests")
-            deviation_input = resolve_path(repository_root(), args.isotope_deviation_input)
-            deviation_config = resolve_path(repository_root(), args.isotope_deviation_config)
-            deviation_data = json.loads(deviation_input.read_text(encoding="utf-8"))
-            deviation_settings = json.loads(deviation_config.read_text(encoding="utf-8"))
-            if (deviation_data.get("schema") != "pap-h2.isotope-model-deviation-input/v1" or
-                    deviation_settings.get("schema") != "pap-h2.isotope-model-deviation-config/v1" or
-                    deviation_settings.get("model") != model_id or deviation_data.get("model") != model_id):
-                raise ValueError("invalid isotope model-deviation manifests")
-            deviation_records = deviation_data["records"]
-            if not deviation_records or len({(r["sample_id"], r["temperature_K"], r["seed"]) for r in deviation_records}) != len(deviation_records):
-                raise ValueError("model-deviation records are empty or duplicated")
-            for row in deviation_records:
-                if sha256_file(row["path"]) != row["sha256"]:
-                    raise ValueError("model-deviation input changed after manifest creation")
-                verification = row["verification"]
-                if sha256_file(verification["path"]) != verification["sha256"]:
-                    raise ValueError("model-deviation verification receipt changed")
-                result = json.loads(Path(verification["path"]).read_text(encoding="utf-8"))
-                if result.get("passed") is not True and result.get("status") != "complete":
-                    raise ValueError("model-deviation trajectory did not complete validation")
-            deviation = isotope_deviation.summarize_model_deviation(deviation_records, deviation_settings)
-            write_frame(output / "tables/isotope_model_disagreement_by_seed.csv", deviation)
-            outputs["isotope_model_disagreement_rows"] = len(deviation)
     manifest = {
         "schema_version": 1,
         "campaign": str(records[0]["campaign"]),
@@ -2143,71 +1846,6 @@ def main() -> None:
         "bx6_geometry_input": (
             file_record(resolve_path(repository_root(), args.bx6_geometry_input))
             if args.bx6_geometry_input else None
-        ),
-        "isotope_comparison_config": (
-            file_record(resolve_path(repository_root(), args.isotope_comparison_config))
-            if args.isotope_comparison_config else None
-        ),
-        "isotope_control_rates": (
-            file_record(resolve_path(repository_root(), args.isotope_control_rates))
-            if args.isotope_control_rates else None
-        ),
-        "isotope_test_rates": (
-            file_record(resolve_path(repository_root(), args.isotope_test_rates))
-            if args.isotope_test_rates else None
-        ),
-        "isotope_rate_manifests": (
-            {name: file_record(resolve_path(repository_root(), value)) for name, value in {
-                "control": args.isotope_control_rate_manifest,
-                "test": args.isotope_test_rate_manifest}.items()}
-            if args.isotope_control_rate_manifest and args.isotope_test_rate_manifest else None
-        ),
-        "isotope_mixed_sources": (
-            {"rates": file_record(resolve_path(repository_root(), args.isotope_mixed_rates)),
-             "manifest": file_record(resolve_path(repository_root(), args.isotope_mixed_rate_manifest))}
-            if args.isotope_mixed_rates and args.isotope_mixed_rate_manifest else None
-        ),
-        "isotope_direct_sources": (
-            {name: file_record(resolve_path(repository_root(), value)) for name, value in {
-                "control_rates": args.isotope_control_direct_rates,
-                "test_rates": args.isotope_test_direct_rates,
-                "control_manifest": args.isotope_control_direct_manifest,
-                "test_manifest": args.isotope_test_direct_manifest,
-                "control_coverage": args.isotope_control_direct_coverage,
-                "test_coverage": args.isotope_test_direct_coverage}.items()}
-            if args.isotope_control_direct_rates else None
-        ),
-        "isotope_event_sources": (
-            {name: file_record(resolve_path(repository_root(), value)) for name, value in {
-                "exit_ledger": args.isotope_exit_ledger,
-                "destination_ledger": args.isotope_destination_ledger,
-                "analysis_manifest": args.isotope_event_analysis_manifest}.items()}
-            if args.isotope_exit_ledger else None
-        ),
-        "isotope_direct_coverage_sources": (
-            {"rates": file_record(resolve_path(repository_root(), args.isotope_coverage_rates)),
-             "analysis_manifest": file_record(resolve_path(repository_root(), args.isotope_coverage_manifest)),
-             "sidecars": [file_record(resolve_manifest_file(row["sidecars"][role], manifest_path))
-                          for row in records for role in ("species", "reactions")]}
-            if "isotope_direct_coverage" in items else None
-        ),
-        "isotope_deviation_input": (
-            file_record(resolve_path(repository_root(), args.isotope_deviation_input))
-            if args.isotope_deviation_input else None
-        ),
-        "isotope_deviation_config": (
-            file_record(resolve_path(repository_root(), args.isotope_deviation_config))
-            if args.isotope_deviation_config else None
-        ),
-        "isotope_software": (
-            {"analysis_entry": file_record(Path(__file__)),
-             **({"kinetics_helper": file_record(SCRIPTS / "_lib" / "isotope_kinetics.py")}
-                if isotope_settings or "isotope_labels" in items else {}),
-             **({"deviation_helper": file_record(SCRIPTS / "_lib" / "isotope_deviation.py")}
-                if "isotope_deviation" in items else {}),
-             **({"direct_coverage_helper": file_record(SCRIPTS / "_lib" / "isotope_direct_coverage.py")}
-                if "isotope_direct_coverage" in items else {})}
-            if isotope_settings or "isotope_labels" in items or "isotope_deviation" in items else None
         ),
         "analysis_software": (
             {"entry": file_record(Path(__file__)), "dependencies": [
@@ -2239,14 +1877,6 @@ def main() -> None:
             "persistent_frame_count": variant.get("persistent", {}).get("frame_count"),
             "ase_pair_cutoffs": variant.get("reacnet", {}).get("ase_pair_cutoffs"),
             "claim_limit": "apparent first-passage slopes are not elementary barriers or DSC activation energies",
-            "isotope_claim_limit": isotope_settings.get("claim_boundary") if isotope_settings else None,
-            "isotope_label_scope": (
-                "Initial-site atom labels only; multiple or missing candidates remain unresolved. "
-                "These annotations are not a bond-resolved primary KIE."
-            ) if "isotope_labels" in items else None,
-            "isotope_deviation_scope": (
-                deviation_settings["claim_boundary"] if "isotope_deviation" in items else None
-            ),
             "direct_asite_perchlorate": (
                 "ReacNet rate constants for reactions with exactly one intact parent "
                 "A-site and one ClO4 reactant; Arrhenius slope is apparent and is "

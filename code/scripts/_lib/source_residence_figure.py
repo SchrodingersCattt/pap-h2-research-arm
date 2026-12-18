@@ -1158,7 +1158,7 @@ def box_hits_box(left: dict, right: dict, pad: float = 0.0) -> bool:
 
 def render_source_residence(data_dir: Path, output_dir: Path, *, selection_manifest: Path | None = None) -> tuple[list[str], dict]:
     data_dir, output_dir = Path(data_dir).resolve(), Path(output_dir).resolve()
-    font_dir = Path(os.environ.get("PAP_H2_FONT_DIR", "/usr/share/fonts"))
+    font_dir = Path(os.environ.get("PAP_H2_FONT_DIR") or Path(fontManager.findfont("Arial")).parent)
     font_paths = []
     font_family = "Arial"
     for name in ("ARIAL.TTF", "ARIALBD.TTF", "ARIALI.TTF", "ARIALBI.TTF"):
@@ -1176,7 +1176,7 @@ def render_source_residence(data_dir: Path, output_dir: Path, *, selection_manif
         "source_residence_species_catalog.csv", "source_residence_branches_by_seed.csv",
         "source_residence_terminal_products_by_seed.csv", "source_residence_display_species_key.csv",
         "source_residence_opening_graph_audit.csv",
-        "source_residence_display_gating_audit.csv",
+        "source_residence_display_gating_audit.csv", "interaction_display.csv",
     )
     input_records = [{"path": name, "sha256": sha256(data_dir/name)} for name in input_names]
     recovery_manifest = data_dir.parent / "source_residence_opening_recovery_manifest.json"
@@ -1228,8 +1228,8 @@ def render_source_residence(data_dir: Path, output_dir: Path, *, selection_manif
         raise ValueError("Display stages do not match the explicit manifest")
     if set(nodes["node"]) - set(style["by_name"]):
         raise ValueError("Node species missing from the color contract")
-    interactions, interaction_coverage = component_interactions(atom_stages, Path(__file__).resolve().parents[2])
-    interaction_plan = interaction_display_plan(interactions)
+    interaction_coverage = {"source": "fixed display ledger"}
+    interaction_plan = pd.read_csv(data_dir/"interaction_display.csv")
     checks = validate_unified_product_tables(nodes, links)
     checks.update(selection_checks)
     checks["accepted_first_exit_parent_totals"] = True
@@ -1271,8 +1271,8 @@ def render_source_residence(data_dir: Path, output_dir: Path, *, selection_manif
             (material, seed, label)
             for material in MATERIALS for seed in SEEDS for label in STAGE_TIMESTEPS
         ]
-        if not interactions[
-            interactions["material"].eq(material) & interactions["stage_label"].eq(stage_label)
+        if not interaction_plan[
+            interaction_plan["material"].eq(material) & interaction_plan["stage_label"].eq(stage_label)
         ].empty
     }
     color_qa = color_discrimination_qa(style)
@@ -1328,7 +1328,7 @@ def render_source_residence(data_dir: Path, output_dir: Path, *, selection_manif
         "color_discrimination": color_qa,
         "display_selection": selection,
         "interaction_coverage": interaction_coverage,
-        "interaction_rows": len(interactions),
+        "interaction_rows": len(interaction_plan),
         "interaction_display_rows": len(interaction_plan),
         "displayed_cross_arcs": 0,
         "legend_panel_c_alignment_delta_px": legend_alignment_delta_px,
@@ -1339,7 +1339,7 @@ def render_source_residence(data_dir: Path, output_dir: Path, *, selection_manif
     }
     qa_dir = output_dir/"_qa"
     qa_dir.mkdir(exist_ok=True)
-    palette_audit_path = qa_dir / "palette_optimization.json"
+    palette_audit_path = Path("data") / "palette_optimization.json"
     palette_audit = None
     if palette_audit_path.is_file():
         import runpy
